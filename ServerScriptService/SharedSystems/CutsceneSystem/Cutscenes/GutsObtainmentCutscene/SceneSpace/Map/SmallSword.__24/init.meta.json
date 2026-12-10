@@ -1,0 +1,205 @@
+{
+    "className": "Model",
+    "name": "SmallSword",
+    "properties": {
+        "ModelMeshCFrame": [
+            859.77405,
+            193.34822,
+            -154.60547,
+            -0.9591503,
+            0.22579567,
+            0.17060377,
+            -0.25487328,
+            -0.95125026,
+            -0.17324962,
+            0.12354456,
+            -0.21018976,
+            0.9678932
+        ],
+        "Scale": 1.0197123,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    -168.72229,
+                    538.97675,
+                    -386.84125
+                ],
+                "orientation": [
+                    [
+                        0.7756569,
+                        -0.30836517,
+                        0.5506972
+                    ],
+                    [
+                        -0.2548874,
+                        -0.95125103,
+                        -0.1736481
+                    ],
+                    [
+                        0.57739836,
+                        -0.005674422,
+                        -0.8164431
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "MeshPart",
+            "name": "WrapsHP.001",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -167.09113,
+                    544.0166,
+                    -386.8125,
+                    0.77565706,
+                    -0.30836573,
+                    0.55069655,
+                    -0.25488824,
+                    -0.9512507,
+                    -0.17364796,
+                    0.57739776,
+                    -0.005674754,
+                    -0.81644416
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    17.275696,
+                    135.56387,
+                    21.899221
+                ],
+                "MeshContent": "rbxassetid://126707913805527",
+                "PivotOffset": [
+                    -2.2375536e-6,
+                    -0.000103953,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Size": [
+                    0.21110946,
+                    1.6565939,
+                    0.26760906
+                ],
+                "UnscaledCofm": [
+                    0.03422759,
+                    -0.9630494,
+                    -0.017400399
+                ],
+                "UnscaledVolInertiaDiags": [
+                    39015436,
+                    642268.44,
+                    38924030
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -56171.758,
+                    -1240.2109,
+                    -143624.55
+                ],
+                "UnscaledVolume": 24586.863
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "SurfaceAppearance",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://100879453513013",
+                        "EmissiveMaskContent": "rbxassetid://99999385581130",
+                        "EmissiveStrength": 2,
+                        "MetalnessMapContent": "rbxassetid://93856258820692",
+                        "NormalMapContent": "rbxassetid://111320004446735",
+                        "RoughnessMapContent": "rbxassetid://77419295536750",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://120021793882103"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "BladeHP.001",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -168.72229,
+                    538.9768,
+                    -386.84125,
+                    0.77565706,
+                    -0.30836573,
+                    0.55069655,
+                    -0.25488824,
+                    -0.9512507,
+                    -0.17364796,
+                    0.57739776,
+                    -0.005674754,
+                    -0.81644416
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    100,
+                    1053.2402,
+                    29.999966
+                ],
+                "MeshContent": "rbxassetid://81222762687465",
+                "Size": [
+                    1.2220026,
+                    12.870623,
+                    0.3666004
+                ],
+                "UnscaledCofm": [
+                    4.7614826e-6,
+                    -61.127655,
+                    -0.000012610479
+                ],
+                "UnscaledVolInertiaDiags": [
+                    29079400000,
+                    128746136,
+                    29189702000
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    270.79926,
+                    -0.007305602,
+                    1267.4375
+                ],
+                "UnscaledVolume": 348132.84
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "SurfaceAppearance",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://77551015810716",
+                        "EmissiveMaskContent": "rbxassetid://77551015810716",
+                        "EmissiveStrength": 0,
+                        "MetalnessMapContent": "rbxassetid://102195395418037",
+                        "NormalMapContent": "rbxassetid://123976669636624",
+                        "RoughnessMapContent": "rbxassetid://130345118426001",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://112430110987003"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,165 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            2916.4277,
+            -31.250977,
+            -20.444336,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Scale": 0.6925747,
+        "SourceAssetId": 113997164628906,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    -167.03809,
+                    26.348267,
+                    -196.99886
+                ],
+                "orientation": [
+                    [
+                        0,
+                        0,
+                        -1.0000011
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        1.0000011,
+                        0,
+                        0
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "Part",
+            "name": "Windowguild",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -167.03809,
+                    26.190186,
+                    -196.99886,
+                    0,
+                    0,
+                    -1.0000011,
+                    0,
+                    1,
+                    0,
+                    1.0000011,
+                    0,
+                    0
+                ],
+                "CastShadow": false,
+                "Material": "Metal",
+                "MaterialVariant": "Metal1",
+                "Size": [
+                    18.355116,
+                    26.664125,
+                    0.5661172
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "Decal",
+                    "name": "Decal",
+                    "properties": {
+                        "Color3": [
+                            1,
+                            0.8117648,
+                            0.5137255
+                        ],
+                        "ResampleMode": {
+                            "Enum": 0
+                        },
+                        "TextureContent": "rbxassetid://124871969495094"
+                    }
+                },
+                {
+                    "className": "Decal",
+                    "name": "Decal",
+                    "properties": {
+                        "Color3": [
+                            1,
+                            0.8117648,
+                            0.5137255
+                        ],
+                        "Face": "Back",
+                        "ResampleMode": {
+                            "Enum": 0
+                        },
+                        "TextureContent": "rbxassetid://124871969495094"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "UnionOperation",
+            "name": "Union",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    -167.03809,
+                    26.190186,
+                    -196.99886,
+                    0,
+                    0,
+                    -1.0000011,
+                    0,
+                    1,
+                    0,
+                    1.0000011,
+                    0,
+                    0
+                ],
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        17,
+                        165,
+                        108
+                    ]
+                },
+                "Content": "https://www.roblox.com//asset/?id=88681656654589",
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    42,
+                    38.5,
+                    0.5
+                ],
+                "Material": "Brick",
+                "MaterialVariant": "glass",
+                "Size": [
+                    18.375101,
+                    26.664125,
+                    0.34628734
+                ],
+                "SmoothingAngle": 180,
+                "Transparency": 0.29999995,
+                "UnscaledVolInertiaDiags": [
+                    99883.44,
+                    118866.34,
+                    218716.1
+                ],
+                "UnscaledVolume": 808.5
+            }
+        }
+    ]
+}

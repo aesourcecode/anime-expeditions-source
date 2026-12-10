@@ -1,0 +1,258 @@
+{
+    "className": "Model",
+    "name": "Flower",
+    "properties": {
+        "ModelMeshCFrame": [
+            -108.080925,
+            -529.99805,
+            -296.3456,
+            -0.92334706,
+            0.030720161,
+            0.38280314,
+            0.012442247,
+            0.9986768,
+            -0.049967047,
+            -0.38376796,
+            -0.0412974,
+            -0.92268693
+        ],
+        "Scale": 1.3017738,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    -198.18945,
+                    15.190308,
+                    -335.29242
+                ],
+                "orientation": [
+                    [
+                        1,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        1
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "MeshPart",
+            "name": "Planta stylized2",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    -198.18994,
+                    16.392456,
+                    -335.29242,
+                    0.38268405,
+                    0,
+                    -0.9238803,
+                    0,
+                    1,
+                    0,
+                    0.9238804,
+                    0,
+                    0.38268417
+                ],
+                "CanCollide": false,
+                "DoubleSided": true,
+                "InitialSize": [
+                    2.244417,
+                    1.694357,
+                    2.220512
+                ],
+                "MeshContent": "rbxassetid://12091111456",
+                "Size": [
+                    5.1335745,
+                    3.875443,
+                    5.078898
+                ],
+                "UnscaledCofm": [
+                    -0.0359,
+                    0.11694294,
+                    0.017538201
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.7693514,
+                    1.1791137,
+                    0.7906378
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    0.010886874,
+                    -0.008684992,
+                    0.02665656
+                ],
+                "UnscaledVolume": 1.7038635,
+                "VertexCount": 645
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "flower",
+                    "properties": {
+                        "AlphaMode": "Transparency",
+                        "Color": [
+                            1,
+                            0.8196079,
+                            0.39607847
+                        ],
+                        "ColorMapContent": "rbxassetid://116765923912900",
+                        "EmissiveMaskContent": "rbxassetid://93904375277193",
+                        "EmissiveStrength": 3,
+                        "EmissiveTint": [
+                            1,
+                            0.9294118,
+                            0.57254905
+                        ],
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://112684244184390"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Bush ",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    -198.18921,
+                    15.98938,
+                    -335.29193,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    7.387661,
+                    5.939659,
+                    6.120388
+                ],
+                "MeshContent": "rbxassetid://105065614769578",
+                "Size": [
+                    6.7772164,
+                    4.3225503,
+                    5.6146493
+                ],
+                "SourceAssetId": 107168918155431,
+                "UnscaledCofm": [
+                    -0.11008982,
+                    -0.3517416,
+                    0.01992073
+                ],
+                "UnscaledVolInertiaDiags": [
+                    157.1316,
+                    230.2308,
+                    222.96964
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    3.5218074,
+                    23.99564,
+                    1.9041333
+                ],
+                "UnscaledVolume": 111.78128,
+                "VertexCount": 256
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "SurfaceAppearance",
+                    "properties": {
+                        "AlphaMode": "Transparency",
+                        "Color": [
+                            0.61960787,
+                            0.5137255,
+                            0.29803923
+                        ],
+                        "ColorMapContent": "rbxassetid://91745898168149",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://99255028293146"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "vessel",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    -198.18945,
+                    13.783081,
+                    -335.29266,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    1.0000011,
+                    0,
+                    0
+                ],
+                "Color": {
+                    "Color3uint8": [
+                        137,
+                        136,
+                        139
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2.0669522,
+                    1.1968318,
+                    2.0669527
+                ],
+                "Material": "Concrete",
+                "MaterialVariant": "concrete",
+                "MeshContent": "rbxassetid://112764664651085",
+                "PhysicalConfigData": {
+                    "SharedString": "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"
+                },
+                "Size": [
+                    4.6446605,
+                    3.1395152,
+                    4.6446605
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.20676118,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.25503552,
+                    0.4272263,
+                    0.25503555
+                ],
+                "UnscaledVolume": 0.6798363,
+                "VertexCount": 294
+            }
+        }
+    ]
+}

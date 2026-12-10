@@ -1,0 +1,48 @@
+{
+    "className": "Part",
+    "name": "PointpartlightEXPTRL",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            0.06542969,
+            32.539185,
+            172.5191,
+            0.99999243,
+            0,
+            -0.0041809613,
+            0,
+            1,
+            -0.00003658024,
+            0.00418096,
+            0.00003657996,
+            0.99999243
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Size": [
+            3,
+            3,
+            3
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "PointLight",
+            "name": "PointLight",
+            "properties": {
+                "Brightness": 2,
+                "Color": [
+                    0.25882354,
+                    0.82745105,
+                    1
+                ],
+                "Range": 36
+            }
+        }
+    ]
+}

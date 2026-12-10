@@ -1,0 +1,193 @@
+{
+    "className": "Model",
+    "name": "Model",
+    "properties": {
+        "ExplorerIconContent": {
+            "Content": "None"
+        },
+        "ModelMeshCFrame": [
+            -0.53149414,
+            117.369995,
+            -118.05451,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Scale": 2.6317196,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    -15.036377,
+                    657.593,
+                    -480.52576
+                ],
+                "orientation": [
+                    [
+                        -0.9998477,
+                        0,
+                        0.017452426
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        -0.017452426,
+                        0,
+                        -0.9998477
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "Part",
+            "name": "Glow2",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -15.036377,
+                    657.593,
+                    -480.52576,
+                    -0.9998477,
+                    0,
+                    0.017452426,
+                    0,
+                    1,
+                    0,
+                    -0.017452426,
+                    0,
+                    -0.9998477
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "EnableFluidForces": false,
+                "Massless": true,
+                "Size": [
+                    97.932274,
+                    81.91958,
+                    128.98485
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Attachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -0.9089601,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "ParticleEmitter",
+                            "properties": {
+                                "Brightness": 3.81,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.8156863,
+                                                    0.4392157,
+                                                    0.34509805
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.8156863,
+                                                    0.4392157,
+                                                    0.34509805
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "Rate": 1,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 75.13316,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 75.13316,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://107821950776778",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 4
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

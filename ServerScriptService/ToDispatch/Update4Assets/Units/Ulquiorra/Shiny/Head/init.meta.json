@@ -1,0 +1,131 @@
+{
+    "className": "Part",
+    "properties": {
+        "CFrame": [
+            234.65817,
+            5.0732713,
+            -23.395348,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Color": {
+            "Color3uint8": [
+                127,
+                127,
+                127
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "PivotOffset": [
+            0,
+            -4.5,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Size": [
+            2,
+            1,
+            1
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "4ba99f0c5ae13753cae98edf000036d7"
+    },
+    "children": [
+        {
+            "className": "SpecialMesh",
+            "name": "Mesh",
+            "properties": {
+                "Scale": [
+                    1.25,
+                    1.25,
+                    1.25
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "HairAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0.6,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "HatAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0.6,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "FaceFrontAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0,
+                    -0.6,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "FaceCenterAttachment"
+        }
+    ]
+}

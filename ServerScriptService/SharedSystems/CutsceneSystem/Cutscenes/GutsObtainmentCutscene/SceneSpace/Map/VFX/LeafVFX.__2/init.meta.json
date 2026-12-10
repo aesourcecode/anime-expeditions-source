@@ -1,0 +1,124 @@
+{
+    "className": "Part",
+    "name": "LeafVFX",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            -454.16174,
+            609.67175,
+            1490.5911,
+            0.99939084,
+            0,
+            0.03489983,
+            0,
+            1,
+            0,
+            -0.03489983,
+            0,
+            0.99939084
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Locked": true,
+        "Size": [
+            116.34865,
+            5.0058265,
+            27.024256
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "ParticleEmitter",
+            "name": "ParticleEmitter",
+            "properties": {
+                "Acceleration": [
+                    0,
+                    0,
+                    8.399978
+                ],
+                "Brightness": 1.955,
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.2784314,
+                                    0.49411765,
+                                    0.23921569
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.2784314,
+                                    0.49411765,
+                                    0.23921569
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "EmissionDirection": "Bottom",
+                "Enabled": false,
+                "Lifetime": {
+                    "NumberRange": [
+                        10,
+                        10
+                    ]
+                },
+                "RotSpeed": {
+                    "NumberRange": [
+                        -200,
+                        200
+                    ]
+                },
+                "Rotation": {
+                    "NumberRange": [
+                        -360,
+                        360
+                    ]
+                },
+                "Size": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 0,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.19950125,
+                                "value": 0.59499836,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.3678647,
+                                "value": 0,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 0,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "Speed": {
+                    "NumberRange": [
+                        8.0905905,
+                        8.0905905
+                    ]
+                },
+                "TextureContent": "rbxassetid://16272898113",
+                "TimeScale": 0.5
+            }
+        }
+    ]
+}

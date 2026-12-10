@@ -1,0 +1,110 @@
+{
+    "className": "Part",
+    "properties": {
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            119.13198,
+            1.5,
+            -2.0712223,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Color": {
+            "Color3uint8": [
+                127,
+                127,
+                127
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "Size": [
+            1,
+            2,
+            1
+        ],
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "48459e5fd8eb3809cae98edf00002ab3"
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "LeftFootAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Weld",
+            "name": "Leg Left Shoe",
+            "properties": {
+                "C0": [
+                    0.011299133,
+                    -0.9434614,
+                    -0.16385031,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "48459e5fd8eb3809cae98edf00002ab3",
+                "Rojo_Target_Part1": "4285cce08e4eb896cae98edf000006a6"
+            }
+        },
+        {
+            "className": "Weld",
+            "name": "Leg Left",
+            "properties": {
+                "C0": [
+                    0.004776001,
+                    0.026433825,
+                    -0.030560255,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "48459e5fd8eb3809cae98edf00002ab3",
+                "Rojo_Target_Part1": "4db8f4fb8d3a363ecae98edf00002e93"
+            }
+        }
+    ]
+}

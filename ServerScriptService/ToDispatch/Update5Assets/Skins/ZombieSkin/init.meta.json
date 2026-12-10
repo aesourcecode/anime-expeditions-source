@@ -1,0 +1,2004 @@
+{
+    "attributes": {
+        "SetupWorkflow": "UnitSetup",
+        "SourceModel": "Zombie",
+        "UploadState": "Verified",
+        "UploadedAssetId": "102898545705247"
+    },
+    "children": [
+        {
+            "className": "Model",
+            "name": "Model",
+            "properties": {
+                "ModelMeshCFrame": [
+                    46.91919,
+                    -24.173664,
+                    -511.24203,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "WorldPivotData": {
+                    "OptionalCFrame": {
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "orientation": [
+                            [
+                                1,
+                                0,
+                                0
+                            ],
+                            [
+                                0,
+                                1,
+                                0
+                            ],
+                            [
+                                0,
+                                0,
+                                1
+                            ]
+                        ]
+                    }
+                }
+            },
+            "attributes": {
+                "Rojo_Target_PrimaryPart": "3570f80b8baf60fbcae98edf00002a6e"
+            },
+            "children": [
+                {
+                    "className": "Humanoid",
+                    "name": "Humanoid",
+                    "properties": {
+                        "DisplayDistanceType": "None"
+                    },
+                    "children": [
+                        {
+                            "className": "Animator",
+                            "name": "Animator"
+                        },
+                        {
+                            "className": "HumanoidDescription",
+                            "name": "HumanoidDescription",
+                            "properties": {
+                                "BodyTypeScale": 0,
+                                "ProportionScale": 0
+                            },
+                            "children": [
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "LeftArm",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "LeftLeg",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "RightArm",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "RightLeg",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "Torso",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "Animations",
+                    "children": [
+                        {
+                            "className": "Animation",
+                            "name": "Run",
+                            "properties": {
+                                "AnimationContent": "rbxassetid://101226496806785"
+                            }
+                        },
+                        {
+                            "className": "Animation",
+                            "name": "Idle",
+                            "properties": {
+                                "AnimationContent": "rbxassetid://131871079103579"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Model",
+                    "name": "ToWeld",
+                    "properties": {
+                        "WorldPivotData": {
+                            "OptionalCFrame": {
+                                "position": [
+                                    -0.000015258789,
+                                    -0.29379773,
+                                    -0.12416077
+                                ],
+                                "orientation": [
+                                    [
+                                        1,
+                                        0,
+                                        0
+                                    ],
+                                    [
+                                        0,
+                                        1,
+                                        0
+                                    ],
+                                    [
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                ]
+                            }
+                        }
+                    },
+                    "children": [
+                        {
+                            "className": "Folder",
+                            "name": "WeldFolder",
+                            "children": [
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Right Arm",
+                                    "properties": {
+                                        "CFrame0": [
+                                            -0.0040740967,
+                                            0.6995754,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1
+                                        ]
+                                    },
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "35f808fe64306795cae98edf000027d2",
+                                        "Rojo_Target_Part1": "2ed791127b172ee7cae98edf00002b61"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Right Arm",
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "35f808fe64306795cae98edf000027d2",
+                                        "Rojo_Target_Part1": "4094ac900c5b0cc7cae98edf0000016a"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Left Arm",
+                                    "properties": {
+                                        "CFrame0": [
+                                            0.004058838,
+                                            0.6995754,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1
+                                        ]
+                                    },
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "11631cc60bd65cdccae98edf00000360",
+                                        "Rojo_Target_Part1": "1b0b6ddadfb1cf08cae98edf000029b8"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Left Arm",
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "11631cc60bd65cdccae98edf00000360",
+                                        "Rojo_Target_Part1": "32e773b8c585bd9ecae98edf0000204f"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Right Leg",
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "71635ea1f43e0cdecae98edf00001412",
+                                        "Rojo_Target_Part1": "1b9c759a02e0ced7cae98edf000025c3"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Right Leg",
+                                    "properties": {
+                                        "CFrame0": [
+                                            0,
+                                            0.25239396,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1
+                                        ]
+                                    },
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "71635ea1f43e0cdecae98edf00001412",
+                                        "Rojo_Target_Part1": "28eb81369e849c0ecae98edf00001961"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Left Leg",
+                                    "properties": {
+                                        "CFrame0": [
+                                            0,
+                                            0.25239396,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1
+                                        ]
+                                    },
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "59969b1823c49a3ecae98edf0000132c",
+                                        "Rojo_Target_Part1": "4a39f633f2927ad7cae98edf000022d0"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Left Leg",
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "59969b1823c49a3ecae98edf0000132c",
+                                        "Rojo_Target_Part1": "0f7950445a7cf7a7cae98edf0000142d"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Torso",
+                                    "properties": {
+                                        "CFrame0": [
+                                            0.009506226,
+                                            0.04692173,
+                                            -0.014129639,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1
+                                        ]
+                                    },
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "1469be2a022fae49cae98edf00002261",
+                                        "Rojo_Target_Part1": "62f77ec49678921acae98edf000011cc"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Torso",
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "1469be2a022fae49cae98edf00002261",
+                                        "Rojo_Target_Part1": "41d1cea118ccc2adcae98edf000021d2"
+                                    }
+                                },
+                                {
+                                    "className": "WeldConstraint",
+                                    "name": "Head",
+                                    "properties": {
+                                        "CFrame0": [
+                                            0.012939453,
+                                            0.047338486,
+                                            -0.12411499,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1
+                                        ]
+                                    },
+                                    "attributes": {
+                                        "Rojo_Target_Part0": "366850c8fe626bf9cae98edf00001612",
+                                        "Rojo_Target_Part1": "5a97d7ae5c536cd3cae98edf00003738"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Arm.005",
+                            "properties": {
+                                "CFrame": [
+                                    1.5,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1,
+                                    2,
+                                    1
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://78926266668575",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WBoAA0FAIIFFSGgJ+mje1C/MWlGgmzCo2IV1vvzKuZFxpcgFO/z7h+SnQL4pkuitl152i6JmlSyQJUwkMYOaQzQxu6DohAOJSEoNB7pTVp50o9vcKUBjxBQnH/wXyaoAcohy6zWO7AqoLEbYVQoMFrUlqsBZ8wpBQ5zb0NotdOhCyq99aNj268vMv2DcsSLYPwVLDg5eEq57C7bYaI90SoWNy04e5MG"
+                                },
+                                "Size": [
+                                    1,
+                                    2,
+                                    1
+                                ],
+                                "TextureContent": "rbxassetid://85482555042995",
+                                "UnscaledVolInertiaDiags": [
+                                    0.80675393,
+                                    0.32098764,
+                                    0.80675393
+                                ],
+                                "UnscaledVolume": 1.9676651,
+                                "VertexCount": 36
+                            },
+                            "attributes": {
+                                "Rojo_Id": "4094ac900c5b0cc7cae98edf0000016a",
+                                "UnitSetupLimb": "Right Arm"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Plane.004",
+                            "properties": {
+                                "CFrame": [
+                                    0.009506226,
+                                    0.04692173,
+                                    -0.014129639,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    2.2834663,
+                                    2.1694288,
+                                    1.160674
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://113400694355324",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WDUCq04ANpTMBQ8IJybDgNTKy0xbE3JbME7gha5aBUf0IaWhgwTuLaTmxsBqrpvqf6o7NhcRJjLlcaLiC+UkzFcQoRyhK0dPQE1ATABa3DVn5qNlCBPY8h4J2zzt1GKrxWVYF/JrS3FGfweux8/QwBnvUnhAi0pJ8FOj548s4GYMHz5iWc7dX0tqodac5DJ94MBYSA2jL8TdvlOdRkiDOrUmdvFJrjacsCZL2v8OveTk7aKMs8gnsjRS1bL0E/5rLR84tDEIHQp9ahrQIM/BQibt4o+Bzqoxfzi3BpWdRgTaN+FAo73vWEy4Hfo9FSP8Cib3VdDmciyvAIMRrsYqL0uHgoaYRszu+qZIuawggXRTCnPxlJmHsBbNidpAGBEJGYof3SSQCUxEjYcixWpVBIFEtxFiuyrAyYYbPbjayplVkRH5RIZiD5E1DB+krfhiAVFKjFR/oDMsEewYsvp159hGmqP5BF3etLTvwq8P/Vb8/Tk+L9NXLIMRIWT5Z2rjFaVZQCJY1mWfQLUXfTk5UpOVXzqN7optzDZVqB8PJTmWWhDmxphyLemSPeGv6zLqSntFIFQvNtnWU8KrfE0uirPq9wJp2lk4GpA3nyvZ2iD6QFxNdrr86fodmvzdG+VjG3NzjQS3sbEYjBbrg22Sf44UmQXT8JP/UK3CtBx/bTLzYrz+NI4NzIfOGCyj2UIw6NRZbZbHqN7x4LUYdwkuaFSWw1PFdabmHwW4AxBirQUYbuwRI8XYxN5VOhYkTDkLToFsRbzWLoai8keZJgZ6t+jHV9988W/AzS0bZnOYQS31ZtBKcB21rrYnnU/3K7jxuRg91QAmriNus+JCAU/K2vD75aekDAJfcqXdZXlesG208CBIv7Za/BbB05icaguVRID/a/wm0OVSV3AGthrM698ThSQSlLSl/FAuQ4ZHwGXZI/XpmueQb+dlx9hMaEe1kR994Z0x4X3t57gtR5Y1Zp/b78fYI7pqQtVWj9WvwZH9WVATK9DBu176DrbCJHzeVcKm5Dmpnxbr+VE/Z068W/3ktfTknN1puNVd8fkS5uqiePaiJHSjMwj7/rWaHxJrmAr0InmuPE4HvH+ZiHcmm0gPK9DCE+6bo6RmPIhKD3qzAM0nMUbkzfhQKuvHJCdRtGjT4XPwpRnUirG6f6Q4NJpQDCnumvcZMCADsMT7CoMtwc1WOAixDBwtxucols5fi3x6fblRqBWXzuTdQKeQkLz1M2OYrjV+mW0itOxRZX/c+CFow3K8TghvxpLFbFrk3Yew2O6FZzrledYyPA247niXJ81xy4S2ZdjQx/xOcf1nsT7CiT1Lqd1WzGnjh0L25qdt1ub53ur1N47tn1sEY+XSxN/t6/+PErM3+MZ/+wp9noLqr7LCfVYscxv40LlZ0uup5FOPG2l97MeiM8+Dnkyn0Me+rekWPksEVLeavX7ISdd34SD6OOEwB774/dYSLvHNrK9CkWd7/rSvduNIn8NIX6lKO4jQSb+VFjoqRIZn+qu7pOugPX3cfQVbG14o05QPFEw21PL/Xnr0yTF2IRqVAVd/O9Ri6+6WfJfnu1DgPP0NhYRXcAah9eOyXq7SDRpWK+6EK6+etASKCdXWVmewAVDMyW1rYFVemkvxlxZ1PZ46ETgEJ/VhuHvjqj/xYjlocKQkCQJg74rS/V9bjo5X37S+bJPe26arSeC9Ga5MD3Oe1awKoRH2eq+2qlZVeP4XwRe2oErqAEVYtyIVRApSVKQNAYhLWEGQVZ1cVSNSJa0HFPTvrO1ao6l6rTTpb5Jv9LtjykWcWvjUMdvlsQzWTCa08Wa79hevyBp9XMc9hRet5feR7Be49Q2T8gvwy8FF4wguJKk5u3xt2Ovjv4cHz52yRGKG8znCfsTdmHqsH3RY6zw7YTWjh5sKjKjcB77DbJnfrBrHz4h3r+pMc1vcVeQMWarAVXLzt3nbmC5I4qBy3wtMF+Kr5l4W/I7XPhjtSL8+G128uhOHp83ZHaJuepelP+EFfM5xi3XrjnBYULlUM0iHvaRh+tFxnl66e+k3Hf8D6e7Oa/0wvgpic1UQ/upK9HnWoOiL2cD/IOaw5C/UUv8n/B+B56g6ELfoTj9wEi9++13ihLsZK6qvYGdz1Uh8PFm0AG5Lw4VsK6F3gDhksFgedWyP2WgC+tt3n2gGVexu7PRNYsx1UQ8nEOcZmbwegj0Ibv8NfHz6njctX9j7cJmhJ2dfbT+/5J+X6HnkKO+oMXk95vIfwSPXBXrsCjv3WlkWBba/xk9ndJinVcv35H4iDH44cwwpWXsdSd6u8lObFvtCLUarl1EfBFvQwHvRB26vjbE2+6d8IS/8xHDk/eKr3uYE+y+pdS3f0rZM3QIk2U6I42z11ivuxe1kC3UKYsfQFsbryKwWSn+24qXEwK+nMFgcXg="
+                                },
+                                "PivotOffset": [
+                                    -0.0023231506,
+                                    -0.001152277,
+                                    0.009197187,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1
+                                ],
+                                "Size": [
+                                    2.2834663,
+                                    2.1694288,
+                                    1.160674
+                                ],
+                                "TextureContent": "rbxassetid://116478683296540",
+                                "UnscaledCofm": [
+                                    -0.002374176,
+                                    -0.1442943,
+                                    0.01300992
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    1.7653936,
+                                    2.2109182,
+                                    3.0338402
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.0073706754,
+                                    0.000043957534,
+                                    -0.017774332
+                                ],
+                                "UnscaledVolume": 4.3334365,
+                                "VertexCount": 220
+                            },
+                            "attributes": {
+                                "Rojo_Id": "62f77ec49678921acae98edf000011cc",
+                                "UnitSetupLimb": "Torso"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "d23qefe3f.001",
+                            "properties": {
+                                "CFrame": [
+                                    0.012939453,
+                                    1.5473385,
+                                    -0.12411499,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.6660423,
+                                    1.7301335,
+                                    1.7405107
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://140259447657018",
+                                "PhysicalConfigData": {
+                                    "SharedString": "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"
+                                },
+                                "PivotOffset": [
+                                    0.023605347,
+                                    -0.11876249,
+                                    -0.37075883,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.6660423,
+                                    1.7301335,
+                                    1.7405107
+                                ],
+                                "TextureContent": "rbxassetid://85482555042995",
+                                "UnscaledCofm": [
+                                    0.0050666993,
+                                    0.09603578,
+                                    0.0020550073
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.7642434,
+                                    0.72808826,
+                                    0.6583098
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.0014397746,
+                                    0.0070598125,
+                                    -0.04402977
+                                ],
+                                "UnscaledVolume": 2.4528484,
+                                "VertexCount": 1480
+                            },
+                            "attributes": {
+                                "Rojo_Id": "5a97d7ae5c536cd3cae98edf00003738",
+                                "UnitSetupLimb": "Head"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Torso.004",
+                            "properties": {
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    2,
+                                    2,
+                                    1
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://81114415231234",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WB0Av0JAPLKJyyAqels9wPgeBv1fSeEdkGXZnEIxQb0Q8cRE0e7vPQoca0Dv7f5dAmQKiNeKZFG/x6+nxFpZDUeBhuRSquzZdJ1uDhcrpJ7VHL9/Q/fv4fvh2+NSBuRims8ztV5rOtsCVwabLtMuuCzlUkMAudRFBEQStNMzsTDKgYEGEwCwqgLAwVmcnW2JFIoWduqsz3S6AtwkGBhBNsFth9sL9gOCFaoMapCkla2tgOwLBgh64EgRZjEqFDS7BlHwXQit08noGnMTvRx7sP0opaPXR+fSXzgGT9Ounltt0yFOCJy4xFY9Xd2mE8XLwzFDNES7JTjVK6HWPu/MTsZ4jMk5MnuRmwLAeN5jAxNnraks7Vr6M7Z8aK41e1E3C22UHqflrSNowfJq0+NRauW4rDdWzyg3JTnRmaJrFiSMRsygBo="
+                                },
+                                "Size": [
+                                    2,
+                                    2,
+                                    1
+                                ],
+                                "TextureContent": "rbxassetid://85482555042995",
+                                "UnscaledVolInertiaDiags": [
+                                    1.630062,
+                                    1.6300622,
+                                    2.6096742
+                                ],
+                                "UnscaledVolume": 3.959215,
+                                "VertexCount": 37
+                            },
+                            "attributes": {
+                                "Rojo_Id": "41d1cea118ccc2adcae98edf000021d2",
+                                "UnitSetupLimb": "Torso"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Arm.015",
+                            "properties": {
+                                "CFrame": [
+                                    -1.4959412,
+                                    0.6995754,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.1292114,
+                                    0.81483483,
+                                    1.2437923
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://120362284004306",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WCgA20SAJQWBAAAAFqkGCxEATiKEL8ImdC+ljQfvz8AmdA+P8ItBQW1rdbZVAHlbbVchVr8L7NnVqmqAou2zpaqeFt21aoCF/bk0pcPSYmfPua7w75rkxU+AOMmr74rz8q+546rfyGuPo7pEfMRrz7nZbTk/b6MPWQ+e+bJgHfkPr1rtk53Az/mF41Ijvu+Rpilvkik+z7hksm+dpIQvzgoKT4TpK10jOa+39STPpmCBL8i5R2+KiO5h1YouiOivjW8u/Z8C7/QJlq+W48Fv7MYmqfovtRqttbaKte+R9G4vla4E7/aNia+23qpQM7nvOEsqyyWDr9ApsG+rGv/vpAzwgBQ/7gC7fW+veaGvtsEDT8AlsM6Pz8+sbVkPsKJlz44Pj8/Pz4+TLr1Pl23oeodBD+4It89Pz+ZVPu+TAm9TIb7Ppt+BD8/P7MgfzjB6ZurvnbpHT+vgLNulOY+zHqfvmrgwlgyBr+tQN89ACB/OHeosTEyNlOVpMYwB1CMjEjVHWFEiIgZjDbtZxjgwPhDdJcnG7IzDLHEzN+2R5szy1r5+vhHrW4pXhQXF7h9PKEve9coXUh+TO0f3TXuH7eL8n2I94uFaesbsyt5wzI3q3mn/Sfy3JD8At4PU4ZuyC1P3wbbd6RY76nQFOh95LYkZ8J354wbNjpId+Snv7sayPKHXvOvmnNfx6edj5j2Aho3jefRM2VnPoPP0JJf/B8B0/sGJ0NXb8jVtHTiDrJIAF/Z/K0bg5F5S4R4Q3w4/n/qSYZSWQguZGXvIQOAJWFWDAU="
+                                },
+                                "PivotOffset": [
+                                    0.016674042,
+                                    -0.05940652,
+                                    -0.053775117,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.1292114,
+                                    0.81483483,
+                                    1.2437923
+                                ],
+                                "TextureContent": "rbxassetid://116478683296540",
+                                "UnscaledCofm": [
+                                    0.0006729407,
+                                    0.013653571,
+                                    0.0041285455
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.1261299,
+                                    0.1651143,
+                                    0.11379377
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    0.0014745744,
+                                    0.00015424124,
+                                    0.0010714615
+                                ],
+                                "UnscaledVolume": 0.82521826,
+                                "VertexCount": 125
+                            },
+                            "attributes": {
+                                "Rojo_Id": "1b0b6ddadfb1cf08cae98edf000029b8",
+                                "UnitSetupLimb": "Left Arm"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Leg.017",
+                            "properties": {
+                                "CFrame": [
+                                    -0.5,
+                                    -1.747606,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.0828667,
+                                    1.5128154,
+                                    1.128004
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://132065464483463",
+                                "PhysicalConfigData": {
+                                    "SharedString": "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"
+                                },
+                                "PivotOffset": [
+                                    -0.005466461,
+                                    -0.15298462,
+                                    -0.13444318,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.0828667,
+                                    1.5128154,
+                                    1.128004
+                                ],
+                                "TextureContent": "rbxassetid://116478683296540",
+                                "UnscaledCofm": [
+                                    0.0020153034,
+                                    0.026232878,
+                                    0.005344158
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.4098714,
+                                    0.27986795,
+                                    0.3998397
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    0.0022162495,
+                                    -0.000027703225,
+                                    0.0056358096
+                                ],
+                                "UnscaledVolume": 1.5511817,
+                                "VertexCount": 147
+                            },
+                            "attributes": {
+                                "Rojo_Id": "4a39f633f2927ad7cae98edf000022d0",
+                                "UnitSetupLimb": "Left Leg"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Arm.016",
+                            "properties": {
+                                "CFrame": [
+                                    -1.5,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1,
+                                    2,
+                                    1
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://101882953530023",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WBoAA0FAIIFFSGgJ+mje1C/MWlGgmzCo2IV1vvzKuZFxpcgFO/z7h+SnQL4pkuitl152i6JmlSyQJUwkMYOaQzQxu6DohAOJSEoNB7pTVp50o9vcKUBjxBQnH/wXyaoAcohy6zWO7AqoLEbYVQoMFrUlqsBZ8wpBQ5zb0NotdOhCyq99aNj268vMv2DcsSLYPwVLDg5eEq57C7bYaI90SoWNy04e5MG"
+                                },
+                                "Size": [
+                                    1,
+                                    2,
+                                    1
+                                ],
+                                "TextureContent": "rbxassetid://85482555042995",
+                                "UnscaledVolInertiaDiags": [
+                                    0.80675393,
+                                    0.32098764,
+                                    0.80675393
+                                ],
+                                "UnscaledVolume": 1.9676651,
+                                "VertexCount": 36
+                            },
+                            "attributes": {
+                                "Rojo_Id": "32e773b8c585bd9ecae98edf0000204f",
+                                "UnitSetupLimb": "Left Arm"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Leg.004",
+                            "properties": {
+                                "CFrame": [
+                                    0.5,
+                                    -1.747606,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.0828667,
+                                    1.5128154,
+                                    1.128004
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://88987049897972",
+                                "PhysicalConfigData": {
+                                    "SharedString": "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"
+                                },
+                                "PivotOffset": [
+                                    0.005466461,
+                                    -0.15298462,
+                                    -0.13444318,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.0828667,
+                                    1.5128154,
+                                    1.128004
+                                ],
+                                "TextureContent": "rbxassetid://116478683296540",
+                                "UnscaledCofm": [
+                                    -0.0020153034,
+                                    0.026232878,
+                                    0.005344158
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.4098714,
+                                    0.27986795,
+                                    0.3998397
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.0022162495,
+                                    0.000027703225,
+                                    0.0056358096
+                                ],
+                                "UnscaledVolume": 1.5511817,
+                                "VertexCount": 147
+                            },
+                            "attributes": {
+                                "Rojo_Id": "28eb81369e849c0ecae98edf00001961",
+                                "UnitSetupLimb": "Right Leg"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Leg.003",
+                            "properties": {
+                                "CFrame": [
+                                    0.5,
+                                    -2,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1,
+                                    2,
+                                    1
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://100539878863461",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WBUAdUHADJJIy2AxWkMmX64sa/h4e6ROn0psOsTh2f4SAwUAGKwQadwEsr5gTk4cGVpEiESkgJRDiME69zq5GJFcVKmYeRjVMq0l+5GCCRU3sCl2ykoXcMCCJB/XlTnRivK2To3WCeHDWE/rJdm8BDoFpUBi1XgOFxTBvIUrgl+XhTlx38/L6LyhjoEw+TnR/yMP/E7AUKoITJJo/3YDsBUEFE3YAzJKGPmn3bEfOTrWg4v65JvKgmHgfGVf0BDKC/Sq4SZHc0G7olwjgDON0ljvxebOKqeW++oduyQl30BQtvrxMEj5VoVxhteL/VM+m4ATzyd+svTrWS5EdwWVwM="
+                                },
+                                "Size": [
+                                    1,
+                                    2,
+                                    1
+                                ],
+                                "TextureContent": "rbxassetid://85482555042995",
+                                "UnscaledVolInertiaDiags": [
+                                    0.80675393,
+                                    0.32098767,
+                                    0.80675393
+                                ],
+                                "UnscaledVolume": 1.9676651,
+                                "VertexCount": 37
+                            },
+                            "attributes": {
+                                "Rojo_Id": "1b9c759a02e0ced7cae98edf000025c3",
+                                "UnitSetupLimb": "Right Leg"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Leg.018",
+                            "properties": {
+                                "CFrame": [
+                                    -0.5,
+                                    -2,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1,
+                                    2,
+                                    1
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://119486383590390",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WBIAaUHAJLIICuAxWkM3BdzZmzvZHRXjpohJQwNN2jATcB1DMDUpWGAww8c80ZrhVEUaDsFa7ggAEJKrKdRpkXZ7xMpCYqU9CbVYsXJOSvuWusH5+6sGF1qYmbFKKyY9kx+WCNvgqXwcDAWjUbhUKZLpQlAErDboFhxMv6z26C1fvsCBPLmH/yH3/mZQKhxLiISwz7bAaBOUELmATCQiCnDAwtGj001/wqN2NnMmx23H+kbhz/Nh6qxo2i+p3/+wOvUpxSHDbbYkPXb63kJab9P9LFVrY33Rz2xHtKBiWiUiMrHddaAMsGsNqSfC3lfKG+skn4CBR7mqgE="
+                                },
+                                "Size": [
+                                    1,
+                                    2,
+                                    1
+                                ],
+                                "TextureContent": "rbxassetid://85482555042995",
+                                "UnscaledVolInertiaDiags": [
+                                    0.80675393,
+                                    0.32098767,
+                                    0.80675393
+                                ],
+                                "UnscaledVolume": 1.9676651,
+                                "VertexCount": 33
+                            },
+                            "attributes": {
+                                "Rojo_Id": "0f7950445a7cf7a7cae98edf0000142d",
+                                "UnitSetupLimb": "Left Leg"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Arm.004",
+                            "properties": {
+                                "CFrame": [
+                                    1.4959259,
+                                    0.6995754,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.1292114,
+                                    0.81483483,
+                                    1.2437923
+                                ],
+                                "Massless": true,
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://90135125885862",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WDkAo0SACQaAwAAAEsAAACKAAAAHgAAADgAEQEAACQAAACEAxC/CJnQvpY0H78AihA/AJnQPpY0Hz9CXQoK6rOlpwWgbrvLLbTF67ZeaihaUMAodVNby3Lbs29vAQC6I6I+Nby7vgAAAAAi5R0+AFYor74rz8q5h6sqI64+jukRv7Tk/b4i5R0+mqfoPtRqtj50jOZbjwU/sxiNihA/kDPCvkiO+75GmKW+LJYOP0Cmwb6sa/++2irXPkfRuL5WuBO/QM7nPOEs2jYmPtt6qbbWkz6ZggS/Au31Pr3mhr7bBA2/a5MVvvMRrz7nZRF/IeeO4yZJiZ++5rvDvgBQ/7gbAMi+brzHUG0Kv/X0Z053A7/mF4B35L69a7aMPWS+e+bJOCgpvhOkrUik+77hksm+dpIQv0iO+0aYpb7f1NVUkb2AsynIs+T9PokAv76fyry6I6I+17q7uS4GP7gi3z1bjwU/5heNzHqfPlTgwpqn6D4gfzhulOY/74QVvhAvTIb7P6Iuwt/Ukz6bfgQ/mVT7PmEJvb52khA/XSgmPrp5P7wZP5t+BAmdP1eooY1ijIiiIClqZVgDcEwwQ7QeMM6huSlmDaf4tsfTa4rqj/KLf/pPhrvMTKWL3kZjecQZd9cUDx7u0D9CmmCE0TOW1wwO/1z28LfPALjqma+kp9w1QfZSv4CTCztYnw874yQ6/NB7h5e9h+GcxSeDhxBaWP3+Pdj0skIvaLnC+rr/yXWrTjTbYVI8dJchTYB+Mm1+LHTHNkbvZc4M/BJdab4Eak/5aQXmTsw0"
+                                },
+                                "PivotOffset": [
+                                    -0.016674042,
+                                    -0.05940652,
+                                    -0.053775117,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.1292114,
+                                    0.81483483,
+                                    1.2437923
+                                ],
+                                "TextureContent": "rbxassetid://116478683296540",
+                                "UnscaledCofm": [
+                                    -0.0006729407,
+                                    0.013653571,
+                                    0.0041285455
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.1261299,
+                                    0.1651143,
+                                    0.11379377
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.0014745744,
+                                    -0.00015424124,
+                                    0.0010714615
+                                ],
+                                "UnscaledVolume": 0.82521826,
+                                "VertexCount": 129
+                            },
+                            "attributes": {
+                                "Rojo_Id": "2ed791127b172ee7cae98edf00002b61",
+                                "UnitSetupLimb": "Right Arm"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Torso",
+                    "properties": {
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "LeftParamA": 0,
+                        "LeftParamB": 0,
+                        "LeftSurface": "Weld",
+                        "Massless": true,
+                        "RightParamA": 0,
+                        "RightParamB": 0,
+                        "RightSurface": "Weld",
+                        "Size": [
+                            2,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "1469be2a022fae49cae98edf00002261"
+                    },
+                    "children": [
+                        {
+                            "className": "Decal",
+                            "name": "roblox",
+                            "properties": {
+                                "ResampleMode": {
+                                    "Enum": 0
+                                }
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "NeckAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "BodyFrontAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0,
+                                    -0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "BodyBackAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "LeftCollarAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    -1,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "RightCollarAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    1,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "WaistFrontAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    -0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "WaistCenterAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "WaistBackAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Right Shoulder",
+                            "properties": {
+                                "C0": [
+                                    1,
+                                    0.5,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ],
+                                "C1": [
+                                    -0.5,
+                                    0.5,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "1469be2a022fae49cae98edf00002261",
+                                "Rojo_Target_Part1": "35f808fe64306795cae98edf000027d2"
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Left Shoulder",
+                            "properties": {
+                                "C0": [
+                                    -1,
+                                    0.5,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0
+                                ],
+                                "C1": [
+                                    0.5,
+                                    0.5,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "1469be2a022fae49cae98edf00002261",
+                                "Rojo_Target_Part1": "11631cc60bd65cdccae98edf00000360"
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Right Hip",
+                            "properties": {
+                                "C0": [
+                                    1,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ],
+                                "C1": [
+                                    0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "1469be2a022fae49cae98edf00002261",
+                                "Rojo_Target_Part1": "71635ea1f43e0cdecae98edf00001412"
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Left Hip",
+                            "properties": {
+                                "C0": [
+                                    -1,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0
+                                ],
+                                "C1": [
+                                    -0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "1469be2a022fae49cae98edf00002261",
+                                "Rojo_Target_Part1": "59969b1823c49a3ecae98edf0000132c"
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Neck",
+                            "properties": {
+                                "C0": [
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "C1": [
+                                    0,
+                                    -0.5,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "1469be2a022fae49cae98edf00002261",
+                                "Rojo_Target_Part1": "366850c8fe626bf9cae98edf00001612"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "HumanoidRootPart",
+                    "properties": {
+                        "Anchored": true,
+                        "BottomSurface": "Smooth",
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "FormFactor": "Symmetric",
+                        "LeftParamA": 0,
+                        "LeftParamB": 0,
+                        "RightParamA": 0,
+                        "RightParamB": 0,
+                        "Size": [
+                            2,
+                            2,
+                            1
+                        ],
+                        "TopSurface": "Smooth",
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "3570f80b8baf60fbcae98edf00002a6e"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "RootAttachment"
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "RootJoint",
+                            "properties": {
+                                "C0": [
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "C1": [
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "3570f80b8baf60fbcae98edf00002a6e",
+                                "Rojo_Target_Part1": "1469be2a022fae49cae98edf00002261"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Head",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1.5,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Massless": true,
+                        "PivotOffset": [
+                            0,
+                            -4.5,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "Size": [
+                            2,
+                            1,
+                            1
+                        ],
+                        "TopSurface": "Smooth",
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "366850c8fe626bf9cae98edf00001612"
+                    },
+                    "children": [
+                        {
+                            "className": "SpecialMesh",
+                            "name": "Mesh",
+                            "properties": {
+                                "Scale": [
+                                    1.25,
+                                    1.25,
+                                    1.25
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "HairAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0.6,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "HatAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0.6,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "FaceFrontAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0,
+                                    -0.6,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "FaceCenterAttachment"
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Left Arm",
+                    "properties": {
+                        "CFrame": [
+                            -1.5,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Massless": true,
+                        "Size": [
+                            1,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "11631cc60bd65cdccae98edf00000360"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "LeftShoulderAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "LeftGripAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Right Arm",
+                    "properties": {
+                        "CFrame": [
+                            1.5,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Massless": true,
+                        "Size": [
+                            1,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "35f808fe64306795cae98edf000027d2"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "RightShoulderAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "RightGripAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Left Leg",
+                    "properties": {
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            -0.5,
+                            -2,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Massless": true,
+                        "Size": [
+                            1,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "59969b1823c49a3ecae98edf0000132c"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "LeftFootAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Right Leg",
+                    "properties": {
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            0.5,
+                            -2,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Massless": true,
+                        "Size": [
+                            1,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "71635ea1f43e0cdecae98edf00001412"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "RightFootAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

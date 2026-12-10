@@ -1,0 +1,104 @@
+{
+    "className": "StarterGui",
+    "properties": {
+        "ClipsDescendantsSupportsRotation": "Enabled",
+        "VirtualCursorMode": "Enabled"
+    },
+    "children": [
+        {
+            "className": "ScreenGui",
+            "name": "Main",
+            "properties": {
+                "DisplayOrder": -1,
+                "InputSinkEnabled": {
+                    "Enum": 0
+                },
+                "ResetOnSpawn": false,
+                "ScreenInsets": "DeviceSafeInsets",
+                "ZIndexBehavior": "Sibling"
+            },
+            "children": [
+                {
+                    "className": "Folder",
+                    "name": "Sounds",
+                    "properties": {
+                        "ExplorerIconContent": {
+                            "Content": "None"
+                        }
+                    }
+                },
+                {
+                    "className": "Frame",
+                    "name": "Notifications",
+                    "properties": {
+                        "AnchorPoint": [
+                            0.5,
+                            0.5
+                        ],
+                        "BackgroundColor3": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "BackgroundTransparency": 1,
+                        "BorderColor3": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "BorderSizePixel": 0,
+                        "Position": {
+                            "UDim2": [
+                                [
+                                    0.5,
+                                    0
+                                ],
+                                [
+                                    0.26014656,
+                                    0
+                                ]
+                            ]
+                        },
+                        "Size": {
+                            "UDim2": [
+                                [
+                                    0.7,
+                                    0
+                                ],
+                                [
+                                    0.029706866,
+                                    0
+                                ]
+                            ]
+                        },
+                        "ZIndex": 99
+                    }
+                }
+            ]
+        },
+        {
+            "className": "ScreenGui",
+            "name": "ViewportFrameEditor » Output",
+            "properties": {
+                "InputSinkEnabled": {
+                    "Enum": 0
+                }
+            }
+        },
+        {
+            "className": "ScreenGui",
+            "name": "Reference",
+            "properties": {
+                "ClipToDeviceSafeArea": false,
+                "InputSinkEnabled": {
+                    "Enum": 0
+                },
+                "ScreenInsets": "None",
+                "Tags": [
+                    "AlwaysEnabled"
+                ],
+                "ZIndexBehavior": "Sibling"
+            }
+        }
+    ]
+}

@@ -1,0 +1,207 @@
+{
+    "className": "Model",
+    "name": "SkyTree1",
+    "properties": {
+        "LevelOfDetail": "SLIM",
+        "ModelMeshCFrame": [
+            3233.2734,
+            719.9915,
+            1513.7118,
+            -0.34202027,
+            0,
+            0.93969434,
+            0,
+            1,
+            0,
+            -0.93969357,
+            0,
+            -0.34202042
+        ],
+        "ModelMeshSize": [
+            685.5801,
+            709.51465,
+            423.0086
+        ],
+        "ModelStreamingMode": "PersistentPerPlayer",
+        "Scale": 1.4538805,
+        "SlimHash": {
+            "SharedString": "MzUzNjMyNjY3M2NiNGZhYjNhY2UwMzA4YzAzZWVmMzc="
+        },
+        "SourceAssetId": 113997164628906,
+        "Tags": [
+            "PPR"
+        ],
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    233.2727,
+                    719.9917,
+                    1513.715
+                ],
+                "orientation": [
+                    [
+                        -0.34202072,
+                        0,
+                        0.9396938
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        -0.9396937,
+                        0,
+                        -0.3420207
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "MeshPart",
+            "name": "trunk summon",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    261.61694,
+                    644.87024,
+                    1570.2036,
+                    -0.3420208,
+                    0,
+                    0.9396953,
+                    0,
+                    1,
+                    0,
+                    -0.9396945,
+                    0,
+                    -0.34202096
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    57.57415,
+                    61.80176,
+                    37.712677
+                ],
+                "MeshContent": "rbxassetid://75319680201644",
+                "RenderFidelity": "Precise",
+                "Size": [
+                    521.0141,
+                    559.2715,
+                    341.27957
+                ],
+                "UnscaledCofm": [
+                    -9.358741,
+                    -5.4388967,
+                    3.3399904
+                ],
+                "UnscaledVolInertiaDiags": [
+                    623035.94,
+                    740444.7,
+                    993910.25
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -408842.5,
+                    -88636.46,
+                    -77218.69
+                ],
+                "UnscaledVolume": 4360.25
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "trunk",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://111104906451759",
+                        "NormalMapContent": "rbxassetid://115609265336644",
+                        "RoughnessMapContent": "rbxassetid://92266116665849",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://133441286345510"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Leaf smmn",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    233.2727,
+                    863.0977,
+                    1513.715,
+                    -0.3420208,
+                    0,
+                    0.9396953,
+                    0,
+                    1,
+                    0,
+                    -0.9396945,
+                    0,
+                    -0.34202096
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    302.72156,
+                    186.91174,
+                    186.78137
+                ],
+                "MeshContent": "rbxassetid://122747481362181",
+                "RenderFidelity": "Precise",
+                "Size": [
+                    685.57874,
+                    423.30225,
+                    423.00702
+                ],
+                "UnscaledCofm": [
+                    4.9217405,
+                    -11.155785,
+                    -0.50216854
+                ],
+                "UnscaledVolInertiaDiags": [
+                    8514035700,
+                    14773306000,
+                    15559197000
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -2814326500,
+                    2529176300,
+                    904386200
+                ],
+                "UnscaledVolume": 3020441.5
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "leafsv2",
+                    "properties": {
+                        "AlphaMode": "Transparency",
+                        "Color": [
+                            0.30980393,
+                            0.5686275,
+                            0.16862746
+                        ],
+                        "ColorMapContent": "rbxassetid://122292329796048",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://98724777412385"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,164 @@
+{
+    "className": "MeshPart",
+    "properties": {
+        "Anchored": true,
+        "CFrame": [
+            -74.014404,
+            33.32135,
+            123.65378,
+            0.33158022,
+            0,
+            0.94342816,
+            0,
+            1,
+            0,
+            -0.94342816,
+            0,
+            0.33158022
+        ],
+        "CastShadow": false,
+        "Color": {
+            "Color3uint8": [
+                182,
+                145,
+                116
+            ]
+        },
+        "InertiaMigrated": false,
+        "InitialSize": [
+            3.0128212,
+            1.2630229,
+            0.100000136
+        ],
+        "Material": "Neon",
+        "MeshContent": "rbxassetid://108593566347560",
+        "Size": [
+            20.814672,
+            8.725843,
+            0.69087076
+        ],
+        "UnscaledCofm": [
+            0.14728169,
+            -0.14354156,
+            0
+        ],
+        "UnscaledVolInertiaDiags": [
+            0.009722839,
+            0.06292269,
+            0.07248339
+        ],
+        "UnscaledVolInertiaOffDiags": [
+            -0.00031522146,
+            0,
+            0
+        ],
+        "UnscaledVolume": 0.09598663,
+        "VertexCount": 3223
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "1",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -7.0653567,
+                    0.78344584,
+                    0,
+                    -1,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "12b92e2085bac3c4cae98edf000036dd"
+            },
+            "children": [
+                {
+                    "className": "Beam",
+                    "name": "Beam",
+                    "properties": {
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0,
+                                            0,
+                                            0
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0,
+                                            0,
+                                            0
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "Enabled": false,
+                        "Tags": [
+                            "HQMLobby"
+                        ],
+                        "TextureContent": "rbxassetid://1075864321",
+                        "TextureSpeed": 0,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0.3,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 0.3,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 28.80088,
+                        "Width1": 28.80088
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "12b92e2085bac3c4cae98edf000036dd",
+                        "Rojo_Target_Attachment1": "36e96336b5e67d60cae98edf00000651"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Attachment",
+            "name": "1",
+            "properties": {
+                "CFrame": [
+                    0,
+                    7.973242,
+                    0.78344584,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "36e96336b5e67d60cae98edf00000651"
+            }
+        }
+    ]
+}

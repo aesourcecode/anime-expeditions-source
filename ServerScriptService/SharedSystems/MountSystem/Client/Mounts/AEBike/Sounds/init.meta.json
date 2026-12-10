@@ -1,0 +1,82 @@
+{
+    "properties": {
+        "ExplorerIconContent": {
+            "Content": "None"
+        }
+    },
+    "children": [
+        {
+            "className": "Sound",
+            "name": "Slide",
+            "properties": {
+                "AudioContent": "rbxassetid://98918601057834",
+                "PlaybackSpeed": 0.8,
+                "RollOffMaxDistance": 300,
+                "RollOffMode": "InverseTapered"
+            }
+        },
+        {
+            "className": "Sound",
+            "name": "Idle",
+            "properties": {
+                "AudioContent": "rbxassetid://106535478991540",
+                "Looped": true,
+                "RollOffMaxDistance": 250,
+                "RollOffMode": "InverseTapered",
+                "Volume": 0.3
+            }
+        },
+        {
+            "className": "Sound",
+            "name": "Drive",
+            "properties": {
+                "AudioContent": "rbxassetid://70831916950640",
+                "Looped": true,
+                "RollOffMaxDistance": 250,
+                "RollOffMode": "InverseTapered",
+                "Volume": 0.05
+            }
+        },
+        {
+            "className": "Folder",
+            "name": "Old",
+            "properties": {
+                "ExplorerIconContent": {
+                    "Content": "None"
+                }
+            },
+            "children": [
+                {
+                    "className": "Sound",
+                    "name": "Drive",
+                    "properties": {
+                        "AudioContent": "rbxassetid://116801765503198",
+                        "RollOffMaxDistance": 250,
+                        "RollOffMode": "InverseTapered",
+                        "Volume": 0.2
+                    }
+                },
+                {
+                    "className": "Sound",
+                    "name": "Idle",
+                    "properties": {
+                        "AudioContent": "rbxassetid://103088572335961",
+                        "Looped": true,
+                        "RollOffMaxDistance": 250,
+                        "RollOffMode": "InverseTapered",
+                        "Volume": 0.3
+                    }
+                },
+                {
+                    "className": "Sound",
+                    "name": "Slide",
+                    "properties": {
+                        "AudioContent": "rbxassetid://122483828470680",
+                        "RollOffMaxDistance": 300,
+                        "RollOffMode": "InverseTapered"
+                    }
+                }
+            ]
+        }
+    ]
+}

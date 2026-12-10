@@ -1,0 +1,172 @@
+--[[
+    GroundDisplay  -  what is left intact of a ground that has open cracks (Reactor/Wounds):
+    plain boxes around the wounds, in the ground's look, while the ground itself is hidden.
+
+    The ground is LIVE user content. It is written in one way only, Reactor/Display's hide and
+    show, once per ground however many wounds are open, and it stays solid: what is thrown out
+    of a wound lands on it, and nobody falls through a crater. The boxes are copies that are
+    not saved (Archivable off, under the runtime's folder, marked _PartIcleEmit) and that
+    nothing collides with.
+
+    A tiling Texture on the struck face is carried onto the boxes, its offset moved so the
+    pattern runs on across them. Measured in Studio for the top face only: a Texture is laid
+    from the face's +X and +Z edges. On another face the boxes carry no Texture. A Decal is
+    stretched over its whole face and cannot be carried at all.
+
+    GroundDisplay.new(folder, onServer, without) -> display
+        without: Reactor/Shards.without, for the skins (Reactor/SkinDisplay).
+    display.draw(ground, rectangles, face)
+        ground: { part, frame, size } (Reactor/Wounds). rectangles: the intact rest of its
+        face `face` ({ axis, side }), each { minU, minV, maxU, maxV } (Reactor/Ground); the
+        boxes are those rectangles through the ground. nil: the ground is whole again, its
+        boxes go and it is shown. A stacked ground (Reactor/Layers) is drawn layer by layer,
+        each as a ground of its own (its slice), so every layer's part is hidden and shown.
+    display.clear()   every ground whole again
+]]
+
+local Display = require(script.Parent.Display)
+local Index = require(script.Parent.Index)
+local Sites = require(script.Parent.Sites)
+local Layers = require(script.Parent.Layers)
+local SkinDisplay = require(script.Parent.SkinDisplay)
+
+local GroundDisplay = {}
+
+-- A bare copy of the ground, to be sized as one box of it.
+local function makeBox(part, folder)
+    local box = Instance.fromExisting(part)
+    box.Name = "GroundBox"
+    box.Archivable = false
+    box.Anchored = true
+    box.CanCollide = false
+    box.CanQuery = false
+    box.CanTouch = false
+    box.Locked = true
+    -- On a server the ground is hidden through its own Transparency, which the copy took.
+    box.Transparency = Display.ownTransparency(part)
+    Index.unmark(box)
+    box:SetAttribute("_PartIcleEmit", true)
+    box.Parent = folder
+    return box
+end
+
+-- The ground's Textures that tile its struck face, when that face is one they can be
+-- carried on.
+local function carried(ground, face)
+    local part = ground.part
+    local textures = {}
+    -- plain: a layer turned otherwise than its stack has its own Top elsewhere.
+    if ground.plain or face.axis ~= "Y" or face.side ~= 1 then
+        return textures
+    end
+    for _, child in ipairs(part:GetChildren()) do
+        if child:IsA("Texture") and child.Face == Enum.NormalId.Top then
+            table.insert(textures, child)
+        end
+    end
+    return textures
+end
+
+function GroundDisplay.new(folder, onServer, without)
+    -- part -> { boxes, kept (what Display.show puts back), textures }
+    local drawn = {}
+    local display = {}
+    -- A skin (Reactor/Layers) is no box: what is intact of it is the skin with holes in
+    -- it.
+    local skins = SkinDisplay.new(folder, onServer, without)
+
+    local function whole(part)
+        local state = drawn[part]
+        if not state then
+            return
+        end
+        drawn[part] = nil
+        for _, box in ipairs(state.boxes) do
+            box:Destroy()
+        end
+        Display.show(part, onServer, state.kept)
+    end
+
+    function display.draw(ground, rectangles, face)
+        if ground.layers then
+            for _, layer in ipairs(ground.layers) do
+                if layer.skin then
+                    skins.draw(ground, layer, rectangles, face)
+                else
+                    local own = rectangles
+                    if own then
+                        own = Layers.clip(ground, layer, rectangles, face)
+                    end
+                    display.draw(layer.slice, own, face)
+                end
+            end
+            return
+        end
+        local part = ground.part
+        if not rectangles then
+            whole(part)
+            return
+        end
+        local state = drawn[part]
+        if not state then
+            -- The Textures are read before the ground is hidden: hiding writes them too.
+            state = { boxes = {}, textures = carried(ground, face) }
+            drawn[part] = state
+        end
+        local boxes = state.boxes
+        for position = #boxes, #rectangles + 1, -1 do
+            boxes[position]:Destroy()
+            boxes[position] = nil
+        end
+        local thickness = ground.size[face.axis]
+        for position, rectangle in ipairs(rectangles) do
+            local box = boxes[position]
+            if not box then
+                box = makeBox(part, folder)
+                for _, texture in ipairs(state.textures) do
+                    local copy = texture:Clone()
+                    -- The ground's own Texture is hidden with it: the copy is not.
+                    Display.unhidden(copy, texture)
+                    copy.Parent = box
+                end
+                boxes[position] = box
+            end
+            local centre = Sites.alongFace(
+                face.axis,
+                (rectangle.minU + rectangle.maxU) / 2,
+                (rectangle.minV + rectangle.maxV) / 2,
+                0
+            )
+            box.Size =
+                Sites.alongFace(face.axis, rectangle.maxU - rectangle.minU, rectangle.maxV - rectangle.minV, thickness)
+            box.CFrame = ground.frame * CFrame.new(centre.X, centre.Y, centre.Z)
+            if #state.textures > 0 then
+                local copies = {}
+                for _, child in ipairs(box:GetChildren()) do
+                    if child:IsA("Texture") then
+                        table.insert(copies, child)
+                    end
+                end
+                for place, texture in ipairs(state.textures) do
+                    copies[place].OffsetStudsU = texture.OffsetStudsU + ground.size.X / 2 - rectangle.maxU
+                    copies[place].OffsetStudsV = texture.OffsetStudsV + ground.size.Z / 2 - rectangle.maxV
+                end
+            end
+        end
+        -- Hidden last, so the boxes are there in the frame the ground goes.
+        if not state.kept then
+            state.kept = Display.hide(part, onServer, true)
+        end
+    end
+
+    function display.clear()
+        for part in pairs(table.clone(drawn)) do
+            whole(part)
+        end
+        skins.clear()
+    end
+
+    return display
+end
+
+return GroundDisplay

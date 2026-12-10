@@ -1,0 +1,139 @@
+{
+    "className": "Part",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            -32.040527,
+            571.8376,
+            -373.30698,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Locked": true,
+        "Size": [
+            633.42896,
+            86.83876,
+            512.67004
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "ParticleEmitter",
+            "name": "Glow2",
+            "properties": {
+                "Brightness": 1.11,
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.49411765,
+                                    0,
+                                    0.007843138
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.49411765,
+                                    0,
+                                    0.007843138
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "Enabled": false,
+                "Lifetime": {
+                    "NumberRange": [
+                        2,
+                        3
+                    ]
+                },
+                "LightEmission": 1,
+                "LockedToPart": true,
+                "Rate": 100,
+                "RotSpeed": {
+                    "NumberRange": [
+                        -15,
+                        15
+                    ]
+                },
+                "Rotation": {
+                    "NumberRange": [
+                        -360,
+                        360
+                    ]
+                },
+                "Shape": "Sphere",
+                "ShapeInOut": "Inward",
+                "Size": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 4,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 4,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "Speed": {
+                    "NumberRange": [
+                        0.5334336,
+                        0.5334336
+                    ]
+                },
+                "SpreadAngle": [
+                    180,
+                    180
+                ],
+                "TextureContent": "rbxassetid://173642823",
+                "Transparency": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.44582814,
+                                "value": 0.21875,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 1,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                }
+            },
+            "attributes": {
+                "EmitDelay": 0
+            }
+        }
+    ]
+}

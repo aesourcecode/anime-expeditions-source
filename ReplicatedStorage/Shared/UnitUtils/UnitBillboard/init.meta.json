@@ -1,0 +1,224 @@
+{
+    "className": "BillboardGui",
+    "properties": {
+        "Active": true,
+        "ExtentsOffsetWorldSpace": [
+            0,
+            5,
+            0
+        ],
+        "InputSinkEnabled": {
+            "Enum": 0
+        },
+        "MaxDistance": 100,
+        "Size": {
+            "UDim2": [
+                [
+                    8,
+                    0
+                ],
+                [
+                    2.5,
+                    0
+                ]
+            ]
+        },
+        "ZIndexBehavior": "Sibling"
+    },
+    "children": [
+        {
+            "className": "Frame",
+            "name": "Labels",
+            "properties": {
+                "AnchorPoint": [
+                    0.5,
+                    1
+                ],
+                "BackgroundColor3": [
+                    1,
+                    1,
+                    1
+                ],
+                "BackgroundTransparency": 1,
+                "BorderColor3": [
+                    0,
+                    0,
+                    0
+                ],
+                "BorderSizePixel": 0,
+                "Position": {
+                    "UDim2": [
+                        [
+                            0.5,
+                            0
+                        ],
+                        [
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "Size": {
+                    "UDim2": [
+                        [
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0
+                        ]
+                    ]
+                }
+            },
+            "children": [
+                {
+                    "className": "TextLabel",
+                    "name": "UnitName",
+                    "properties": {
+                        "AutomaticSize": "X",
+                        "BackgroundColor3": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "BackgroundTransparency": 1,
+                        "BorderColor3": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "BorderSizePixel": 0,
+                        "FontFace": {
+                            "family": "rbxasset://fonts/families/FredokaOne.json",
+                            "weight": "Regular",
+                            "style": "Normal",
+                            "cachedFaceId": null
+                        },
+                        "LayoutOrder": 2,
+                        "RichText": true,
+                        "Size": {
+                            "UDim2": [
+                                [
+                                    0,
+                                    0
+                                ],
+                                [
+                                    0.3,
+                                    0
+                                ]
+                            ]
+                        },
+                        "Text": "Gabimaru",
+                        "TextColor3": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "TextScaled": true,
+                        "TextSize": 14,
+                        "TextWrapped": true
+                    },
+                    "children": [
+                        {
+                            "className": "UIStroke",
+                            "name": "UIStroke",
+                            "properties": {
+                                "Thickness": 3
+                            }
+                        },
+                        {
+                            "className": "UIGradient",
+                            "name": "UIGradient"
+                        }
+                    ]
+                },
+                {
+                    "className": "UIListLayout",
+                    "name": "UIListLayout",
+                    "properties": {
+                        "HorizontalAlignment": "Center",
+                        "Padding": {
+                            "UDim": [
+                                0.035,
+                                0
+                            ]
+                        },
+                        "SortOrder": "LayoutOrder",
+                        "VerticalAlignment": "Bottom"
+                    }
+                },
+                {
+                    "className": "ImageLabel",
+                    "name": "TraitImage",
+                    "properties": {
+                        "BackgroundColor3": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "BackgroundTransparency": 1,
+                        "BorderColor3": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "BorderSizePixel": 0,
+                        "ImageContent": "rbxassetid://106643011479903",
+                        "ScaleType": "Fit",
+                        "Size": {
+                            "UDim2": [
+                                [
+                                    0.15,
+                                    0
+                                ],
+                                [
+                                    0.35,
+                                    0
+                                ]
+                            ]
+                        }
+                    },
+                    "children": [
+                        {
+                            "className": "UIGradient",
+                            "name": "UIGradient",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.6901961,
+                                                    0.18431373,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 0.7,
+                                                "color": [
+                                                    0.41960785,
+                                                    0.050980393,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.32156864,
+                                                    0,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

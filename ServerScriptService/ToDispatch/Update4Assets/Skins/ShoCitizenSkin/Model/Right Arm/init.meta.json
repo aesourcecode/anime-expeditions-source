@@ -1,0 +1,167 @@
+{
+    "className": "Part",
+    "properties": {
+        "CFrame": [
+            121.13198,
+            3.5,
+            -2.0712223,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Color": {
+            "Color3uint8": [
+                127,
+                127,
+                127
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "Size": [
+            1,
+            2,
+            1
+        ],
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "0484d67cbdf00008cae98edf000036c8"
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "RightShoulderAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "RightGripAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Weld",
+            "name": "Arm Right",
+            "properties": {
+                "C0": [
+                    0.0036315918,
+                    -0.07738781,
+                    -0.030560732,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "0484d67cbdf00008cae98edf000036c8",
+                "Rojo_Target_Part1": "5575818b98d1df52cae98edf000033da"
+            }
+        },
+        {
+            "className": "Weld",
+            "name": "Arm Right Sleeve",
+            "properties": {
+                "C0": [
+                    0.022117615,
+                    0.043992043,
+                    -0.030560732,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "0484d67cbdf00008cae98edf000036c8",
+                "Rojo_Target_Part1": "2bd95366d60d2d41cae98edf0000060b"
+            }
+        },
+        {
+            "className": "Motor6D",
+            "name": "Handle",
+            "properties": {
+                "C0": [
+                    -0.20056915,
+                    -1.238697,
+                    -0.09577727,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "C1": [
+                    0.042938232,
+                    -0.08699131,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "0484d67cbdf00008cae98edf000036c8",
+                "Rojo_Target_Part1": "3b3e2280e9c82d64cae98edf000014d9"
+            }
+        }
+    ]
+}

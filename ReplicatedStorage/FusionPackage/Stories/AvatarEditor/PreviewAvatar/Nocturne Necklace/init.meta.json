@@ -1,0 +1,154 @@
+{
+    "className": "Accessory",
+    "properties": {
+        "AccessoryType": "Neck",
+        "AttachmentPoint": [
+            -0.00004899098,
+            0.42043602,
+            0.056329187,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ]
+    },
+    "children": [
+        {
+            "className": "Part",
+            "name": "Handle",
+            "properties": {
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -25.309399,
+                    -3.4971912,
+                    -40.014442,
+                    0,
+                    0.25881886,
+                    0.9659259,
+                    0,
+                    0.9659259,
+                    -0.25881886,
+                    -1,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "Locked": true,
+                "Size": [
+                    1,
+                    1,
+                    1
+                ],
+                "TopSurface": "Smooth"
+            },
+            "attributes": {
+                "Rojo_Id": "38a4021d96e00c19cae98edf00000789"
+            },
+            "children": [
+                {
+                    "className": "SpecialMesh",
+                    "name": "SpecialMesh",
+                    "properties": {
+                        "MeshContent": "rbxassetid://4872941261",
+                        "MeshType": "FileMesh",
+                        "TextureContent": "http://www.roblox.com/asset/?id=4872934338"
+                    }
+                },
+                {
+                    "className": "StringValue",
+                    "name": "AvatarPartScaleType",
+                    "properties": {
+                        "Value": "Classic"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "NeckAttachment",
+                    "properties": {
+                        "CFrame": [
+                            -0.00004899098,
+                            0.42043602,
+                            0.056329187,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "Vector3Value",
+                            "name": "OriginalPosition",
+                            "properties": {
+                                "Value": [
+                                    -0.00004899098,
+                                    0.42043602,
+                                    0.056329187
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Weld",
+                    "name": "AccessoryWeld",
+                    "properties": {
+                        "C0": [
+                            -0.00004899098,
+                            0.42043602,
+                            0.056329187,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "C1": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "38a4021d96e00c19cae98edf00000789",
+                        "Rojo_Target_Part1": "18c2a57e9dd5731fcae98edf00001b02"
+                    }
+                },
+                {
+                    "className": "Vector3Value",
+                    "name": "OriginalSize",
+                    "properties": {
+                        "Value": [
+                            1,
+                            1,
+                            1
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

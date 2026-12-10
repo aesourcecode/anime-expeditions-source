@@ -1,0 +1,42 @@
+{
+    "properties": {
+        "ExplorerIconContent": {
+            "Content": "None"
+        }
+    },
+    "children": [
+        {
+            "className": "Animation",
+            "name": "Idle",
+            "properties": {
+                "AnimationContent": "rbxassetid://94669140234995",
+                "Tags": [
+                    "Preload"
+                ]
+            },
+            "children": [
+                {
+                    "className": "NumberValue",
+                    "name": "Weight",
+                    "properties": {
+                        "Value": 10
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Animation",
+            "name": "Walk",
+            "properties": {
+                "AnimationContent": "rbxassetid://98528167495548"
+            }
+        },
+        {
+            "className": "Animation",
+            "name": "Evolve",
+            "properties": {
+                "AnimationContent": "rbxassetid://79528822012377"
+            }
+        }
+    ]
+}

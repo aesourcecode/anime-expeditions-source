@@ -1,0 +1,409 @@
+{
+    "className": "Part",
+    "properties": {
+        "CFrame": [
+            110.58298,
+            3,
+            60.998238,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanTouch": false,
+        "Color": {
+            "Color3uint8": [
+                248,
+                248,
+                248
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "LeftParamA": 0,
+        "LeftParamB": 0,
+        "LeftSurface": "Weld",
+        "RightParamA": 0,
+        "RightParamB": 0,
+        "RightSurface": "Weld",
+        "Size": [
+            2,
+            2,
+            1
+        ]
+    },
+    "attributes": {
+        "Rojo_Id": "49c670b9687a90e8cae98edf000009c0"
+    },
+    "children": [
+        {
+            "className": "Decal",
+            "name": "roblox",
+            "properties": {
+                "ResampleMode": {
+                    "Enum": 0
+                }
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "NeckAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "BodyFrontAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0,
+                    -0.5,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "BodyBackAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0,
+                    0.5,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "LeftCollarAttachment",
+            "properties": {
+                "CFrame": [
+                    -1,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "RightCollarAttachment",
+            "properties": {
+                "CFrame": [
+                    1,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "WaistFrontAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -1,
+                    -0.5,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "WaistCenterAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "WaistBackAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -1,
+                    0.5,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Motor6D",
+            "name": "Right Shoulder",
+            "properties": {
+                "C0": [
+                    1,
+                    0.5,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    -1,
+                    0,
+                    0
+                ],
+                "C1": [
+                    -0.5,
+                    0.5,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    -1,
+                    0,
+                    0
+                ],
+                "MaxVelocity": 0.1
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "49c670b9687a90e8cae98edf000009c0",
+                "Rojo_Target_Part1": "5bc3c5c3453af55fcae98edf00002e4d"
+            }
+        },
+        {
+            "className": "Motor6D",
+            "name": "Left Shoulder",
+            "properties": {
+                "C0": [
+                    -1,
+                    0.5,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "C1": [
+                    0.5,
+                    0.5,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "MaxVelocity": 0.1
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "49c670b9687a90e8cae98edf000009c0",
+                "Rojo_Target_Part1": "76ab0d8579c6d0e2cae98edf000030db"
+            }
+        },
+        {
+            "className": "Motor6D",
+            "name": "Right Hip",
+            "properties": {
+                "C0": [
+                    1,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    -1,
+                    0,
+                    0
+                ],
+                "C1": [
+                    0.5,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    -1,
+                    0,
+                    0
+                ],
+                "MaxVelocity": 0.1
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "49c670b9687a90e8cae98edf000009c0",
+                "Rojo_Target_Part1": "2b49d7a177b9a469cae98edf00000b2d"
+            }
+        },
+        {
+            "className": "Motor6D",
+            "name": "Left Hip",
+            "properties": {
+                "C0": [
+                    -1,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "C1": [
+                    -0.5,
+                    1,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "MaxVelocity": 0.1
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "49c670b9687a90e8cae98edf000009c0",
+                "Rojo_Target_Part1": "6ceaec7ade0693d2cae98edf00000123"
+            }
+        },
+        {
+            "className": "Motor6D",
+            "name": "Neck",
+            "properties": {
+                "C0": [
+                    0,
+                    1,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ],
+                "C1": [
+                    0,
+                    -0.5,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ],
+                "MaxVelocity": 0.1
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "49c670b9687a90e8cae98edf000009c0",
+                "Rojo_Target_Part1": "0bea7a64fb2d9e22cae98edf000029e4"
+            }
+        }
+    ]
+}

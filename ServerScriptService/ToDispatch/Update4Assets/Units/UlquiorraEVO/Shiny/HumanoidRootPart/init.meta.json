@@ -1,0 +1,84 @@
+{
+    "className": "Part",
+    "properties": {
+        "AudioCanCollide": false,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            222.79948,
+            3.5732715,
+            -42.478714,
+            0.99999666,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0.99999833
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "FormFactor": "Symmetric",
+        "LeftParamA": 0,
+        "LeftParamB": 0,
+        "RightParamA": 0,
+        "RightParamB": 0,
+        "Size": [
+            2,
+            2,
+            1
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "332b5236d99cd249cae98edf0000001b"
+    },
+    "children": [
+        {
+            "className": "Motor6D",
+            "name": "RootJoint",
+            "properties": {
+                "C0": [
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ],
+                "C1": [
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ],
+                "MaxVelocity": 0.1
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "332b5236d99cd249cae98edf0000001b",
+                "Rojo_Target_Part1": "7ca88ebb3c780167cae98edf00003a4c"
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "RootAttachment"
+        }
+    ]
+}

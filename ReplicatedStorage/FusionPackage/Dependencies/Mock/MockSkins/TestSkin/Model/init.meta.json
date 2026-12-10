@@ -1,0 +1,1907 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            -102.8363,
+            -3,
+            -633.0626,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "SourceAssetId": 18377473708,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    0,
+                    0,
+                    0
+                ],
+                "orientation": [
+                    [
+                        1,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        1
+                    ]
+                ]
+            }
+        }
+    },
+    "attributes": {
+        "Rojo_Target_PrimaryPart": "653ab57ef19d356bcae98edf00002c76"
+    },
+    "children": [
+        {
+            "className": "Humanoid",
+            "name": "Humanoid",
+            "properties": {
+                "DisplayDistanceType": "None",
+                "HealthDisplayDistance": 0,
+                "HealthDisplayType": "AlwaysOff",
+                "NameDisplayDistance": 0
+            },
+            "children": [
+                {
+                    "className": "Animator",
+                    "name": "Animator"
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "Animations",
+            "children": [
+                {
+                    "className": "Animation",
+                    "name": "Idle",
+                    "properties": {
+                        "AnimationContent": "rbxassetid://109257344827882"
+                    }
+                },
+                {
+                    "className": "Animation",
+                    "name": "Run",
+                    "properties": {
+                        "AnimationContent": "rbxassetid://101226496806785"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Model",
+            "name": "Model",
+            "properties": {
+                "WorldPivotData": {
+                    "OptionalCFrame": {
+                        "position": [
+                            1.5,
+                            -1,
+                            0
+                        ],
+                        "orientation": [
+                            [
+                                1,
+                                0,
+                                0
+                            ],
+                            [
+                                0,
+                                1,
+                                0
+                            ],
+                            [
+                                0,
+                                0,
+                                1
+                            ]
+                        ]
+                    }
+                }
+            },
+            "children": [
+                {
+                    "className": "Part",
+                    "name": "Part",
+                    "properties": {
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            1.5,
+                            -1,
+                            -0.000015258789,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.9999957,
+                            0,
+                            0,
+                            0,
+                            0.9999957
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "EnableFluidForces": false,
+                        "Massless": true,
+                        "Size": [
+                            0.25,
+                            0.25,
+                            1
+                        ],
+                        "TopSurface": "Smooth",
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "6d69a8086fa8a503cae98edf00003deb"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Model",
+            "name": "Saboož",
+            "properties": {
+                "Scale": 0.5,
+                "WorldPivotData": {
+                    "OptionalCFrame": {
+                        "position": [
+                            0,
+                            -3,
+                            0
+                        ],
+                        "orientation": [
+                            [
+                                0,
+                                0,
+                                -1
+                            ],
+                            [
+                                0,
+                                1,
+                                0
+                            ],
+                            [
+                                1,
+                                0,
+                                0
+                            ]
+                        ]
+                    }
+                }
+            },
+            "children": [
+                {
+                    "className": "MeshPart",
+                    "name": "Leg.001",
+                    "properties": {
+                        "CFrame": [
+                            -0.5,
+                            -2,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            2.2708724,
+                            4,
+                            2.1608813
+                        ],
+                        "Material": "Fabric",
+                        "MeshContent": "rbxassetid://139916083766968",
+                        "PivotOffset": [
+                            0,
+                            -0.0022712706,
+                            0.0149975205,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "Size": [
+                            1.1354362,
+                            2,
+                            1.0804406
+                        ],
+                        "TextureContent": "rbxassetid://140127194346835",
+                        "UnscaledCofm": [
+                            0,
+                            -0.014667295,
+                            0.0070148823
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            26.826067,
+                            11.027883,
+                            26.870958
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            0,
+                            0,
+                            -0.043176014
+                        ],
+                        "UnscaledVolume": 16.288893,
+                        "VertexCount": 224
+                    },
+                    "attributes": {
+                        "Rojo_Id": "255f394b2c16a2bbcae98edf00001e52"
+                    }
+                },
+                {
+                    "className": "MeshPart",
+                    "name": "Leg",
+                    "properties": {
+                        "CFrame": [
+                            0.5,
+                            -2,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            2.2708724,
+                            4,
+                            2.1608813
+                        ],
+                        "Material": "Fabric",
+                        "MeshContent": "rbxassetid://128222263764094",
+                        "PivotOffset": [
+                            0,
+                            -0.0022712706,
+                            -0.014997139,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "Size": [
+                            1.1354362,
+                            2,
+                            1.0804406
+                        ],
+                        "TextureContent": "rbxassetid://140127194346835",
+                        "UnscaledCofm": [
+                            0,
+                            -0.014667344,
+                            -0.0070141354
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            26.826069,
+                            11.027883,
+                            26.87096
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            0,
+                            0,
+                            0.04316718
+                        ],
+                        "UnscaledVolume": 16.288895,
+                        "VertexCount": 224
+                    },
+                    "attributes": {
+                        "Rojo_Id": "63d12211ee480bf4cae98edf00000435"
+                    }
+                },
+                {
+                    "className": "MeshPart",
+                    "name": "FakeTorso",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -0.22690582,
+                            0.017623901,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            3.0638895,
+                            5.3266764,
+                            5.477544
+                        ],
+                        "Material": "Fabric",
+                        "MeshContent": "rbxassetid://107507773122449",
+                        "PivotOffset": [
+                            -0.09744879,
+                            0.40999848,
+                            -0.0019164054,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "Size": [
+                            1.5319448,
+                            2.6633382,
+                            2.738772
+                        ],
+                        "TextureContent": "rbxassetid://130478013225747",
+                        "UnscaledCofm": [
+                            -0.09320192,
+                            0.43200848,
+                            -0.00011496062
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            62.835583,
+                            32.04836,
+                            43.733982
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            0.36732316,
+                            -0.0014928143,
+                            0.00019186323
+                        ],
+                        "UnscaledVolume": 22.919867,
+                        "VertexCount": 979
+                    },
+                    "attributes": {
+                        "Rojo_Id": "66e810623c91198ecae98edf0000138b"
+                    }
+                },
+                {
+                    "className": "MeshPart",
+                    "name": "Head",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1.5,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            2.3956003,
+                            2.4049993,
+                            2.3956985
+                        ],
+                        "MeshContent": "rbxassetid://130381423679132",
+                        "PivotOffset": [
+                            -0.00011156466,
+                            -0.08912323,
+                            0.00011508706,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "Size": [
+                            1.1978002,
+                            1.2024996,
+                            1.1978493
+                        ],
+                        "TextureContent": "rbxassetid://128905165637382",
+                        "UnscaledCofm": [
+                            4.4210333e-6,
+                            3.0374333e-6,
+                            -1.0897559e-6
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            7.229432,
+                            6.509111,
+                            7.229318
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            7.397964e-6,
+                            0,
+                            7.61045e-6
+                        ],
+                        "UnscaledVolume": 9.743322,
+                        "VertexCount": 464
+                    },
+                    "attributes": {
+                        "Rojo_Id": "4e6b7e57205cbc3dcae98edf00001085"
+                    }
+                },
+                {
+                    "className": "MeshPart",
+                    "name": "Hair",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1.728508,
+                            0.08604431,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            2.9310582,
+                            2.5055382,
+                            3.4156003
+                        ],
+                        "MeshContent": "rbxassetid://80991489440619",
+                        "PivotOffset": [
+                            0.012116203,
+                            0.05956329,
+                            -0.000014783948,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "Size": [
+                            1.4655291,
+                            1.2527691,
+                            1.7078001
+                        ],
+                        "TextureContent": "rbxassetid://101624194891648",
+                        "UnscaledCofm": [
+                            0.04192736,
+                            0.31884915,
+                            0.0000663548
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            6.4227033,
+                            7.7676516,
+                            5.2522073
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            0.5703316,
+                            0.00070662686,
+                            -0.0001872914
+                        ],
+                        "UnscaledVolume": 6.7435966,
+                        "VertexCount": 2790
+                    },
+                    "attributes": {
+                        "Rojo_Id": "3fbc4c6c628f6785cae98edf00000bb4"
+                    }
+                },
+                {
+                    "className": "MeshPart",
+                    "name": "Cape",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -0.48378754,
+                            0.9181061,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            6.850094,
+                            7.8857865,
+                            11.603234
+                        ],
+                        "Material": "Fabric",
+                        "MeshContent": "rbxassetid://103934613961170",
+                        "PivotOffset": [
+                            -0.780516,
+                            1.2277992,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "Size": [
+                            3.425047,
+                            3.9428933,
+                            5.801617
+                        ],
+                        "TextureContent": "rbxassetid://126280694230958",
+                        "UnscaledCofm": [
+                            -1.4214652,
+                            2.941802,
+                            1.0300572e-6
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            26.570593,
+                            33.67126,
+                            11.328941
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            -0.0013998105,
+                            0,
+                            3.5520634e-6
+                        ],
+                        "UnscaledVolume": 12.211759,
+                        "VertexCount": 1382
+                    },
+                    "attributes": {
+                        "Rojo_Id": "023d66ca6eff2e22cae98edf00001dc2"
+                    }
+                },
+                {
+                    "className": "MeshPart",
+                    "name": "Arm.001",
+                    "properties": {
+                        "CFrame": [
+                            -1.5010071,
+                            0.010864258,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            2.3303704,
+                            4.043457,
+                            2.124992
+                        ],
+                        "Material": "Fabric",
+                        "MeshContent": "rbxassetid://101656860575402",
+                        "PivotOffset": [
+                            0,
+                            -0.13980103,
+                            0.0021066284,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "Size": [
+                            1.1651852,
+                            2.0217285,
+                            1.062496
+                        ],
+                        "TextureContent": "rbxassetid://81085343433136",
+                        "UnscaledCofm": [
+                            0,
+                            -0.03301303,
+                            -0.01137507
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            26.060488,
+                            10.946941,
+                            26.446493
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            0,
+                            0,
+                            0.025522385
+                        ],
+                        "UnscaledVolume": 16.19911,
+                        "VertexCount": 276
+                    },
+                    "attributes": {
+                        "Rojo_Id": "723e787dfd41ee72cae98edf00001f7b"
+                    }
+                },
+                {
+                    "className": "MeshPart",
+                    "name": "Arm",
+                    "properties": {
+                        "CFrame": [
+                            1.5010071,
+                            0.010864258,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            2.3303704,
+                            4.043457,
+                            2.1249921
+                        ],
+                        "Material": "Fabric",
+                        "MeshContent": "rbxassetid://137526458798874",
+                        "PivotOffset": [
+                            0,
+                            -0.13980103,
+                            -0.0021063231,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "Size": [
+                            1.1651852,
+                            2.0217285,
+                            1.0624961
+                        ],
+                        "TextureContent": "rbxassetid://81085343433136",
+                        "UnscaledCofm": [
+                            0,
+                            -0.03301296,
+                            0.011375845
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            26.06049,
+                            10.946941,
+                            26.446495
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            0,
+                            0,
+                            -0.025532037
+                        ],
+                        "UnscaledVolume": 16.19911,
+                        "VertexCount": 276
+                    },
+                    "attributes": {
+                        "Rojo_Id": "0aca9143a8e5f294cae98edf00003c61"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "FakeHead",
+            "properties": {
+                "CFrame": [
+                    -0.000030517578,
+                    1.5350037,
+                    0.000015258789,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        233,
+                        184,
+                        145
+                    ]
+                },
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    1,
+                    1
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "03f49c05ebfabba2cae98edf0000027d"
+            },
+            "children": [
+                {
+                    "className": "SpecialMesh",
+                    "name": "Mesh",
+                    "properties": {
+                        "Scale": [
+                            1.25,
+                            1.25,
+                            1.25
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "HumanoidRootPart",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        233,
+                        184,
+                        145
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "LeftParamA": 0,
+                "LeftParamB": 0,
+                "RightParamA": 0,
+                "RightParamB": 0,
+                "Size": [
+                    2,
+                    2,
+                    1
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "653ab57ef19d356bcae98edf00002c76"
+            },
+            "children": [
+                {
+                    "className": "Motor6D",
+                    "name": "RootJoint",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "653ab57ef19d356bcae98edf00002c76",
+                        "Rojo_Target_Part1": "182164adfdb05a13cae98edf00000157"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Right Leg",
+            "properties": {
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    0.5,
+                    -2,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        233,
+                        184,
+                        145
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ],
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "1edf3ab6b3bda939cae98edf00002c8a"
+            },
+            "children": [
+                {
+                    "className": "Motor6D",
+                    "name": "Leg",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "1edf3ab6b3bda939cae98edf00002c8a",
+                        "Rojo_Target_Part1": "63d12211ee480bf4cae98edf00000435"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Left Leg",
+            "properties": {
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -0.5,
+                    -2,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        233,
+                        184,
+                        145
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ],
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "415878e33b748b03cae98edf00002d04"
+            },
+            "children": [
+                {
+                    "className": "Motor6D",
+                    "name": "Leg.001",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "415878e33b748b03cae98edf00002d04",
+                        "Rojo_Target_Part1": "255f394b2c16a2bbcae98edf00001e52"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Right Arm",
+            "properties": {
+                "CFrame": [
+                    1.5,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        233,
+                        184,
+                        145
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ],
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "7b5e5a4bd3456ff8cae98edf00001f59"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "RightGripAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "RightShoulderAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Part",
+                    "properties": {
+                        "C0": [
+                            0,
+                            -1,
+                            -0.000015258789,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "7b5e5a4bd3456ff8cae98edf00001f59",
+                        "Rojo_Target_Part1": "6d69a8086fa8a503cae98edf00003deb"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Arm",
+                    "properties": {
+                        "C0": [
+                            0.0010070801,
+                            0.010864258,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "7b5e5a4bd3456ff8cae98edf00001f59",
+                        "Rojo_Target_Part1": "0aca9143a8e5f294cae98edf00003c61"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Left Arm",
+            "properties": {
+                "CFrame": [
+                    -1.5,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        233,
+                        184,
+                        145
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ],
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "19916efc892a447acae98edf000017f3"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "LeftGripAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "LeftShoulderAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Arm.001",
+                    "properties": {
+                        "C0": [
+                            -0.0010070801,
+                            0.01086235,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "19916efc892a447acae98edf000017f3",
+                        "Rojo_Target_Part1": "723e787dfd41ee72cae98edf00001f7b"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Torso",
+            "properties": {
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        233,
+                        184,
+                        145
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "LeftParamA": 0,
+                "LeftParamB": 0,
+                "LeftSurface": "Weld",
+                "RightParamA": 0,
+                "RightParamB": 0,
+                "RightSurface": "Weld",
+                "Size": [
+                    2,
+                    2,
+                    1
+                ],
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "182164adfdb05a13cae98edf00000157"
+            },
+            "children": [
+                {
+                    "className": "Motor6D",
+                    "name": "Right Shoulder",
+                    "properties": {
+                        "C0": [
+                            1,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "182164adfdb05a13cae98edf00000157",
+                        "Rojo_Target_Part1": "7b5e5a4bd3456ff8cae98edf00001f59"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Left Shoulder",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "182164adfdb05a13cae98edf00000157",
+                        "Rojo_Target_Part1": "19916efc892a447acae98edf000017f3"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Right Hip",
+                    "properties": {
+                        "C0": [
+                            1,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "182164adfdb05a13cae98edf00000157",
+                        "Rojo_Target_Part1": "1edf3ab6b3bda939cae98edf00002c8a"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Left Hip",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "182164adfdb05a13cae98edf00000157",
+                        "Rojo_Target_Part1": "415878e33b748b03cae98edf00002d04"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Neck",
+                    "properties": {
+                        "C0": [
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0,
+                            -0.5,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "182164adfdb05a13cae98edf00000157",
+                        "Rojo_Target_Part1": "21dfb0721ed79c38cae98edf00002d6f"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "BodyBackAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "BodyFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "LeftCollarAttachment",
+                    "properties": {
+                        "CFrame": [
+                            -1,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "NeckAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "RightCollarAttachment",
+                    "properties": {
+                        "CFrame": [
+                            1,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistBackAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistCenterAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "FakeTorso",
+                    "properties": {
+                        "C0": [
+                            0,
+                            -0.22690392,
+                            0.017623901,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "182164adfdb05a13cae98edf00000157",
+                        "Rojo_Target_Part1": "66e810623c91198ecae98edf0000138b"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Cape",
+                    "properties": {
+                        "C0": [
+                            0,
+                            -0.48378658,
+                            0.9181061,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "182164adfdb05a13cae98edf00000157",
+                        "Rojo_Target_Part1": "023d66ca6eff2e22cae98edf00001dc2"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Head",
+            "properties": {
+                "CFrame": [
+                    0,
+                    1.5,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        233,
+                        184,
+                        145
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    2,
+                    1,
+                    1
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "21dfb0721ed79c38cae98edf00002d6f"
+            },
+            "children": [
+                {
+                    "className": "SpecialMesh",
+                    "name": "Mesh",
+                    "properties": {
+                        "Scale": [
+                            1.25,
+                            1.25,
+                            1.25
+                        ]
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "FakeHead",
+                    "properties": {
+                        "C0": [
+                            -0.000016212463,
+                            0.034999847,
+                            0.000015258789,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21dfb0721ed79c38cae98edf00002d6f",
+                        "Rojo_Target_Part1": "03f49c05ebfabba2cae98edf0000027d"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "FaceCenterAttachment"
+                },
+                {
+                    "className": "Attachment",
+                    "name": "FaceFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            -0.6,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "HairAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0.6,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "HatAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0.6,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "FakeHead2",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21dfb0721ed79c38cae98edf00002d6f",
+                        "Rojo_Target_Part1": "4e6b7e57205cbc3dcae98edf00001085"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Hair",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0.2285099,
+                            0.08604431,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21dfb0721ed79c38cae98edf00002d6f",
+                        "Rojo_Target_Part1": "3fbc4c6c628f6785cae98edf00000bb4"
+                    }
+                }
+            ]
+        }
+    ]
+}

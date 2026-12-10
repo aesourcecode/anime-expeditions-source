@@ -1,0 +1,130 @@
+{
+    "children": [
+        {
+            "className": "Highlight",
+            "name": "ProximityHighlight",
+            "properties": {
+                "DepthMode": "Occluded",
+                "FillColor": [
+                    1,
+                    1,
+                    1
+                ],
+                "FillTransparency": 0.9,
+                "OutlineColor": [
+                    0,
+                    0,
+                    0
+                ],
+                "OutlineTransparency": 0.3
+            }
+        },
+        {
+            "className": "Model",
+            "name": "Crate",
+            "properties": {
+                "WorldPivotData": {
+                    "OptionalCFrame": {
+                        "position": [
+                            2850.75,
+                            12.515625,
+                            4.25
+                        ],
+                        "orientation": [
+                            [
+                                1,
+                                0,
+                                0
+                            ],
+                            [
+                                0,
+                                1,
+                                0
+                            ],
+                            [
+                                0,
+                                0,
+                                1
+                            ]
+                        ]
+                    }
+                }
+            },
+            "attributes": {
+                "Rojo_Target_PrimaryPart": "779588e7e9f7254fcae98edf00003b76"
+            },
+            "children": [
+                {
+                    "className": "Highlight",
+                    "name": "ProximityHighlight",
+                    "properties": {
+                        "DepthMode": "Occluded",
+                        "FillColor": [
+                            0.57254905,
+                            1,
+                            0.5882353
+                        ],
+                        "FillTransparency": 0.9,
+                        "OutlineColor": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "OutlineTransparency": 0.3
+                    }
+                },
+                {
+                    "className": "MeshPart",
+                    "name": "Crate",
+                    "properties": {
+                        "Anchored": true,
+                        "CastShadow": false,
+                        "InertiaMigrated": false,
+                        "InitialSize": [
+                            5.6170864,
+                            5.6170864,
+                            5.6170845
+                        ],
+                        "MeshContent": "rbxassetid://101622986678207",
+                        "Size": [
+                            3.1021805,
+                            3.1021805,
+                            3.1021793
+                        ],
+                        "UnscaledVolInertiaDiags": [
+                            606.4154,
+                            606.4154,
+                            606.4154
+                        ],
+                        "UnscaledVolInertiaOffDiags": [
+                            0,
+                            0,
+                            0.000031353524
+                        ],
+                        "UnscaledVolume": 133.56493,
+                        "VertexCount": 418
+                    },
+                    "attributes": {
+                        "Rojo_Id": "779588e7e9f7254fcae98edf00003b76"
+                    },
+                    "children": [
+                        {
+                            "className": "SurfaceAppearance",
+                            "name": "guildsprops2",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://91966055386389",
+                                "MetalnessMapContent": "rbxassetid://90310757784660",
+                                "NormalMapContent": "rbxassetid://108894421842753",
+                                "RoughnessMapContent": "rbxassetid://89188361153932",
+                                "SurfaceSlot": {
+                                    "Int32": -1
+                                },
+                                "TexturePackContent": "rbxassetid://96540462480697"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

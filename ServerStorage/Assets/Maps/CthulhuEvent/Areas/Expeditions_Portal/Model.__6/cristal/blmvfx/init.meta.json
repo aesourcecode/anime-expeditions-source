@@ -1,0 +1,84 @@
+{
+    "className": "ParticleEmitter",
+    "properties": {
+        "Color": {
+            "ColorSequence": {
+                "keypoints": [
+                    {
+                        "time": 0,
+                        "color": [
+                            0.07058824,
+                            0.60784316,
+                            0.654902
+                        ]
+                    },
+                    {
+                        "time": 1,
+                        "color": [
+                            0.07058824,
+                            0.60784316,
+                            0.654902
+                        ]
+                    }
+                ]
+            }
+        },
+        "Drag": 0.75,
+        "FlipbookLayout": "Grid4x4",
+        "FlipbookMode": "OneShot",
+        "Lifetime": {
+            "NumberRange": [
+                3,
+                3
+            ]
+        },
+        "LightEmission": 1,
+        "LockedToPart": true,
+        "Rate": 1,
+        "Size": {
+            "NumberSequence": {
+                "keypoints": [
+                    {
+                        "time": 0,
+                        "value": 5,
+                        "envelope": 0
+                    },
+                    {
+                        "time": 1,
+                        "value": 5,
+                        "envelope": 0
+                    }
+                ]
+            }
+        },
+        "Speed": {
+            "NumberRange": [
+                0.1,
+                0.1
+            ]
+        },
+        "TextureContent": "rbxassetid://14006773822",
+        "Transparency": {
+            "NumberSequence": {
+                "keypoints": [
+                    {
+                        "time": 0,
+                        "value": 1,
+                        "envelope": 0
+                    },
+                    {
+                        "time": 0.21722364,
+                        "value": 0,
+                        "envelope": 0
+                    },
+                    {
+                        "time": 1,
+                        "value": 1,
+                        "envelope": 0
+                    }
+                ]
+            }
+        },
+        "ZOffset": 5
+    }
+}

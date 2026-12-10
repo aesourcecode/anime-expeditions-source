@@ -1,0 +1,101 @@
+{
+    "className": "Lighting",
+    "properties": {
+        "Ambient": [
+            0.3882353,
+            0.39607844,
+            0.7411765
+        ],
+        "Brightness": 3,
+        "ColorShift_Top": [
+            0.7019608,
+            0.6431373,
+            1
+        ],
+        "EnvironmentSpecularScale": 1,
+        "ExposureCompensation": -0.35,
+        "FogColor": [
+            0.75294125,
+            0.75294125,
+            0.75294125
+        ],
+        "GeographicLatitude": 50,
+        "GlobalShadows": true,
+        "LightingStyle": "Realistic",
+        "OutdoorAmbient": [
+            0.5137255,
+            0.5176471,
+            0.8117647
+        ],
+        "Outlines": false,
+        "PrioritizeLightingQuality": true,
+        "ShadowSoftness": 0.2,
+        "Technology": "ShadowMap",
+        "TimeOfDay": "11:58:12"
+    },
+    "children": [
+        {
+            "className": "ColorCorrectionEffect",
+            "name": "ColorCorrection",
+            "properties": {
+                "Brightness": -0.04,
+                "ColorLutIntensity": {
+                    "Float32": 1
+                },
+                "Contrast": 0.12,
+                "Saturation": 0.16
+            }
+        },
+        {
+            "className": "BloomEffect",
+            "name": "Bloom",
+            "properties": {
+                "Intensity": 1,
+                "Size": 56,
+                "Threshold": 1.597
+            }
+        },
+        {
+            "className": "SunRaysEffect",
+            "name": "SunRays",
+            "properties": {
+                "Intensity": 0.17
+            }
+        },
+        {
+            "className": "Atmosphere",
+            "name": "Atmosphere",
+            "properties": {
+                "Color": [
+                    0.41960788,
+                    0.36862746,
+                    1
+                ],
+                "Decay": [
+                    0.29411766,
+                    0.23137257,
+                    0.08235294
+                ],
+                "Density": 0.24,
+                "Glare": 10,
+                "Haze": 2.05,
+                "Offset": 0.919
+            }
+        },
+        {
+            "className": "Sky",
+            "name": "LobbySky",
+            "properties": {
+                "SkyboxBackContent": "rbxassetid://135551466939544",
+                "SkyboxDownContent": "rbxassetid://101535614012058",
+                "SkyboxFrontContent": "rbxassetid://110606251413903",
+                "SkyboxLeftContent": "rbxassetid://116578304375288",
+                "SkyboxRightContent": "rbxassetid://91882484425350",
+                "SkyboxUpContent": "rbxassetid://77698548325183",
+                "SourceAssetId": 90998775256217,
+                "SunAngularSize": 60,
+                "SunTextureContent": "rbxassetid://71162224230374"
+            }
+        }
+    ]
+}

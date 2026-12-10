@@ -1,0 +1,126 @@
+{
+    "className": "Configuration",
+    "attributes": {
+        "Ambient": {
+            "Color3": [
+                0.47058827,
+                0.43137258,
+                0.36078432
+            ]
+        },
+        "Brightness": 2.2200000286102295,
+        "ClockTime": 1.151111125946045,
+        "ColorShift_Bottom": {
+            "Color3": [
+                0,
+                0,
+                0
+            ]
+        },
+        "ColorShift_Top": {
+            "Color3": [
+                0.8392157,
+                0.7647059,
+                0.62352943
+            ]
+        },
+        "EnvironmentDiffuseScale": 1,
+        "EnvironmentSpecularScale": 0.9599999785423279,
+        "ExposureCompensation": 0.07999999821186066,
+        "FogColor": {
+            "Color3": [
+                0.75294125,
+                0.75294125,
+                0.75294125
+            ]
+        },
+        "FogEnd": 100000,
+        "FogStart": 0,
+        "GeographicLatitude": -41.398,
+        "OutdoorAmbient": {
+            "Color3": [
+                0.4039216,
+                0.3019608,
+                0.3019608
+            ]
+        },
+        "ShadowSoftness": 1
+    },
+    "children": [
+        {
+            "className": "BloomEffect",
+            "name": "Bloom",
+            "properties": {
+                "Intensity": 1,
+                "Size": 150,
+                "Threshold": 1.414
+            }
+        },
+        {
+            "className": "ColorCorrectionEffect",
+            "name": "ColorCorrection",
+            "properties": {
+                "Brightness": 0.01,
+                "ColorLutIntensity": {
+                    "Float32": 1
+                },
+                "Contrast": 0.45,
+                "Saturation": 0.25,
+                "TintColor": [
+                    1.0196079,
+                    1.0196079,
+                    1.0196079
+                ]
+            }
+        },
+        {
+            "className": "Atmosphere",
+            "name": "Atmosphere",
+            "properties": {
+                "Color": [
+                    0.45882356,
+                    0.16862746,
+                    0.23137257
+                ],
+                "Decay": [
+                    0.07058824,
+                    0.043137256,
+                    0.06666667
+                ],
+                "Density": 0.397,
+                "Glare": 0.74,
+                "Haze": 10
+            }
+        },
+        {
+            "className": "ColorGradingEffect",
+            "name": "ColorGrading"
+        },
+        {
+            "className": "DepthOfFieldEffect",
+            "name": "DepthOfField",
+            "properties": {
+                "FarIntensity": 0.191,
+                "FocusDistance": 50.8,
+                "InFocusRadius": 17.46,
+                "NearIntensity": 0
+            }
+        },
+        {
+            "className": "Sky",
+            "name": "SunsetSereneSky",
+            "properties": {
+                "MoonAngularSize": 0,
+                "MoonTextureContent": "",
+                "SkyboxBackContent": "rbxassetid://653719502",
+                "SkyboxDownContent": "rbxassetid://653718790",
+                "SkyboxFrontContent": "rbxassetid://653719067",
+                "SkyboxLeftContent": "rbxassetid://653719190",
+                "SkyboxRightContent": "rbxassetid://653718931",
+                "SkyboxUpContent": "rbxassetid://653719321",
+                "StarCount": 0,
+                "SunAngularSize": 0
+            }
+        }
+    ]
+}

@@ -1,0 +1,254 @@
+{
+    "className": "Part",
+    "name": "LDBEXTVFX",
+    "properties": {
+        "Anchored": true,
+        "AudioCanCollide": false,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            44.851563,
+            -9.050903,
+            247.43097,
+            0.9396936,
+            0,
+            0.34202072,
+            0,
+            1,
+            0,
+            -0.34202072,
+            0,
+            0.9396936
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Size": [
+            18.917725,
+            9.092831,
+            20.795353
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "ParticleEmitter",
+            "name": "ParticleEmitter",
+            "properties": {
+                "Brightness": 5,
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.41960785,
+                                    1,
+                                    0.9607843
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.41960785,
+                                    1,
+                                    0.9607843
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "Drag": 1,
+                "FlipbookFramerate": {
+                    "NumberRange": [
+                        40,
+                        40
+                    ]
+                },
+                "FlipbookLayout": "Grid8x8",
+                "FlipbookMode": "OneShot",
+                "Lifetime": {
+                    "NumberRange": [
+                        4,
+                        4
+                    ]
+                },
+                "LightEmission": 1,
+                "Rate": 2,
+                "RotSpeed": {
+                    "NumberRange": [
+                        -10,
+                        10
+                    ]
+                },
+                "Rotation": {
+                    "NumberRange": [
+                        -1000,
+                        1000
+                    ]
+                },
+                "Size": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 10,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 10,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "Speed": {
+                    "NumberRange": [
+                        0,
+                        0
+                    ]
+                },
+                "SpreadAngle": [
+                    -1000,
+                    1000
+                ],
+                "TextureContent": "rbxassetid://12865691168",
+                "TimeScale": 0.3,
+                "Transparency": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.49871466,
+                                "value": 0.55625,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 1,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        {
+            "className": "ParticleEmitter",
+            "name": "ParticleEmitter4.2",
+            "properties": {
+                "Brightness": 15,
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.41960785,
+                                    1,
+                                    0.9607843
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.41960785,
+                                    1,
+                                    0.9607843
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "Drag": 1,
+                "FlipbookFramerate": {
+                    "NumberRange": [
+                        40,
+                        40
+                    ]
+                },
+                "FlipbookMode": "OneShot",
+                "Lifetime": {
+                    "NumberRange": [
+                        4,
+                        4
+                    ]
+                },
+                "LightEmission": 1,
+                "Rate": 5,
+                "RotSpeed": {
+                    "NumberRange": [
+                        -35,
+                        35
+                    ]
+                },
+                "Rotation": {
+                    "NumberRange": [
+                        -555,
+                        555
+                    ]
+                },
+                "Size": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 0.31513038,
+                                "envelope": 0.15756519
+                            },
+                            {
+                                "time": 0.50127876,
+                                "value": 0.56249976,
+                                "envelope": 0.20258379
+                            },
+                            {
+                                "time": 1,
+                                "value": 0.31513038,
+                                "envelope": 0.15756519
+                            }
+                        ]
+                    }
+                },
+                "Speed": {
+                    "NumberRange": [
+                        4.3345566,
+                        4.3345566
+                    ]
+                },
+                "SpreadAngle": [
+                    555,
+                    555
+                ],
+                "TextureContent": "rbxassetid://12222002958",
+                "Transparency": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.5,
+                                "value": 0.31874996,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 1,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "ZOffset": 0.3
+            }
+        }
+    ]
+}

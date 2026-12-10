@@ -1,0 +1,132 @@
+{
+    "className": "Configuration",
+    "attributes": {
+        "Ambient": {
+            "Color3": [
+                0.27450982,
+                0.27450982,
+                0.27450982
+            ]
+        },
+        "Brightness": 5,
+        "ClockTime": 0.5944444537162781,
+        "ColorShift_Bottom": {
+            "Color3": [
+                0,
+                0,
+                0
+            ]
+        },
+        "ColorShift_Top": {
+            "Color3": [
+                0,
+                0,
+                0
+            ]
+        },
+        "EnvironmentDiffuseScale": 1,
+        "EnvironmentSpecularScale": 1,
+        "ExposureCompensation": 0,
+        "GeographicLatitude": 69.56088256835938,
+        "GlobalShadows": false,
+        "OutdoorAmbient": {
+            "Color3": [
+                0.27450982,
+                0.27450982,
+                0.27450982
+            ]
+        },
+        "ShadowSoftness": 1
+    },
+    "children": [
+        {
+            "className": "Atmosphere",
+            "name": "Atmosphere",
+            "properties": {
+                "Color": [
+                    0.09568627,
+                    0.4,
+                    0.3313387
+                ],
+                "Decay": [
+                    0,
+                    0,
+                    0
+                ],
+                "Density": 0.36,
+                "Haze": 1.5
+            }
+        },
+        {
+            "className": "Sky",
+            "name": "Clear Blue Sky",
+            "properties": {
+                "MoonAngularSize": 0,
+                "SkyboxBackContent": "http://www.roblox.com/asset/?id=91458024",
+                "SkyboxDownContent": "http://www.roblox.com/asset/?id=91457980",
+                "SkyboxFrontContent": "http://www.roblox.com/asset/?id=91458024",
+                "SkyboxLeftContent": "http://www.roblox.com/asset/?id=91458024",
+                "SkyboxRightContent": "http://www.roblox.com/asset/?id=91458024",
+                "SkyboxUpContent": "http://www.roblox.com/asset/?id=91458002",
+                "StarCount": 5000,
+                "SunAngularSize": 0
+            }
+        },
+        {
+            "className": "BloomEffect",
+            "name": "Bloom",
+            "properties": {
+                "Intensity": 0.78,
+                "Size": 65,
+                "Threshold": 1
+            }
+        },
+        {
+            "className": "ColorCorrectionEffect",
+            "name": "ImpactFrame",
+            "properties": {
+                "Brightness": 0.05,
+                "ColorLutIntensity": {
+                    "Float32": 1
+                },
+                "Contrast": 0.2,
+                "Saturation": 0.8,
+                "TintColor": [
+                    1,
+                    0.96470594,
+                    0.96470594
+                ]
+            }
+        },
+        {
+            "className": "SunRaysEffect",
+            "name": "SunRays",
+            "properties": {
+                "Intensity": 0.082
+            }
+        },
+        {
+            "className": "DepthOfFieldEffect",
+            "name": "BenimaruField",
+            "properties": {
+                "FarIntensity": 1,
+                "FocusDistance": 15,
+                "InFocusRadius": 0,
+                "NearIntensity": 0
+            }
+        },
+        {
+            "className": "ColorCorrectionEffect",
+            "name": "ImpactFrame",
+            "properties": {
+                "ColorLutIntensity": {
+                    "Float32": 1
+                }
+            }
+        },
+        {
+            "className": "BlurEffect",
+            "name": "Blur"
+        }
+    ]
+}

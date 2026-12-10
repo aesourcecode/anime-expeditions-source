@@ -1,0 +1,214 @@
+{
+    "className": "Model",
+    "properties": {
+        "LevelOfDetail": "SLIM",
+        "ModelMeshCFrame": [
+            2089.4207,
+            863.4647,
+            1626.7343,
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "ModelMeshSize": [
+            289.9662,
+            339.28827,
+            317.95734
+        ],
+        "ModelStreamingMode": "PersistentPerPlayer",
+        "Scale": 9.09983,
+        "SlimHash": {
+            "SharedString": "NjEyNzgzNjc1ODI1NTcxYjI1NGZkOWViM2JjMzk4NDI="
+        },
+        "SourceAssetId": 113997164628906,
+        "Tags": [
+            "PPR"
+        ],
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    -910.58203,
+                    863.46484,
+                    1626.7373
+                ],
+                "orientation": [
+                    [
+                        0,
+                        0,
+                        -1.0000011
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        1.0000011,
+                        0,
+                        0
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "MeshPart",
+            "name": "StyLeafs01",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -910.58203,
+                    907.2491,
+                    1626.7373,
+                    0,
+                    0,
+                    -1.0000013,
+                    0,
+                    1,
+                    0,
+                    1.0000013,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "DoubleSided": true,
+                "EnableFluidForces": false,
+                "InitialSize": [
+                    7.362879,
+                    6.391597,
+                    8.073202
+                ],
+                "MeshContent": "rbxassetid://16029060856",
+                "RenderFidelity": "Precise",
+                "Size": [
+                    289.96606,
+                    251.7195,
+                    317.95715
+                ],
+                "UnscaledCofm": [
+                    -0.31631193,
+                    0.0994642,
+                    0.22896867
+                ],
+                "UnscaledVolInertiaDiags": [
+                    877.4566,
+                    981.732,
+                    862.5821
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -31.038992,
+                    -120.93695,
+                    -27.57301
+                ],
+                "UnscaledVolume": 174.2299,
+                "VertexCount": 11864
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "SurfaceAppearance",
+                    "properties": {
+                        "AlphaMode": "Transparency",
+                        "Color": [
+                            0.30980393,
+                            0.5686275,
+                            0.16862746
+                        ],
+                        "ColorMapContent": "rbxassetid://79538298124147",
+                        "RoughnessMapContent": "rbxassetid://9886845408",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://101324900058765"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "styTrunk01",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -910.58374,
+                    841.27155,
+                    1626.7412,
+                    0,
+                    0,
+                    -1.0000013,
+                    0,
+                    1,
+                    0,
+                    1.0000013,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InitialSize": [
+                    4.76305,
+                    8.907368,
+                    5.438984
+                ],
+                "MeshContent": "rbxassetid://16028894535",
+                "RenderFidelity": "Precise",
+                "Size": [
+                    159.46346,
+                    294.90152,
+                    177.73874
+                ],
+                "UnscaledCofm": [
+                    -0.39365909,
+                    -1.8237292,
+                    -0.25029656
+                ],
+                "UnscaledVolInertiaDiags": [
+                    17.48522,
+                    4.8987365,
+                    18.0735
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    2.3805487,
+                    -0.17057857,
+                    -2.2197435
+                ],
+                "UnscaledVolume": 3.855927,
+                "VertexCount": 2314
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "styTrunk01sa",
+                    "properties": {
+                        "Color": [
+                            0.61960787,
+                            0.48235297,
+                            0.34509805
+                        ],
+                        "ColorMapContent": "rbxassetid://97638328234737",
+                        "NormalMapContent": "rbxassetid://16029136743",
+                        "RoughnessMapContent": "rbxassetid://16029137383",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://139475158123863"
+                    }
+                }
+            ]
+        }
+    ]
+}

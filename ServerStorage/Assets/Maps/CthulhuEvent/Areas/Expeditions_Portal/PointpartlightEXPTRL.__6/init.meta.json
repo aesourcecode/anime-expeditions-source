@@ -1,0 +1,51 @@
+{
+    "className": "Part",
+    "name": "PointpartlightEXPTRL",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            49.67285,
+            -11.025879,
+            202.34558,
+            1.0000011,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1.0000011
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Size": [
+            3,
+            3,
+            3
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "PointLight",
+            "name": "PointLight",
+            "properties": {
+                "Color": [
+                    0.20392159,
+                    0.81568635,
+                    1
+                ],
+                "Enabled": false,
+                "Range": 30,
+                "Tags": [
+                    "HQMLobby"
+                ]
+            }
+        }
+    ]
+}

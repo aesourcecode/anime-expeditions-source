@@ -1,0 +1,680 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            3010.954,
+            -111.54492,
+            -295.58002,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "ModelStreamingMode": "PersistentPerPlayer",
+        "Scale": 1.5980947,
+        "SourceAssetId": 113997164628906,
+        "Tags": [
+            "PPR"
+        ],
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    0.051513672,
+                    25.074158,
+                    -695.1164
+                ],
+                "orientation": [
+                    [
+                        -1.0000011,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        -1.0000011
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "Model",
+            "name": "Floor_VFX1",
+            "properties": {
+                "SourceAssetId": 113997164628906,
+                "WorldPivotData": {
+                    "OptionalCFrame": {
+                        "position": [
+                            0.35351562,
+                            22.996094,
+                            -587.1175
+                        ],
+                        "orientation": [
+                            [
+                                0,
+                                0,
+                                1.0000011
+                            ],
+                            [
+                                1,
+                                0,
+                                0
+                            ],
+                            [
+                                0,
+                                1.0000011,
+                                0
+                            ]
+                        ]
+                    }
+                }
+            },
+            "children": [
+                {
+                    "className": "Part",
+                    "name": "Part",
+                    "properties": {
+                        "Anchored": true,
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            0.35351563,
+                            24.797852,
+                            -587.1175,
+                            0,
+                            0,
+                            1.0000011,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1.0000011,
+                            0
+                        ],
+                        "Color": {
+                            "Color3uint8": [
+                                84,
+                                150,
+                                255
+                            ]
+                        },
+                        "Material": "ForceField",
+                        "Shape": "Cylinder",
+                        "Size": [
+                            0.74163425,
+                            20.525095,
+                            24.207676
+                        ],
+                        "TopSurface": "Smooth",
+                        "Transparency": -2
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "Attachmentlight",
+                            "properties": {
+                                "CFrame": [
+                                    5.5,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "className": "PointLight",
+                                    "name": "PointLight",
+                                    "properties": {
+                                        "Brightness": 3,
+                                        "Color": [
+                                            0.06666667,
+                                            0.54901963,
+                                            1
+                                        ],
+                                        "Range": 24
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Summonvfx1",
+                    "properties": {
+                        "Anchored": true,
+                        "AudioCanCollide": false,
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            0.36450195,
+                            21.370483,
+                            -587.1174,
+                            1.0000011,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1.0000011
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "CastShadow": false,
+                        "Size": [
+                            18.56084,
+                            1.0938565,
+                            18.56084
+                        ],
+                        "TopSurface": "Smooth",
+                        "Transparency": 1
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "ParticleEmitter1",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    1,
+                                                    0.7411765,
+                                                    0.09019608
+                                                ]
+                                            },
+                                            {
+                                                "time": 0.3581315,
+                                                "color": [
+                                                    0.8637681,
+                                                    0.7143649,
+                                                    0.25831202
+                                                ]
+                                            },
+                                            {
+                                                "time": 0.51211077,
+                                                "color": [
+                                                    0.2627451,
+                                                    0.59607846,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 0.7889274,
+                                                "color": [
+                                                    0.19215687,
+                                                    0.74509805,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.2627451,
+                                                    0.59607846,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 1,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        40,
+                                        40
+                                    ]
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        4,
+                                        4
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 4,
+                                "RotSpeed": {
+                                    "NumberRange": [
+                                        -10,
+                                        10
+                                    ]
+                                },
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -1000,
+                                        1000
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 5,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 5,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1.9459876,
+                                        1.9459876
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://14006773822",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5,
+                                                "value": 0.31874996,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": -0.5
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "ParticleEmitter4",
+                            "properties": {
+                                "Brightness": 3,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.9019608,
+                                                    0.93333334,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.9019608,
+                                                    0.93333334,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 1,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        40,
+                                        40
+                                    ]
+                                },
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        4,
+                                        4
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 5,
+                                "RotSpeed": {
+                                    "NumberRange": [
+                                        -25,
+                                        25
+                                    ]
+                                },
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -1000,
+                                        1000
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2.6875,
+                                                "envelope": 0.15405735
+                                            },
+                                            {
+                                                "time": 0.4987212,
+                                                "value": 3.3749998,
+                                                "envelope": 0.5452739
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1.151376,
+                                                "envelope": 0.14594907
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1.297325,
+                                        1.297325
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://12713359009",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5,
+                                                "value": 0.31874996,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 0.2
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "ParticleEmitter2",
+                            "properties": {
+                                "Brightness": 0.2,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    1,
+                                                    0.7411765,
+                                                    0.09019608
+                                                ]
+                                            },
+                                            {
+                                                "time": 0.17820069,
+                                                "color": [
+                                                    0.2627451,
+                                                    0.59607846,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 0.5484429,
+                                                "color": [
+                                                    0.19215687,
+                                                    0.74509805,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.05882353,
+                                                    0.18431373,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 1,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        40,
+                                        40
+                                    ]
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        4,
+                                        4
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 4,
+                                "RotSpeed": {
+                                    "NumberRange": [
+                                        -10,
+                                        10
+                                    ]
+                                },
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -1000,
+                                        1000
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 5,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 5,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1.9459876,
+                                        1.9459876
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://13455668887",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5,
+                                                "value": 0.31874996,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "neon.001",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    54.83008,
+                    21.533875,
+                    -641.3643,
+                    -1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    -1.0000011
+                ],
+                "Color": {
+                    "Color3uint8": [
+                        23,
+                        26,
+                        35
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    81.46493,
+                    2.930514,
+                    81.46492
+                ],
+                "Material": "Neon",
+                "MeshContent": "rbxassetid://125257957647271",
+                "PhysicalConfigData": {
+                    "SharedString": "Q1NHUEhTCAAAAAMAKLUv/WD0C6UgAKQXFAAAAHyoCAzABgAAPAEAACjQBQAAC+4iwoyNu78KQoqNuz9CAACE/AgCAQMDFBIVBQkJAAIAAAcHDw8PAQEDAwQEBgYICAoKCwsFDAwCDQ0ODhARERISEhMTEhQUFQMACQ0NCQMDBwcLCxQUAQECAgQGBggICgkHDAwODg8PEAMOEREVTpCcvc0Zwm3gaOhBjU0Swm5EAuBBu79Bi79B+zcIQnCFOxxCbrrSTtrB43KQDfeUax/CHnYiLbIKwrGPAqpVIsJHAuCJReAN024gi97jHf0s8MGkGiG1bPvBZbUCwpRVF1Wr48GWsw9YCdzBLukUwzTyU2C8AK/z2ysxGOX7o6res9YDY6y2iKD+iDDCv9RUiMCrjLD6RJW/jMGGQlJClELcCiyEhT+8vFx+FvFqeatb5W1VL5efxfwsXi3xVnmrylvlbgo/i7fcLe6zL5fXBVpxQnBYP0GFZTA/Pz9XvMKLZ29w+z/BiKyHrWxCjGe1iVlCQsJCgZqo4W2SJIVp78EowhhjjtkNUgtwBOWMQKa21GOPPQML+cBHoT6c/aeeiHMLONzy9cxyp5rbk/9D4LpZvu7bh19R8ivdqdwrEiugDBT9yzfuazG3tJ/7iWeL/jP8oh+5AOFL/mtQ/qs7SOnFr8u3y/IW/10nCB7idwbGD533xfhH/onjh/QDWwz89q7fg5VXhWN5KeOpRspTj5YdXO+vt/6o4SXPhSgGcCeRFYv7P8A6isljGQcYvSCHFT73H8om2DP92vwxUaukh1gQbsP7hvf40RhaP+gEnmR+IBiZ/7VH5d+vduK8yLni5z5F+sb4In/XeyJUru6j72vms5feNeysSwo+bfJX7/pOgrOyxZqrPJMPhJ3VTSboDbMk/nlBPgh/OK47P2ZWrf+1xPIC07MT6b9u6SLRnfagPfKSF3GTMR4w79FywzXdo//SPb89BeVFdznwB+ESgbqe3ek+NztAyy31VOvbEJAXPcdnWW7ZZQVDD4NTfVRwVXZabw/xa3h/RxfOdr6pXdllXWdYH/RW2rQBdMo+L05YG7G1g1ty9C2ZZNmBDzp/i5fOPt82L+qji0s0Mz8N76NcPjLlBVQ4JeWVtoNfNrXEFEWyj/JJS12xKk2j+1kJhaFkatZSb8CUW3Z4Fdn5m3wugiDgHaS14X/+X3AlxrtDxjb/Z5dscT9aIeZ73dk1Az7yoz0o3K1XOp+mz9vlLYYDyx93i1vwSB3V8bogIPYRPDor/hLcIAt+6kI+P5m+rc7jX1AIO5DZlgi6a1fgnJu+tMzuCYtRZh135ilM1IPJj3B52dH/2hs3JuR9R/VH9iiO9LvIcjw0B/T1ODNhWwpP47f1qLiPL/YPJMK72ND6jbk+owgT6uv4XqfQ/A=="
+                },
+                "Size": [
+                    130.18867,
+                    4.683239,
+                    130.18866
+                ],
+                "UnscaledCofm": [
+                    0.042901374,
+                    -0.30974004,
+                    0.042915825
+                ],
+                "UnscaledVolInertiaDiags": [
+                    805227.75,
+                    1609825.1,
+                    805227.9
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -0.03535531,
+                    797295,
+                    0.03519177
+                ],
+                "UnscaledVolume": 606.2052,
+                "VertexCount": 160
+            }
+        },
+        {
+            "className": "MeshPart",
+            "name": "Floor_low.002",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    13.02832,
+                    15.53302,
+                    -651.64124,
+                    -1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    -1.0000011
+                ],
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    147.51314,
+                    12.304371,
+                    108.05962
+                ],
+                "MeshContent": "rbxassetid://74996239567913",
+                "PhysicalConfigData": {
+                    "SharedString": "Q1NHUEhTCAAAAAMAKLUv/WDYSS3xAMoQQUI3EBBrzwF/T1BdOP2Ov83/hFBlgsv9OHu+e3qBEQH6Wamt2cOZFqkquoyRkgF9+rJm/6uMK6ssEhIEHAQPBJ6FLzN4N2mU4c+TQvMtcMonFvhHBj5uVqyOjD9uNF8fqUrgAi2ZZ4GU2BaklejE1GxL5pE1LFEIg28BOKhIU+ohUW8MmXJaPIEP10h9Cx/dQyhDXrMGlK6N0mua5dH1dtDMQ70jDfvIRtHBErUeRiaa4GwIr+5nQH7jY+hq/gFg6S+1ZIm6Hxnba+qBLh16IXnNOqoOJ9Q+kw0iz0gXC0PRzt6ig5FHQWXAl+iA7SxTpbsELnFkwkT0Ggw4Nk2oL3WNKHrTlHoD6C9taavyoSdNRmYwq+1HhhraMjh1mAKqukvtEBnV1JueVNPSjWSTqLXtdaMpENDOej/KDE2zZokLj5z5MDuSj5eaj8Zg2YGAGAkwYRiN4GmiwGWlu/7UOWGLtvOJSPKBiySdionM4RT0qxscrBixTETEaMq9yyWhmvDUx7zeaof8oAaelGBXJ/etTY1/+laO2kGOgm6GMkVJ77CXVzLMdC7TGVFxT7pZh4xJF7BHMNc8lam7+bJlyZGwRyDMAv8nmzPNtHPa7dBoUzq9ikYXaeM7xJBiN1qfzANTy8ubhLt+Oam8hyeVYJbcjdsdOh8QSAfOniKa8xV54SglpDeUmXJHBWgAfMUnAnjWd9LzD3MvcEBSCTz/zkziMXDAbRr+OOaRaFYvAz6phmTnw3nQvRmtOBAmqXEmOxU+v+qKPE4SvYF+GADHu9NI4c9vYHnE++x+Efw7S6e1gt62ge9XAFJ/VeFnhDUq+GDmAx7cpRr0ccRIbkFA0vsKNA3rKO/xbtTQeBPxle8cVNDxLJhmbU5jjyl72n6OBYXXNA/wjW933rbrzQcgI/Hb0ND848BWb2TX/FmAhHwjEn5/JonQFAF3P6cll0KJwdvXHfkwUJz8bdkLBjJGN0UcKAqSe1Uy6ze4UotQvn8VC/VOEc7f5TdDzPNs4r6DP8qZPiT+CDAuxHfv5tjvMYxgxNOeeLxt0SwDPsZC+Q2QGD3ibiPS/oiIdmPb6XhugCS+WwbFv1YSLeA32mXPmW5V0GcqiPA5ENGIOK4T3S8irRLuTxRmPhSLEFL3Qaf9l2oaBAO7vyeIq1GXYETGn8lYedXZ8IGIbUyTe34ulmZCm4i3YPZDqH8Jiv0XtyRF3W3t6g/TcoZ62gaZ99rxmKBzCE2+yJTW7SlkQd/TTFosdCv7ypIyKuDyRAls6uiLxsE8uDAOxeBnppdJESA5PNUqFOnIUeEgsAyMDPj78v1+Y2BWvi8vLSwsLi0sKzEvLixfmJYVmQExL3scHkSFg3KcsGOg+HtDO7PwUNGFBWWRWBcXxuUgKcFO76yq56SJPQ5pYA+svkn97n8siHBNKkvjkwA8+36Xxr7flcXvl6bE91sA08vo+4Xh8P226H6/37J+XkwvxjwgGZGmCTIdaKdA3L8RO/QX0wM0ALvLipK5n1WkprsMgCD5q4IGPHYktOx/JOvSeVZPih9GVNJ7I9/tV0B+JLq4Xl6THR3oZAOKcL9Ba5XOBGTpJpWR4Vf58DU5ONL+VmpHHUiswJhX/ORzNthLDtgb3eVFhlaMV3fJsWnkT2Xu6GfHmvt2QOEfZQbQzxu+7gIpwD/J9EV/IUBwzKv0/WQZEr3c+zJW8sHoR4HZ/UzT44bhdPKV5BAU9m1d3R72/fLuinXuJ2joa973hwle2GvzEoWxZP23bKrArnNnGUR4GeD+1LHK8yatWP4u+EkJ8t00Bmk/EEYDT0LI4PAHjnDRA3MEYujpWSs2DN7V9SwmUgiboHatBR7uyhWsX/GR9lONgB+OUN0UT56cBejujXWvcSSPuug2a2uhfwRlAF1Jqsbzh0jD6WRepKh31pNybD67lges8RNX1voYCtTM/zNP6F3T0sZXVMGLe+OP4FztUmtfHnI1edYlaek/7C2wwgZsV2IQMb/7e/1EG0SEuQA26NK8v2b3QGuPMz1/An+RcTqpX0hHyLWjZ1J/k6KI1z6leONjEUlxQM3zj0HYwXYgUZbPRQCpVxX0T3DNFV1x+cPeEPt2y34Yow6b57GzfhcMRyH8LrHXO27JBkEqoIQy0aOPEJTyk4awNwkbNX1EpI13AQvrR3v/enQQXjzeq40A8cIKqxji11TQAKTL0UHxbSV9Pzogech/TyOsXfGz17fIGbpHZ3h0xSYkXx+13B46vFqKAtcxxxMjMjYkq2SuEUSsQ3EpJWjYUsgcjRm4aTXe0QylIYIk+EofMxThSvPNIKLFBMNfe6DnWFxzJeLiphsBuoc8i6l0OqLcEyjEsEx1LbGDVjsxAmGnZRQBS6NpqHle0Z5tSjBIS7vwj9FS9BEVI1pJzYsbeQ6DUZrEs4gGoIq6SpUqnE3ocD3UOH8II1aakERc6q1clKBzXqJnBJIEEDJVbOeOWMgfpSd6cyzeMVf2oAMCCsFW9mxDbkd9VcYhknKXfUQkMgmN16hTjEqpl2pW90patOsi7Tn2j9KVcFPXgKztRYsjfciGxZ5NyEVgRhjRkunPySOss2+XYq8nTfmDM6wNltCF3G1CsfCoDosDJQMj4y3S1SW3g+sqWCYOl4DwturjJM3KLrRS2QnbfZ7Z6cV1wg31fnl2Kh+/jiXkwmfGM9TQKFkqPOe/H2m0axsNKkZ3EKBKXA+uyhRv7R2ecyyXurKsA5cnEzu2n7lMBm6LuRlWIVhC0F2WZ7UAsVJGj98dbyQjc8Nd+fQbkswv4bLdIFTbnQpHyCdYC7z/OG37uIilfzrBdlfR8PZeBghzlre+DG3ZQCFvwFMuXBhnh9nsvCVpAvh5uLA9Bu0zM5hrQBttvR+EYWncVP56+EcEdN6ZS5jyTilvHpxrWw82/3DwcyZvT8PEyU0JIk+TOMf3b/AyrJOgnW5+MNcJEKq5ayE4r5Z/QA8gTtUjZ8pp508RybgZkUTHu7xOXV9fUuBPdaXz4mYdwPNbfaGTiOC21DeQR+MlUeaQvo7umxZUBnIQtgZpG4jz4zBWoZOGs3riDooR+Hvk7PDGrX1PlmPb0rST1PgHBmHs7OTqO+E5jd3LtRsp0j0sw4Ie9ARTlPpbFnUIYjsna2nztwTWd9O30gO5LZvtlKQ4kPKXo/bRpzX4Eie6abZMBg+jEL0XZ5Q/z7B6s7BZD6YywpsZAN87oWA3S4Ixr5oW5c+m0HgaRbQ1mI+T9Vft7O2yi3sLUfn43HHU4k0Ahyki4pQ7AanPnWCKqIdtYkvaoswWiwnMrtYroQ0qG6Skrb0bY1H9DrI5kbeLIP1r2uKNIAX4I+VDQd4oduqVNLIow1PhlTTBHORgbaz+Fa7yk4MFnndvb1AzNxN3ICSeaHCxwRbfufU2u4kjh7ZEVGAYCByAp4otuAEIPT9UTzxq8vPX5LQmFqAaIAizC+HDEAmMCT29u9evf5N+dzxGiJwYB9qEkKDJmB3BqaPGkhTBwlZR7eCtTaySZ0ZGWftpnTt4ZjuIYyLBFADJL914Zi2ummPagW/f9aTwTN7LuhmZX94awDNVc24+WSqOtre8+D3OaO+5+FOyYp/ua+Uu9pejmvuXCVc5e2AA+4x5g38x1tbsMCMSZ2wueXTCk0xh86i6ZS/eVnX0NepYH/QZ3bRvkeWj1RF0NTrG7P71oMRTD+dCxRFeaSHf7+tOW0rsXLAlewRZXdf9duofnHVD5StuEPyLoIInWvWjanrn6fI4/YkeltZpwir02s3PpX7CnBUvJkJEx++jOuIVb/t4fDkpYWdvryBkz6/fjCsy78ffMmt/JnKLv9TY+6L1KyG5+wDI2rXudn7F3SKm/4oWcczbsCTwo96WdvgZeRR8Dr4yrliDRyVCcTsY5E9PW4l4ro5Mb2OnzpMnSSvhc8SauLWQ6U/9WAN5LiYEvloTZSwDFd8BExbZy2k87qrpQOWi/7DCT9/18nWrZ5mUAYkNBl3zuAQLPn4SjGQHHkAU+CO9djhrTbuQGux6wcUtTEmjIMn8h9kE3obQmAe1cOqdrGH9DNLTH1etwnrP0xPjziFMH73zeX/ySIcOANuX5r+DLr9IiOurt1370c3lrLevNInTy6s1DbwcC70PHum4QpHvP8DGPvRqO7nogDeLvax6TzDECwrl3d0JSEw3p8DiZb99FLoNFWL2sGuMl1qbK309lQ8afZ1sJOYFUbAtNUn1gmhPloJY8BkMQ3R2pJU1DxhU5yfpAwMTahFn/9LZ5pYEQT9eATo65Byik4v43W6To4eXNDp5xmj3gtxsYgv1CHp8S12PvVyFpuFlhHC9peH0N4Xq9i8SC4qiLOlfIaas+1DM/iIpuf1LzmZtwmhGSv9y5V1Tfg39Itizbv4uFeEYCyPs2jBX+yCJCd6EoEMU2OiGwlqcghtaiaXzoUzVGuvH49pRJxxDJ+/e6DFqhi7hGwGwWJI5FCLTMilgHJasdWleKyFsZQjI8FOhQuE6GTywKCK6Vze8fCvJBVYEcPAdKUC4Gu2Zo8FS32dIrqyGAP/a6dyNAhW/4HTL1WB/xhTBhoU/BdjVeAnrYEu6TWSSZPRc6i68My57V5PANAGTymO0a7kigXbyoo4QvPFnj49dUeE39kg5EzInNm8TMnCFJIPrPgPjxm2vkviS2DbHhaHVg6ACuS0bBhIPr8ZbtImH0mHUyRwM+CkKROszxttObsB7k4xeX8oAS7SO0bkKJs/AzIVjSeliqMIuTlvRR+Nrnf1MxeXElloZnERa0GgrUbuLG1CIj9WKggfemMD84yZwMLhmOEjzZ5GhOCYNT+XXGvHJm8ZeXH6qPyU+40rz9V+JwBvE0fm4Fh1nna6PLiyt+6q8Vv4DSkjcnDr3i/80delnUlU/DuQQDP4pRIzfAILT480qwqz6xb0S1lHGGn+NEt9NDxMOhyaeK/IRxl8RceKBN4vB2D4LAYQzQDKT34aXzQvahT36I5wS1kxabz6Npi6dCS32DdudaRfiZ3RAiDzOBKnF4Vf56HFAHxLu8u5YIA4oOaYFnhf8Uq5cdzkjHXdhiIwwIzlwFaNUnDQ2EDthLQE0GGot6FoIhGx8wie8Yqjsq59gCzYJihMfAd8j+kYK2J9Aycr9gySKxw1V8wmwOGx/pOBgK7d+CFsHR0tBwcFEZbyRHLl1BCqLrg3AD5j8ErQNihsn1oKv9WyBvId0YNrFnglvpDctUSOo85iR31zhZdQc8ixY1jC86M0ZaIcCTH+e3QZCRSAee9IT8ZPxqJAFqPBpjEwW8MJPSH0Q8q2MmEbNsBqnfsrad3jhy2AK/eiUnrVfgT0vVvr1oKZ8aw+LoJ6sxYlnO4JkCZdKCzWTsvJrq0B/4jDGz26x+bUTt76xTOVFlaDwRcaIvJEnP3wFNZUXFaX1PxZlPQXy3ITbx1aaFpsn7PtholxzAIzA5fM5G13Hl3QS8MsdOhkR9+dW4dyH8vkym334yqCsYHbp2Vyj24FrsxxsNzk4cPg6RgB4WjYLIiIUjwSKgZ/lgZTR91m+MZDM1F5+GUwg3nXyx7tSqCA7llFN+khDK9aBbKcHflCiAkwf4a9uhtuywyvRf1ITuzFrTtmErA0x554+AsNRH6PhuymAB1c94RjB+hibOhzGh3So40cqsGoNRlgQKUhSkkoHQ6QRQA4RSYR5JOw+M7ShEUJGEATbEpFARCSNcsooSpIOX2tQhdnThXpbAm2RXZcWuLPHkV8/HykwccM7zV59X3S/jeAziV+vGhdsdONTRMn8wB4TPKHjJ+pjoVh0FF1unl+ku9G/HuSdgYw/Ym4bezn2Zsy1Vd6kw7CS2Ie66iW3k5IZFEjjiJN5jeJc9CzRSkKuqAp9nubAXJf+Hm6v5vPkBXtBA//vipM556j25Jz1tMzTatVgzw9vi+rSPC/v0JyJ4crgvo/sxLmvR/nqjfXDSj9/OILkm/D+rHUu+XqCu5rVd7Rf7bMgJXXk25SZZoXy1yFspPEk+MvSO8bvwvQkym8yetrvgZf/4ZmhLD3Ekwzpogpq/17Nq14/oPsC/W8Mm3VSTKgZZf1MBcoPOnbckTzaSYU/t/baQhb84XRf+jfbOP1t6PSu4T7kEG1cfBxbM/ibIpiXS96ZHsnmujZN9arvc/EA1Z2YL7xdrS/C39YdTEAnpVetHKH/LVV1Z3t4zhdPn4tw0Ni/ydTzyvgWFFswDvNl/jC2C/5wTX1Tw1uwm6/Dh9tFPf+rxarp1oTzsAloQwb6XCeTdr6jfijW4/PDex9HSl4r+rr8mVGfTK4buVPuNrFX5I8d8RLJ+7FlY8rHBff//9odkLc7hkO61YOva3kyMG6H/FL8RKqZo/4XXY+78iWE3G7/Nw1//2Fp7bxi4VrgO46TxvmJOanS59+p7gXNSjNclx0566S/81/66mvJ9yvYdSd4FNidtq938UvK3+d0JOxP0b9Q387jyr/qVzaInXu2i3Vy9yXA89Gb2tpLkfgS04MhX+JG1OizAsaUhhdFvpSYJ87HRdsU7lVHEowz3uT+LLrHzbffWje4vohJr9JDr5dnOn5EoPfcl38W/Q59g4WH/7t6P5QQXvyTN08Y/jea0MH37GYv6Bwmz2n4+8mEt9NvAuPKdlL5i7L/dOzAuJnzzxb3+p5+OQDrpa5lvpfOIWa/+myjptebBT4MXkUmHdRb0jPb6n/G8t7aPHpHzFYc1YP+x7vK/higH8ozdh7qq+dyLdrcJ/11sz65Ze4wp++2eOzL+FeHOVx4ykS361lta/QBia9dkP2z+7Rfwx6QKvD/Ak6d+a8qsD3FHyp6U5vHnJ8IY2n0RgrtuIDc8QSva7/B7y/ze5Qvbd5WPQ32JDjrAKrvBXZNuPeW87P5vZVHfbLie6yvdHNJqmkiz5/oWILFFaNiRTjOzBx5+4oaDsRND3YmHOSocJgQjnYeuLsaDsPDYXWYVvrU7FNxQYzP9BXQ/4jeJBF0isR3JbPrBf5G++S2lKZhE/xJyPFMDpC/0nFx+gdPL3bdw5un//S0jnP8+uK/p7vzJJFZs7Ih1OsDdT6kDuuoZ2ccu9pEu1DzZLlzavOkPnD4mff1m6bLnkkNLsui4QQJ02tU9tQS60cm2LcvfBL15L2e7D+4++oyL8f+1Cz2mkeXeZ3fWnz+krgAdKf+FVYGP7UYODjp9sZZO3B7ETnEOKFw+XZWYtwpHnMGJlg8Y/t1Pc3ujiT5bO5fKN/zebwgh0KXxmNbiG4AWA5YBPy1tGvBb6a70/wdDmzvi8Viw+gPtzWaIdAXS4vWnUaqF8Ed8vDni3PLdXMLoH2E55VTzuEidLUTbuibnz+x1b4Af0XHeuZ9pvg6+T8rs0tISwm8iGPcne6OvE+HP7N+QRTdlln04ztUfeyWe9BfN1LrzGyc1C+gzgPOI36mMa+77YMtA2S/80zgG9keCRwYxo48YkQsySAO3Y+Xe1oTMVoTwfuP71Z72vt7mdB9nMzG+zzP8adCb8vse+BM8TgfCuBfKvki3Pl1ev/TkWXfnz4Tr7LEboG7H2JCuzz97/n4td4xZNLi3TGO97A+zqOj75meIbOof+xq+s+Bz5kcA5qHgeYhkPML3Gf/HtB77fz6sXfMv4TMsORoNNIDF7vu4DoyjcSdH+mHanGZ5HLTVp6fGp1rGPtNsP/+sviX5imT6xG/xTy25z3dsTa3VHKcHWC7A/1R1ZdBta9mIt7mHX/u6BHdfoQ433yvjc+H+HbyxwzxtL3W+//Zq90XnGHv0n9JFqZwbejem3i7JR2/Pzfym/TDEpeEfaD+sFgekPua9wzvTSLj003xxBF82CH+Tpj5r36Cka4wtw6oxAScsfl/g+S7n06wF4P9LDV2d3hatE4tD8LQruhu2Z7x9DLI4yMmqlB1bi7bfmAfyFDBvRNY/llL7af4f9m6nZT1sRPOZVkNPRlgOQwcZBE/krJvzUvtpZrP4zJ/HF/Rhzf7KxxE1onclTmLiSsO3Nm+AoOo9nj7kQwrsl4zPsf9GXdv6TuY+N5SvQLClHtu3m/CdZxRa4sAl55W7C2vfWlyUU4Shyt3euCXf14eZt6c2APFBQ7T4+xOzqPGWzfDy30Paniuw8G4hH5xzsTj/16ArlKO5V3OOLsPTNGxNZWWQ54bvmbGv+/vvJ8D1F9MArxG0CJHB1prQI4jTnxJ9LH/sFtAsLTa5TvIh8Z8gv5odJZ22DOMIBdrhfAR5YeTf/rzMn7bVL7X9bPG738p3NO5xfwh6ph9YHE1yz6M64PxM8Xu1c/r1a9el3NTvDc3Xa6TlERJAlsecVqo49qviHlwDJEBsC1T7XnAr4a/moX569X77R+Y77VeoO3sPniOS37cnfopmXKCN9nx4wn7J+sVlmUCvH/2F/GjTvfM37DvjZbvrwSfc2cvZm4s8O0F2OyjA8P/r0kxRhbDNR/vBrgs7lZtUKS4n5dEO360oxL2gU0w/eHqzQuyZyl+PcKhRANz/BZ47PZy/Z+Vqv+i5Ccn/7yYYwhNhlBT3iZ5DJI4IolZcvZdzgUJ9oEjgaMQ+1K8eL+wZ75z2DxibTOuv2/0u95PJM4PsFJH17u+0bE/cH1c+CPOghyG8uV509yhGdyBS/dVPX0yBYR2vrkr/2BXJS+td4uLmNsijvwP/FZbN+BtM/bNw1WveIL/i/Q1xF/cn8G9k2f/ol8GN6Qh7Dk7nnrLoR9u1F013fvtyo5nmauN50LKRNEI+DQqR4YDvHxvByk/IB8NshcJ157K4Xp8NvfV93fUOI42r9GHgN17DlNpm32E5lgfaJw6pfLGdq6p1Vfm4/u8O2g+rgLhg+SzLk5cT3uWnDvf7OM/8TwE62CXV9dWHi026lE5fpZwXIouKMcLLzX9PgoW+Wp5tUvMkyX+TvvcYXKZOwDoXPJKNTgky+p10MEkFDwDs7tw0gq2+4vpRne+0ERYZn+8/eOb/DGmXZapVH+Sn5zWVpYhr23fR5rQc4k751/m1SdeqvhZ2WHOzcP/5J+m6ZO6OKZtrxMv36fWEH5ynd2GQzFjrGa1HT5T2G4iJ8QnO3eXF/zLb6t+9q72N9eN8xv5z6XJ8mGToPP1//Jp4j7o8duFvCpkj17tT+fZyefBA40XbkgRD5sOvoCwdwucdZjH9PF8koN6TjUsrm3ZvbrSny6/YrYZY67ZpRod/3xk0w047w2anEXm2urmQNNNW/55RTYxMirq/Ymv5MxQ3Kds94uuQQcatggo0jbyUXdez7XQFX8jrzhP4KDvSZ0hfmP7MSxG6UE7RC/1j2KPoEnGRgeGR+wso+kGWjD75HGq3U06Pf63swcKyAXzoL+xNi784/xFJw9RpG1Z5I2N8aKtc+e0nyCkgW+jCcsd5Zmhl1SzIR0V9U/72e0TWN04rS0m3S2yYe4SRYGYKJODFqh7jwWeaYjlYqR1Us8u3gcv8eDvpHnyHTpTZFcsh+Prv5TcodITYM/pLohTxegaF6JgPUzp31hsYbk7/pbtkyHfXrwCHVYiQv2CvUC8PM+Uka7ET2ELB4elOUf8keBF1JzNOV4+0rPzxTj6stnVDvVp5L6eShMX5SP05ZqLd5p2V4pNjB2GGq4GB5RzmisHVKzH35olx9+b7gSKGz/8ajm99mvYNQK/3lvAD3mSSnbGrb36VkpM9wmPvViT+Z4qBgeawzmr6VNPjUKluC6HJpR5mGkang5nIZq2cNADBmeaEvrFfFGs4cKW2l5yc7DsqnFMCJv3BI7pNhLrDp9ZPCLveHVs3RpwFfLtV6tqBU3/6nEJn3OqD4m3msdMvnvMh+0cmgbgcTTp+SNOXurKm/EHccf4vfmWrijtoJROZP/s3rR6Bd5fwX0JbQ8at8AneBT3ziN+6n0/N2FGgDvscN861yfg4nfIDZDk5IYZnYzVJVnBmdfni3wKeotpd0yQRUj/zXe+vU+6vcNFMwiod0gJUvaQ8TL7GBz7wQ+z53TpuWb/YR/UTBp2NwMLvkwQLFN4yAW86eKTnP/GoofYRuNylVfDLPGxgmvSlRJlpZN7XsjbWbeDMvff7RPdxljNE2nnCHyu/Sf4vwfeD7DmYINm1HCrFgP9cbFjuDodRj3G1soXecP+SFe21zcrlqtwxH139P+i8YtQ6+p56SAws1xL+Oh4Nen/8MIBe7LpJ67KzDE2qmL1I+7nc3uqxtPgN8bzW5Cd0XxvLZyjfJn4ZdCI2hue1b6Gi2kHwi2/KW8553/KdaCd8pvylsMGpafgtm39iWE57ZDe9H4qGe/GepQUX6/EKho="
+                },
+                "Size": [
+                    235.73996,
+                    19.66355,
+                    172.68951
+                ],
+                "UnscaledCofm": [
+                    -10.215149,
+                    0.84571624,
+                    -1.7369343
+                ],
+                "UnscaledVolInertiaDiags": [
+                    50568520,
+                    133601624,
+                    85057460
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    203718.6,
+                    35074424,
+                    808986.5
+                ],
+                "UnscaledVolume": 86372.21,
+                "VertexCount": 2555
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Summonmiddle",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://108293107970075",
+                        "MetalnessMapContent": "rbxassetid://113385250611528",
+                        "NormalMapContent": "rbxassetid://115409282137748",
+                        "RoughnessMapContent": "rbxassetid://98690014639735",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://79898944774033"
+                    }
+                }
+            ]
+        }
+    ]
+}

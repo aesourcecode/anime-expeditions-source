@@ -1,0 +1,150 @@
+{
+    "className": "TextChatService",
+    "properties": {
+        "ChatVersion": "TextChatService"
+    },
+    "children": [
+        {
+            "className": "ChatWindowConfiguration",
+            "name": "ChatWindowConfiguration",
+            "properties": {
+                "FontFace": {
+                    "family": "rbxasset://fonts/families/BuilderSans.json",
+                    "weight": "Medium",
+                    "style": "Normal",
+                    "cachedFaceId": "rbxasset://fonts/BuilderSans-Medium.otf"
+                },
+                "TextSize": 18
+            }
+        },
+        {
+            "className": "ChatInputBarConfiguration",
+            "name": "ChatInputBarConfiguration",
+            "properties": {
+                "FontFace": {
+                    "family": "rbxasset://fonts/families/BuilderSans.json",
+                    "weight": "Medium",
+                    "style": "Normal",
+                    "cachedFaceId": "rbxasset://fonts/BuilderSans-Medium.otf"
+                },
+                "TextSize": 18
+            }
+        },
+        {
+            "className": "BubbleChatConfiguration",
+            "name": "BubbleChatConfiguration",
+            "properties": {
+                "Enabled": false,
+                "Font": "BuilderSansMedium",
+                "FontFace": {
+                    "family": "rbxasset://fonts/families/BuilderSans.json",
+                    "weight": "Medium",
+                    "style": "Normal",
+                    "cachedFaceId": "rbxasset://fonts/BuilderSans-Medium.otf"
+                },
+                "LocalPlayerStudsOffset": [
+                    0,
+                    0,
+                    0.25
+                ],
+                "TextSize": 20
+            },
+            "children": [
+                {
+                    "className": "UIGradient",
+                    "name": "UIGradient",
+                    "properties": {
+                        "Enabled": false
+                    }
+                },
+                {
+                    "className": "ImageLabel",
+                    "name": "ImageLabel",
+                    "properties": {
+                        "BackgroundColor3": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "Size": {
+                            "UDim2": [
+                                [
+                                    0,
+                                    100
+                                ],
+                                [
+                                    0,
+                                    100
+                                ]
+                            ]
+                        }
+                    }
+                },
+                {
+                    "className": "UICorner",
+                    "name": "UICorner",
+                    "properties": {
+                        "BottomLeftRadius": {
+                            "UDim": [
+                                0,
+                                12
+                            ]
+                        },
+                        "BottomRightRadius": {
+                            "UDim": [
+                                0,
+                                12
+                            ]
+                        },
+                        "TopLeftRadius": {
+                            "UDim": [
+                                0,
+                                12
+                            ]
+                        },
+                        "TopRightRadius": {
+                            "UDim": [
+                                0,
+                                12
+                            ]
+                        }
+                    }
+                },
+                {
+                    "className": "UIPadding",
+                    "name": "UIPadding",
+                    "properties": {
+                        "PaddingBottom": {
+                            "UDim": [
+                                0,
+                                8
+                            ]
+                        },
+                        "PaddingLeft": {
+                            "UDim": [
+                                0,
+                                8
+                            ]
+                        },
+                        "PaddingRight": {
+                            "UDim": [
+                                0,
+                                8
+                            ]
+                        },
+                        "PaddingTop": {
+                            "UDim": [
+                                0,
+                                8
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "className": "ChannelTabsConfiguration",
+            "name": "ChannelTabsConfiguration"
+        }
+    ]
+}

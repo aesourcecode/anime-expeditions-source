@@ -1,0 +1,492 @@
+{
+    "children": [
+        {
+            "className": "Part",
+            "name": "ExpeditionLobbyZone",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    10001.75,
+                    76.291565,
+                    21.500015,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Massless": true,
+                "Size": [
+                    681.5,
+                    258,
+                    501
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "LobbyLighting": "Expedition",
+                "MusicPool": "ExpeditionLobby",
+                "Priority": -10
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Upgrades",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    3271.0786,
+                    55.366993,
+                    -473.7979,
+                    -0.017452471,
+                    0,
+                    0.9998477,
+                    0,
+                    1,
+                    0,
+                    -0.9998477,
+                    0,
+                    -0.017452471
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Locked": true,
+                "Size": [
+                    178.694,
+                    102.57,
+                    286.344
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Music": "UpgradeMusic"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Guilds",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    2769.6963,
+                    32.24199,
+                    -151.84853,
+                    -0.017452471,
+                    0,
+                    0.9998477,
+                    0,
+                    1,
+                    0,
+                    -0.9998477,
+                    0,
+                    -0.017452471
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Locked": true,
+                "Size": [
+                    103.294,
+                    56.32,
+                    124.49399
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Music": "GuildMusic"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Leaderboards",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    3322.2463,
+                    32.24199,
+                    -299.91446,
+                    -0.017452471,
+                    0,
+                    0.9998477,
+                    0,
+                    1,
+                    0,
+                    -0.9998477,
+                    0,
+                    -0.017452471
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Locked": true,
+                "Size": [
+                    171.694,
+                    56.32,
+                    282.594
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Music": "LeaderboardMusic"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Story",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    2788.844,
+                    33.027,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Size": [
+                    28,
+                    28,
+                    8
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Gamemode": "Story",
+                "System": "Gamemode"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Summon",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    3021.9421,
+                    131.79199,
+                    -705.83673,
+                    0.104528405,
+                    0,
+                    0.994522,
+                    0,
+                    1,
+                    0,
+                    -0.994522,
+                    0,
+                    0.104528405
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Locked": true,
+                "Size": [
+                    279.094,
+                    255.42001,
+                    281.094
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Music": "SummonMusic"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "BossRush",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    3141.9536,
+                    20.926168,
+                    -60.80043,
+                    0.0008310564,
+                    0.005898801,
+                    0.9999823,
+                    0.00089807465,
+                    0.99998236,
+                    -0.0058995457,
+                    -1,
+                    0.0009029611,
+                    0.000825746
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Size": [
+                    18,
+                    18,
+                    18
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Gamemode": "BossRush",
+                "System": "Gamemode"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "LobbyZone",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    3009.75,
+                    105.22704,
+                    -390.75,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Locked": true,
+                "Massless": true,
+                "Size": [
+                    1109.5,
+                    275,
+                    1437.5
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "LobbyLighting": "Default",
+                "MusicPool": "Lobby",
+                "Priority": -10
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Expedition",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    3000.1196,
+                    31.305689,
+                    194.54185,
+                    -0.999159,
+                    0,
+                    -0.041003976,
+                    0,
+                    1,
+                    0,
+                    0.041003976,
+                    0,
+                    -0.999159
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        196,
+                        40,
+                        28
+                    ]
+                },
+                "Material": "Neon",
+                "Size": [
+                    22.676575,
+                    44.57344,
+                    6.4212465
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "Teleporter",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "System": "Expedition"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Raid",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    3230.8416,
+                    30.24176,
+                    -0.028928429,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    -1,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Size": [
+                    24,
+                    48.502808,
+                    24.5
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Gamemode": "Raid",
+                "System": "Gamemode"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "ExpeditionToSpawn",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    10000.075,
+                    22.705688,
+                    198.70334,
+                    0.9991592,
+                    0,
+                    0.04099912,
+                    0,
+                    1,
+                    0,
+                    -0.04099912,
+                    0,
+                    0.9991592
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        196,
+                        40,
+                        28
+                    ]
+                },
+                "Material": "Neon",
+                "Size": [
+                    22.676575,
+                    44.57344,
+                    6.121247
+                ],
+                "Tags": [
+                    "IgnoreRaycast",
+                    "IgnoreRays",
+                    "Teleporter",
+                    "ZoneSystem"
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "System": "Spawn"
+            }
+        }
+    ]
+}

@@ -1,0 +1,189 @@
+{
+    "className": "Part",
+    "properties": {
+        "CFrame": [
+            119.63198,
+            5,
+            -2.0712223,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Color": {
+            "Color3uint8": [
+                127,
+                127,
+                127
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "PivotOffset": [
+            0,
+            -4.5,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Size": [
+            2,
+            1,
+            1
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "46ce5d729a5d6d4dcae98edf0000327f"
+    },
+    "children": [
+        {
+            "className": "SpecialMesh",
+            "name": "Mesh",
+            "properties": {
+                "Scale": [
+                    1.25,
+                    1.25,
+                    1.25
+                ]
+            }
+        },
+        {
+            "className": "Decal",
+            "name": "face",
+            "properties": {
+                "ResampleMode": {
+                    "Enum": 0
+                },
+                "TextureContent": "rbxasset://textures/face.png"
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "HairAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0.6,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "HatAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0.6,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "FaceFrontAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0,
+                    -0.6,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "FaceCenterAttachment"
+        },
+        {
+            "className": "Weld",
+            "name": "Head",
+            "properties": {
+                "C0": [
+                    0.004425049,
+                    -0.0024251938,
+                    -0.07968831,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    -1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "46ce5d729a5d6d4dcae98edf0000327f",
+                "Rojo_Target_Part1": "47cc0f4a1650bd52cae98edf0000320d"
+            }
+        },
+        {
+            "className": "Weld",
+            "name": "Hair",
+            "properties": {
+                "C0": [
+                    0.0036315918,
+                    0.26559544,
+                    0.0020377636,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    -1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "46ce5d729a5d6d4dcae98edf0000327f",
+                "Rojo_Target_Part1": "7d59298593e5d7e6cae98edf000022dd"
+            }
+        }
+    ]
+}

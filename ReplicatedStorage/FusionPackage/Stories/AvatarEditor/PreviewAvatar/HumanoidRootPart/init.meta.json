@@ -1,0 +1,82 @@
+{
+    "className": "Part",
+    "properties": {
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            0,
+            18,
+            22.5,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1
+        ],
+        "CanCollide": false,
+        "FormFactor": "Symmetric",
+        "LeftParamA": 0,
+        "LeftParamB": 0,
+        "Locked": true,
+        "RightParamA": 0,
+        "RightParamB": 0,
+        "Size": [
+            2,
+            2,
+            1
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "01428104b5c9d868cae98edf000027c5"
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "RootAttachment"
+        },
+        {
+            "className": "Motor6D",
+            "name": "RootJoint",
+            "properties": {
+                "C0": [
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ],
+                "C1": [
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ],
+                "MaxVelocity": 0.1
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "01428104b5c9d868cae98edf000027c5",
+                "Rojo_Target_Part1": "18c2a57e9dd5731fcae98edf00001b02"
+            }
+        }
+    ]
+}

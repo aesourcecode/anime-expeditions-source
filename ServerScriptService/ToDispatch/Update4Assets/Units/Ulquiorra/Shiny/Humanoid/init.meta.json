@@ -1,0 +1,90 @@
+{
+    "className": "Humanoid",
+    "children": [
+        {
+            "className": "HumanoidDescription",
+            "name": "HumanoidDescription",
+            "properties": {
+                "BodyTypeScale": 0,
+                "ProportionScale": 0
+            },
+            "children": [
+                {
+                    "className": "BodyPartDescription",
+                    "name": "BodyPartDescription",
+                    "properties": {
+                        "Color": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ]
+                    }
+                },
+                {
+                    "className": "BodyPartDescription",
+                    "name": "BodyPartDescription",
+                    "properties": {
+                        "BodyPart": "LeftArm",
+                        "Color": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ]
+                    }
+                },
+                {
+                    "className": "BodyPartDescription",
+                    "name": "BodyPartDescription",
+                    "properties": {
+                        "BodyPart": "LeftLeg",
+                        "Color": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ]
+                    }
+                },
+                {
+                    "className": "BodyPartDescription",
+                    "name": "BodyPartDescription",
+                    "properties": {
+                        "BodyPart": "RightArm",
+                        "Color": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ]
+                    }
+                },
+                {
+                    "className": "BodyPartDescription",
+                    "name": "BodyPartDescription",
+                    "properties": {
+                        "BodyPart": "RightLeg",
+                        "Color": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ]
+                    }
+                },
+                {
+                    "className": "BodyPartDescription",
+                    "name": "BodyPartDescription",
+                    "properties": {
+                        "BodyPart": "Torso",
+                        "Color": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Animator",
+            "name": "Animator"
+        }
+    ]
+}

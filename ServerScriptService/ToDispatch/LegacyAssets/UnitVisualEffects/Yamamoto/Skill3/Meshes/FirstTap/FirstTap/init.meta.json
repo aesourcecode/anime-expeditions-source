@@ -1,0 +1,390 @@
+{
+    "className": "Part",
+    "properties": {
+        "Anchored": true,
+        "AudioCanCollide": false,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            84.33678,
+            23.669268,
+            18.497086,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Color": {
+            "Color3uint8": [
+                255,
+                89,
+                89
+            ]
+        },
+        "Material": "Neon",
+        "Size": [
+            5,
+            0.001,
+            5
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "Attachment",
+            "children": [
+                {
+                    "className": "ParticleEmitter",
+                    "name": "C",
+                    "properties": {
+                        "Enabled": false,
+                        "FlipbookFramerate": {
+                            "NumberRange": [
+                                0.67517495,
+                                0.67517495
+                            ]
+                        },
+                        "FlipbookMode": "OneShot",
+                        "Lifetime": {
+                            "NumberRange": [
+                                1.1840748,
+                                1.1840748
+                            ]
+                        },
+                        "LightEmission": 1,
+                        "Orientation": "VelocityPerpendicular",
+                        "Rate": 13.5035,
+                        "Rotation": {
+                            "NumberRange": [
+                                -360,
+                                360
+                            ]
+                        },
+                        "Size": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.05263158,
+                                        "value": 0.70484793,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.10526316,
+                                        "value": 1.3507429,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.15789473,
+                                        "value": 1.9402032,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.21052632,
+                                        "value": 2.4757466,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.2631579,
+                                        "value": 2.9598913,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.31578946,
+                                        "value": 3.395156,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.36842105,
+                                        "value": 3.7840579,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.42105263,
+                                        "value": 4.129115,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.47368422,
+                                        "value": 4.4328465,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.5263158,
+                                        "value": 4.6977696,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.57894737,
+                                        "value": 4.9264026,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.6315789,
+                                        "value": 5.1212635,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.68421054,
+                                        "value": 5.284871,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.7368421,
+                                        "value": 5.4197426,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.7894737,
+                                        "value": 5.528396,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.84210527,
+                                        "value": 5.6133504,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.8947368,
+                                        "value": 5.6771235,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.94736844,
+                                        "value": 5.722233,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 5.751197,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Speed": {
+                            "NumberRange": [
+                                0.004287094,
+                                0.004287094
+                            ]
+                        },
+                        "TextureContent": "rbxassetid://14425843511",
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.281602,
+                                        "value": 0.9,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "ZOffset": 0.1
+                    },
+                    "attributes": {
+                        "EmitCount": 1,
+                        "EmitDelay": 0,
+                        "EmitDuration": 0,
+                        "Size_BezierHandles": "[{\"hoy\":6.509,\"hox\":0.03,\"hiy\":0,\"e\":0,\"hix\":0,\"t\":0,\"v\":0},{\"hoy\":0,\"hox\":0,\"hiy\":-0.1924,\"e\":0,\"hix\":-1,\"t\":1,\"v\":8.04}]",
+                        "_PartIcleNativeDurationGen": 23
+                    }
+                },
+                {
+                    "className": "ParticleEmitter",
+                    "name": "Glow",
+                    "properties": {
+                        "Brightness": 2,
+                        "Enabled": false,
+                        "FlipbookFramerate": {
+                            "NumberRange": [
+                                0.67517495,
+                                0.67517495
+                            ]
+                        },
+                        "FlipbookMode": "OneShot",
+                        "Lifetime": {
+                            "NumberRange": [
+                                1.3532283,
+                                1.3532283
+                            ]
+                        },
+                        "Orientation": "VelocityPerpendicular",
+                        "Rate": 13.5035,
+                        "Rotation": {
+                            "NumberRange": [
+                                -360,
+                                360
+                            ]
+                        },
+                        "Size": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.05263158,
+                                        "value": 4.0832205,
+                                        "envelope": 0.33713377
+                                    },
+                                    {
+                                        "time": 0.10526316,
+                                        "value": 6.0205264,
+                                        "envelope": 0.016578155
+                                    },
+                                    {
+                                        "time": 0.15789473,
+                                        "value": 6.333428,
+                                        "envelope": 0.050314736
+                                    },
+                                    {
+                                        "time": 0.21052632,
+                                        "value": 6.603598,
+                                        "envelope": 0.08405131
+                                    },
+                                    {
+                                        "time": 0.2631579,
+                                        "value": 6.8344793,
+                                        "envelope": 0.11778789
+                                    },
+                                    {
+                                        "time": 0.31578946,
+                                        "value": 7.0295153,
+                                        "envelope": 0.15152447
+                                    },
+                                    {
+                                        "time": 0.36842105,
+                                        "value": 7.1921487,
+                                        "envelope": 0.18526106
+                                    },
+                                    {
+                                        "time": 0.42105263,
+                                        "value": 7.3258214,
+                                        "envelope": 0.21899763
+                                    },
+                                    {
+                                        "time": 0.47368422,
+                                        "value": 7.4339767,
+                                        "envelope": 0.2527342
+                                    },
+                                    {
+                                        "time": 0.5263158,
+                                        "value": 7.5200562,
+                                        "envelope": 0.2864708
+                                    },
+                                    {
+                                        "time": 0.57894737,
+                                        "value": 7.587504,
+                                        "envelope": 0.32020736
+                                    },
+                                    {
+                                        "time": 0.6315789,
+                                        "value": 7.6397614,
+                                        "envelope": 0.35394394
+                                    },
+                                    {
+                                        "time": 0.68421054,
+                                        "value": 7.680274,
+                                        "envelope": 0.38768053
+                                    },
+                                    {
+                                        "time": 0.7368421,
+                                        "value": 7.7124815,
+                                        "envelope": 0.42141712
+                                    },
+                                    {
+                                        "time": 0.7894737,
+                                        "value": 7.739829,
+                                        "envelope": 0.45515367
+                                    },
+                                    {
+                                        "time": 0.84210527,
+                                        "value": 7.7657576,
+                                        "envelope": 0.48889026
+                                    },
+                                    {
+                                        "time": 0.8947368,
+                                        "value": 7.79371,
+                                        "envelope": 0.5226268
+                                    },
+                                    {
+                                        "time": 0.94736844,
+                                        "value": 7.8271303,
+                                        "envelope": 0.5563634
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 7.86946,
+                                        "envelope": 0.5901
+                                    }
+                                ]
+                            }
+                        },
+                        "Speed": {
+                            "NumberRange": [
+                                0.0051574814,
+                                0.0051574814
+                            ]
+                        },
+                        "TextureContent": "rbxassetid://138573527253486",
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.055068836,
+                                        "value": 0.50625,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "ZOffset": 0.1
+                    },
+                    "attributes": {
+                        "EmitCount": 1,
+                        "EmitDelay": 0,
+                        "EmitDuration": 0,
+                        "Size_BezierHandles": "[{\"hoy\":1.604,\"hox\":0.05,\"hiy\":0,\"e\":1,\"hix\":0,\"t\":0,\"v\":0},{\"hoy\":1.0696,\"hox\":0.1388,\"hiy\":-1.0696,\"e\":0,\"hix\":-0.0794,\"t\":0.0794,\"v\":2.9934},{\"hoy\":0,\"hox\":0,\"hiy\":-0.143,\"e\":0.5901,\"hix\":-0.7825,\"t\":1,\"v\":4.0267}]",
+                        "_PartIcleNativeDurationGen": 23
+                    }
+                }
+            ]
+        }
+    ]
+}

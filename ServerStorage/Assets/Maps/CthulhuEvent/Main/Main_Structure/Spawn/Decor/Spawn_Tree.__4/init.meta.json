@@ -1,0 +1,342 @@
+{
+    "className": "Model",
+    "name": "Spawn_Tree",
+    "properties": {
+        "SourceAssetId": 113997164628906,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    -34.200195,
+                    22.960632,
+                    -35.06079
+                ],
+                "orientation": [
+                    [
+                        -0.7071078,
+                        0,
+                        0.7071076
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        -0.7071076,
+                        0,
+                        -0.7071078
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "Part",
+            "name": "LDBEXTVFX",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -34.200195,
+                    22.960632,
+                    -35.06079,
+                    -0.7071078,
+                    0,
+                    0.7071076,
+                    0,
+                    1,
+                    0,
+                    -0.7071076,
+                    0,
+                    -0.7071078
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Size": [
+                    12.322144,
+                    19.043331,
+                    17.225588
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "ParticleEmitter",
+                    "name": "ParticleEmitter4.2",
+                    "properties": {
+                        "Brightness": 15,
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0.1254902,
+                                            0.25490198,
+                                            1
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0.1254902,
+                                            0.25490198,
+                                            1
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "Drag": 1,
+                        "FlipbookFramerate": {
+                            "NumberRange": [
+                                40,
+                                40
+                            ]
+                        },
+                        "FlipbookMode": "OneShot",
+                        "Lifetime": {
+                            "NumberRange": [
+                                4,
+                                4
+                            ]
+                        },
+                        "LightEmission": 1,
+                        "Rate": 5,
+                        "RotSpeed": {
+                            "NumberRange": [
+                                -35,
+                                35
+                            ]
+                        },
+                        "Rotation": {
+                            "NumberRange": [
+                                -555,
+                                555
+                            ]
+                        },
+                        "Size": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0.5065035,
+                                        "envelope": 0.25325176
+                                    },
+                                    {
+                                        "time": 0.22634271,
+                                        "value": 0.39796698,
+                                        "envelope": 0.28571993
+                                    },
+                                    {
+                                        "time": 0.4987212,
+                                        "value": 0.4703249,
+                                        "envelope": 0.3256094
+                                    },
+                                    {
+                                        "time": 0.7928389,
+                                        "value": 0.43414596,
+                                        "envelope": 0.28592342
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 0.5065035,
+                                        "envelope": 0.25325176
+                                    }
+                                ]
+                            }
+                        },
+                        "Speed": {
+                            "NumberRange": [
+                                6.966857,
+                                6.966857
+                            ]
+                        },
+                        "SpreadAngle": [
+                            555,
+                            555
+                        ],
+                        "TextureContent": "rbxassetid://12222002958",
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 1,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.5,
+                                        "value": 0.31874996,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "ZOffset": 0.3
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Bush_1",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -32.4187,
+                    25.807495,
+                    -36.427994,
+                    -0.62153304,
+                    0.57915074,
+                    -0.5275257,
+                    0.5704814,
+                    0.796113,
+                    0.20187905,
+                    0.5368885,
+                    -0.17546917,
+                    -0.82520515
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    7.387661,
+                    5.939659,
+                    6.120388
+                ],
+                "MeshContent": "rbxassetid://105065614769578",
+                "Size": [
+                    9.279269,
+                    5.7665854,
+                    9.1556425
+                ],
+                "SourceAssetId": 92161203942038,
+                "UnscaledCofm": [
+                    -0.11008982,
+                    -0.3517416,
+                    0.01992073
+                ],
+                "UnscaledVolInertiaDiags": [
+                    157.1316,
+                    230.2308,
+                    222.96964
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    3.5218074,
+                    23.99564,
+                    1.9041333
+                ],
+                "UnscaledVolume": 111.78128,
+                "VertexCount": 256
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "SurfaceAppearance",
+                    "properties": {
+                        "AlphaMode": "Transparency",
+                        "Color": [
+                            0.24313727,
+                            0.43137258,
+                            0.95294124
+                        ],
+                        "ColorMapContent": "rbxassetid://91745898168149",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://99255028293146"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Branch1",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -33.960938,
+                    22.446106,
+                    -35.895813,
+                    -0.99544996,
+                    0.09529826,
+                    0,
+                    0.095298156,
+                    0.99544877,
+                    0,
+                    0,
+                    0,
+                    -1.0000011
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    16.471275,
+                    20.689999,
+                    18.947748
+                ],
+                "MeshContent": "rbxassetid://126467437618771",
+                "Size": [
+                    6.7952633,
+                    8.535706,
+                    7.8169365
+                ],
+                "SourceAssetId": 92161203942038,
+                "UnscaledCofm": [
+                    -1.6729125,
+                    -3.3356686,
+                    0.8727787
+                ],
+                "UnscaledVolInertiaDiags": [
+                    588.1114,
+                    337.00488,
+                    562.98206
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -12.910205,
+                    -11.579059,
+                    67.12517
+                ],
+                "UnscaledVolume": 25.073557,
+                "VertexCount": 1507
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Branch1_SurfaceAppearance",
+                    "properties": {
+                        "Color": [
+                            0.7058824,
+                            0.56078434,
+                            0.33333334
+                        ],
+                        "ColorMapContent": "rbxassetid://106174591279354",
+                        "NormalMapContent": "rbxassetid://116774251411130",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://136315994660564"
+                    }
+                }
+            ]
+        }
+    ]
+}

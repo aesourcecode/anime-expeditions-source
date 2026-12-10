@@ -1,0 +1,47 @@
+{
+    "className": "Part",
+    "name": "PointpartlightLOBBY",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            -82.326904,
+            31.675293,
+            -243.50023,
+            1.0000011,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1.0000011
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Size": [
+            3,
+            3,
+            3
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "PointLight",
+            "name": "PointLight",
+            "properties": {
+                "Color": [
+                    1,
+                    0.8235295,
+                    0.4156863
+                ],
+                "Range": 30
+            }
+        }
+    ]
+}

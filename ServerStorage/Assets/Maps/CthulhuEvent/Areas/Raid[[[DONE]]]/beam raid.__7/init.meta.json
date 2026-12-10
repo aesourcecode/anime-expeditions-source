@@ -1,0 +1,463 @@
+{
+    "className": "Part",
+    "name": "beam raid",
+    "properties": {
+        "Anchored": true,
+        "AudioCanCollide": false,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            199.38452,
+            40.75,
+            -117.31326,
+            -0.34202093,
+            0,
+            -0.9396934,
+            0,
+            1,
+            0,
+            0.93969333,
+            0,
+            -0.34202093
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Size": [
+            25,
+            96.5,
+            0.5
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "Attachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -48.250076,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "4105741280a287d6cae98edf000032a0"
+            },
+            "children": [
+                {
+                    "className": "Beam",
+                    "name": "Beam2",
+                    "properties": {
+                        "Brightness": 0.6,
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0.74509805,
+                                            0.28627452,
+                                            0.28627452
+                                        ]
+                                    },
+                                    {
+                                        "time": 0.4394464,
+                                        "color": [
+                                            0.7291404,
+                                            0.26250085,
+                                            0.26250085
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0.5529412,
+                                            0,
+                                            0
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "LightEmission": 1,
+                        "TextureContent": "rbxassetid://16511723109",
+                        "TextureSpeed": 0.1,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.51028275,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 122,
+                        "Width1": 77
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "4105741280a287d6cae98edf000032a0",
+                        "Rojo_Target_Attachment1": "2afc7dd3b22762e4cae98edf00001840"
+                    }
+                },
+                {
+                    "className": "Beam",
+                    "name": "Beam4",
+                    "properties": {
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0.74509805,
+                                            0.28627452,
+                                            0.28627452
+                                        ]
+                                    },
+                                    {
+                                        "time": 0.4394464,
+                                        "color": [
+                                            0.7291404,
+                                            0.26250085,
+                                            0.26250085
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0.5529412,
+                                            0,
+                                            0
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "LightEmission": 1,
+                        "TextureContent": "rbxassetid://12713359009",
+                        "TextureLength": 0.875,
+                        "TextureSpeed": 0.12,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.51028275,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 122,
+                        "Width1": 77,
+                        "ZOffset": 2
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "4105741280a287d6cae98edf000032a0",
+                        "Rojo_Target_Attachment1": "2afc7dd3b22762e4cae98edf00001840"
+                    }
+                },
+                {
+                    "className": "Beam",
+                    "name": "Beam1",
+                    "properties": {
+                        "Brightness": 0,
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0.63529414,
+                                            0.019607844,
+                                            0.019607844
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0.63529414,
+                                            0.019607844,
+                                            0.019607844
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "TextureContent": "http://www.roblox.com/asset/?id=457102813",
+                        "TextureSpeed": 0,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 122,
+                        "Width1": 77,
+                        "ZOffset": -2
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "4105741280a287d6cae98edf000032a0",
+                        "Rojo_Target_Attachment1": "2afc7dd3b22762e4cae98edf00001840"
+                    }
+                },
+                {
+                    "className": "Beam",
+                    "name": "Beam1",
+                    "properties": {
+                        "Brightness": 0.2,
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0.63529414,
+                                            0.019607844,
+                                            0.019607844
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0.63529414,
+                                            0.019607844,
+                                            0.019607844
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "LightEmission": 1,
+                        "TextureContent": "http://www.roblox.com/asset/?id=457102813",
+                        "TextureSpeed": 0,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 122,
+                        "Width1": 77,
+                        "ZOffset": -1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "4105741280a287d6cae98edf000032a0",
+                        "Rojo_Target_Attachment1": "2afc7dd3b22762e4cae98edf00001840"
+                    }
+                },
+                {
+                    "className": "Beam",
+                    "name": "Beam3",
+                    "properties": {
+                        "Brightness": 0.6,
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0.74509805,
+                                            0.28627452,
+                                            0.28627452
+                                        ]
+                                    },
+                                    {
+                                        "time": 0.4394464,
+                                        "color": [
+                                            0.7291404,
+                                            0.26250085,
+                                            0.26250085
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0.5529412,
+                                            0,
+                                            0
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "LightEmission": 1,
+                        "TextureContent": "rbxassetid://13530570401",
+                        "TextureSpeed": 0.2,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.51028275,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 122,
+                        "Width1": 77,
+                        "ZOffset": 1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "4105741280a287d6cae98edf000032a0",
+                        "Rojo_Target_Attachment1": "2afc7dd3b22762e4cae98edf00001840"
+                    }
+                },
+                {
+                    "className": "Beam",
+                    "name": "Beam5",
+                    "properties": {
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0.74509805,
+                                            0.28627452,
+                                            0.28627452
+                                        ]
+                                    },
+                                    {
+                                        "time": 0.4394464,
+                                        "color": [
+                                            0.7291404,
+                                            0.26250085,
+                                            0.26250085
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0.5529412,
+                                            0,
+                                            0
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "LightEmission": 1,
+                        "TextureContent": "rbxassetid://12713359009",
+                        "TextureLength": 0.7,
+                        "TextureSpeed": 0.15,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 0.51028275,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 1,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 122,
+                        "Width1": 77,
+                        "ZOffset": 3
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "4105741280a287d6cae98edf000032a0",
+                        "Rojo_Target_Attachment1": "2afc7dd3b22762e4cae98edf00001840"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Attachment",
+            "name": "Attachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    48.249924,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "2afc7dd3b22762e4cae98edf00001840"
+            }
+        }
+    ]
+}

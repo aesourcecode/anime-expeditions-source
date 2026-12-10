@@ -1,0 +1,322 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            -5.5130653,
+            -0.000015854836,
+            0.40122414,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Tags": [
+            "PlayAnimation"
+        ],
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    -26.141052,
+                    1.1348975,
+                    8.985779
+                ],
+                "orientation": [
+                    [
+                        1,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        -1
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ]
+                ]
+            }
+        }
+    },
+    "attributes": {
+        "Rojo_Target_PrimaryPart": "488449532d62c9b3cae98edf00000f79"
+    },
+    "children": [
+        {
+            "className": "AnimationController",
+            "name": "AnimationController",
+            "children": [
+                {
+                    "className": "Animator",
+                    "name": "Animator"
+                }
+            ]
+        },
+        {
+            "className": "Animation",
+            "name": "Animation",
+            "properties": {
+                "AnimationContent": "rbxassetid://76993644788745"
+            }
+        },
+        {
+            "className": "MeshPart",
+            "name": "Circle.001",
+            "properties": {
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -26.141052,
+                    0.32806563,
+                    11.174507,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "DoubleSided": true,
+                "HasSkinnedMesh": true,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    0.75763434,
+                    0.6561307,
+                    4.4202237
+                ],
+                "Massless": true,
+                "MeshContent": "rbxassetid://137696234332012",
+                "PhysicalConfigData": {
+                    "SharedString": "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"
+                },
+                "PivotOffset": [
+                    0,
+                    0.80683213,
+                    -2.1887286,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0
+                ],
+                "Size": [
+                    0.75763434,
+                    0.6561307,
+                    4.4202237
+                ],
+                "UnscaledCofm": [
+                    0,
+                    -0.006934161,
+                    -0.40770224
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.6095945,
+                    0.6096671,
+                    0.030710248
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    0,
+                    0,
+                    -0.00086433365
+                ],
+                "UnscaledVolume": 0.65961117,
+                "VertexCount": 790
+            },
+            "attributes": {
+                "Rojo_Id": "488449532d62c9b3cae98edf00000f79"
+            },
+            "children": [
+                {
+                    "className": "Bone",
+                    "name": "Bone",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -0.0241009,
+                            -1.7102749,
+                            -1,
+                            0,
+                            1.3430887e-6,
+                            1.3430887e-6,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "Bone",
+                            "name": "Bone.001",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0.87857664,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "className": "Bone",
+                                    "name": "Bone.002",
+                                    "properties": {
+                                        "CFrame": [
+                                            0,
+                                            0.37264395,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1
+                                        ]
+                                    },
+                                    "children": [
+                                        {
+                                            "className": "Bone",
+                                            "name": "Bone.003",
+                                            "properties": {
+                                                "CFrame": [
+                                                    0,
+                                                    0.4270749,
+                                                    0,
+                                                    1,
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    1,
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    1
+                                                ]
+                                            },
+                                            "children": [
+                                                {
+                                                    "className": "Bone",
+                                                    "name": "Bone.004",
+                                                    "properties": {
+                                                        "CFrame": [
+                                                            0,
+                                                            0.46057105,
+                                                            0,
+                                                            1,
+                                                            0,
+                                                            0,
+                                                            0,
+                                                            1,
+                                                            0,
+                                                            0,
+                                                            0,
+                                                            1
+                                                        ]
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "className": "Bone",
+                                                            "name": "Bone.005",
+                                                            "properties": {
+                                                                "CFrame": [
+                                                                    0,
+                                                                    0.44801044,
+                                                                    0,
+                                                                    1,
+                                                                    0,
+                                                                    0,
+                                                                    0,
+                                                                    1,
+                                                                    0,
+                                                                    0,
+                                                                    0,
+                                                                    1
+                                                                ]
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "className": "Bone",
+                                                                    "name": "Bone.006",
+                                                                    "properties": {
+                                                                        "CFrame": [
+                                                                            0,
+                                                                            0.40195298,
+                                                                            0,
+                                                                            1,
+                                                                            0,
+                                                                            0,
+                                                                            0,
+                                                                            1,
+                                                                            0,
+                                                                            0,
+                                                                            0,
+                                                                            1
+                                                                        ]
+                                                                    },
+                                                                    "children": [
+                                                                        {
+                                                                            "className": "Bone",
+                                                                            "name": "Bone.007",
+                                                                            "properties": {
+                                                                                "CFrame": [
+                                                                                    0,
+                                                                                    0.73691297,
+                                                                                    0,
+                                                                                    1,
+                                                                                    0,
+                                                                                    0,
+                                                                                    0,
+                                                                                    1,
+                                                                                    0,
+                                                                                    0,
+                                                                                    0,
+                                                                                    1
+                                                                                ]
+                                                                            }
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

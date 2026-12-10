@@ -1,0 +1,84 @@
+{
+    "className": "Attachment",
+    "name": "1",
+    "properties": {
+        "CFrame": [
+            0,
+            -300.6044,
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            -1
+        ]
+    },
+    "attributes": {
+        "Rojo_Id": "05b8856f93b555d3cae98edf0000001a"
+    },
+    "children": [
+        {
+            "className": "Beam",
+            "name": "Beam",
+            "properties": {
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.043137256,
+                                    0.33333334,
+                                    0.3137255
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.043137256,
+                                    0.33333334,
+                                    0.3137255
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "Enabled": false,
+                "FaceCamera": true,
+                "LightEmission": 1,
+                "Tags": [
+                    "HQMLobby"
+                ],
+                "TextureContent": "rbxassetid://1075864321",
+                "TextureSpeed": 0,
+                "Transparency": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 0.3,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 0.3,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "Width0": 15,
+                "Width1": 15,
+                "ZOffset": 5
+            },
+            "attributes": {
+                "Rojo_Target_Attachment0": "05b8856f93b555d3cae98edf0000001a",
+                "Rojo_Target_Attachment1": "7e1274f3e160b82ccae98edf00000a07"
+            }
+        }
+    ]
+}

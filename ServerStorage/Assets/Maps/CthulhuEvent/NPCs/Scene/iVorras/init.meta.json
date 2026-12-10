@@ -1,0 +1,1434 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            3299.496,
+            -29580.71,
+            3169.2793,
+            0,
+            0,
+            0.9999968,
+            0,
+            0.99999404,
+            0,
+            -0.99999404,
+            0,
+            0
+        ],
+        "ModelMeshSize": [
+            2,
+            2,
+            0.5
+        ],
+        "Scale": 0.163,
+        "SourceAssetId": 113997164628906,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    66.545166,
+                    -9.81366,
+                    92.5213
+                ],
+                "orientation": [
+                    [
+                        0,
+                        0,
+                        1.0000011
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        -1.0000011,
+                        0,
+                        0
+                    ]
+                ]
+            }
+        }
+    },
+    "attributes": {
+        "Rojo_Target_PrimaryPart": "41b2f63ca7ff6d8ecae98edf000021bb"
+    },
+    "children": [
+        {
+            "className": "Model",
+            "name": "model",
+            "properties": {
+                "Scale": 0.163,
+                "SourceAssetId": 113997164628906,
+                "WorldPivotData": {
+                    "OptionalCFrame": {
+                        "position": [
+                            66.545166,
+                            -9.812988,
+                            92.5213
+                        ],
+                        "orientation": [
+                            [
+                                0,
+                                0,
+                                1.0000011
+                            ],
+                            [
+                                0,
+                                1,
+                                0
+                            ],
+                            [
+                                -1.0000011,
+                                0,
+                                0
+                            ]
+                        ]
+                    }
+                }
+            },
+            "children": [
+                {
+                    "className": "Part",
+                    "name": "Handle",
+                    "properties": {
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            66.4931,
+                            -9.569118,
+                            92.5213,
+                            1.0000011,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1.0000011
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Massless": true,
+                        "Material": "Fabric",
+                        "Size": [
+                            0.09943,
+                            0.196089,
+                            0.195437
+                        ],
+                        "TopSurface": "Smooth"
+                    },
+                    "attributes": {
+                        "Rojo_Id": "11e3641036453b6ccae98edf0000128f"
+                    },
+                    "children": [
+                        {
+                            "className": "Vector3Value",
+                            "name": "OriginalSize",
+                            "properties": {
+                                "Value": [
+                                    0.61,
+                                    1.203,
+                                    1.199
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "FaceFrontAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    -0.045741204,
+                                    -0.00004237926,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "className": "Vector3Value",
+                                    "name": "OriginalPosition",
+                                    "properties": {
+                                        "Value": [
+                                            -0.28062087,
+                                            -0.00025999546,
+                                            0
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "Head",
+                            "properties": {
+                                "C0": [
+                                    0.052059222,
+                                    -0.000042437554,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "11e3641036453b6ccae98edf0000128f",
+                                "Rojo_Target_Part1": "7c7ba7d95ab4f5a6cae98edf000020a3"
+                            }
+                        },
+                        {
+                            "className": "StringValue",
+                            "name": "AvatarPartScaleType",
+                            "properties": {
+                                "Value": "Classic"
+                            }
+                        },
+                        {
+                            "className": "SpecialMesh",
+                            "name": "SpecialMesh",
+                            "properties": {
+                                "MeshContent": "rbxassetid://11695546739",
+                                "MeshType": "FileMesh",
+                                "Scale": [
+                                    0.163,
+                                    0.163,
+                                    0.163
+                                ],
+                                "TextureContent": "rbxassetid://11641673993"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Handle",
+                    "properties": {
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            66.583786,
+                            -9.538008,
+                            92.514404,
+                            0,
+                            0,
+                            1.0000011,
+                            0,
+                            1,
+                            0,
+                            -1.0000011,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Massless": true,
+                        "Material": "Fabric",
+                        "Size": [
+                            0.163,
+                            0.163,
+                            0.163
+                        ],
+                        "TopSurface": "Smooth"
+                    },
+                    "attributes": {
+                        "Rojo_Id": "1778f9c6757e5bd2cae98edf00000df0"
+                    },
+                    "children": [
+                        {
+                            "className": "Vector3Value",
+                            "name": "OriginalSize",
+                            "properties": {
+                                "Value": [
+                                    1,
+                                    1,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "HairAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    -0.006902709,
+                                    0.06664895,
+                                    -0.03861662,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "className": "Vector3Value",
+                                    "name": "OriginalPosition",
+                                    "properties": {
+                                        "Value": [
+                                            -0.042347908,
+                                            0.4088893,
+                                            -0.23691177
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "StringValue",
+                            "name": "AvatarPartScaleType",
+                            "properties": {
+                                "Value": "Classic"
+                            }
+                        },
+                        {
+                            "className": "SpecialMesh",
+                            "name": "SpecialMesh",
+                            "properties": {
+                                "MeshContent": "rbxassetid://108782750053597",
+                                "MeshType": "FileMesh",
+                                "Scale": [
+                                    0.163,
+                                    0.163,
+                                    0.163
+                                ],
+                                "TextureContent": "rbxassetid://97582154148029"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Handle",
+                    "properties": {
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            66.56262,
+                            -9.958254,
+                            92.52058,
+                            0,
+                            0,
+                            1.0000011,
+                            0,
+                            1,
+                            0,
+                            -1.0000011,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Massless": true,
+                        "Material": "Fabric",
+                        "Size": [
+                            0.163,
+                            0.163,
+                            0.163
+                        ],
+                        "TopSurface": "Smooth"
+                    },
+                    "attributes": {
+                        "Rojo_Id": "5815fd59c2267161cae98edf000035d9"
+                    },
+                    "children": [
+                        {
+                            "className": "Weld",
+                            "name": "Torso",
+                            "properties": {
+                                "C0": [
+                                    -0.0007237702,
+                                    0.14459376,
+                                    -0.01745256,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "5815fd59c2267161cae98edf000035d9",
+                                "Rojo_Target_Part1": "55f43f5ac0881485cae98edf000004bc"
+                            }
+                        },
+                        {
+                            "className": "StringValue",
+                            "name": "AvatarPartScaleType",
+                            "properties": {
+                                "Value": "Classic"
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "BodyBackAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    -0.0007237702,
+                                    0.1445938,
+                                    0.06404682,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "className": "Vector3Value",
+                                    "name": "OriginalPosition",
+                                    "properties": {
+                                        "Value": [
+                                            -0.0044403076,
+                                            0.8870785,
+                                            0.39292526
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Vector3Value",
+                            "name": "OriginalSize",
+                            "properties": {
+                                "Value": [
+                                    1,
+                                    1,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "SpecialMesh",
+                            "name": "SpecialMesh",
+                            "properties": {
+                                "MeshContent": "rbxassetid://76251465606474",
+                                "MeshType": "FileMesh",
+                                "Scale": [
+                                    0.163,
+                                    0.163,
+                                    0.163
+                                ],
+                                "TextureContent": "rbxassetid://107458290791257"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Handle",
+                    "properties": {
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            66.67998,
+                            -9.402355,
+                            92.5213,
+                            0,
+                            -0.17551866,
+                            -0.9844772,
+                            0,
+                            0.98447615,
+                            -0.17551847,
+                            1.0000011,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Massless": true,
+                        "Material": "Fabric",
+                        "Size": [
+                            0.163,
+                            0.163,
+                            0.163
+                        ],
+                        "TopSurface": "Smooth"
+                    },
+                    "attributes": {
+                        "Rojo_Id": "206b98129db0b724cae98edf000022c0"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "HatAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    3.730774e-6,
+                                    -0.04427061,
+                                    0.14482866,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0.98447615,
+                                    -0.17551847,
+                                    0,
+                                    -0.17551847,
+                                    -0.98447615
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "className": "Vector3Value",
+                                    "name": "OriginalPosition",
+                                    "properties": {
+                                        "Value": [
+                                            0.000022888184,
+                                            -0.27159882,
+                                            0.8885193
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "StringValue",
+                            "name": "AvatarPartScaleType",
+                            "properties": {
+                                "Value": "Classic"
+                            }
+                        },
+                        {
+                            "className": "Vector3Value",
+                            "name": "OriginalSize",
+                            "properties": {
+                                "Value": [
+                                    1,
+                                    1,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "SpecialMesh",
+                            "name": "SpecialMesh",
+                            "properties": {
+                                "MeshContent": "rbxassetid://117183114693907",
+                                "MeshType": "FileMesh",
+                                "Scale": [
+                                    0.163,
+                                    0.163,
+                                    0.163
+                                ],
+                                "TextureContent": "rbxassetid://89996576764080"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Handle",
+                    "properties": {
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            66.52235,
+                            -9.443141,
+                            92.519554,
+                            0,
+                            0,
+                            -1.0000011,
+                            0,
+                            1,
+                            0,
+                            1.0000011,
+                            0,
+                            0
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Massless": true,
+                        "Material": "Fabric",
+                        "Size": [
+                            0.163,
+                            0.163,
+                            0.163
+                        ],
+                        "TopSurface": "Smooth"
+                    },
+                    "attributes": {
+                        "Rojo_Id": "598389424574fd99cae98edf00003474"
+                    },
+                    "children": [
+                        {
+                            "className": "Weld",
+                            "name": "Handle",
+                            "properties": {
+                                "C0": [
+                                    -0.0051534423,
+                                    -0.09486705,
+                                    -0.061438385,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "598389424574fd99cae98edf00003474",
+                                "Rojo_Target_Part1": "1778f9c6757e5bd2cae98edf00000df0"
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "Head",
+                            "properties": {
+                                "C0": [
+                                    0.0017491112,
+                                    -0.12601808,
+                                    -0.022822388,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "598389424574fd99cae98edf00003474",
+                                "Rojo_Target_Part1": "7c7ba7d95ab4f5a6cae98edf000020a3"
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "Handle",
+                            "properties": {
+                                "C0": [
+                                    0.0017453805,
+                                    0.040785443,
+                                    -0.15763266,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    0.98447615,
+                                    -0.17551847,
+                                    0,
+                                    0.17551847,
+                                    0.98447615
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "598389424574fd99cae98edf00003474",
+                                "Rojo_Target_Part1": "206b98129db0b724cae98edf000022c0"
+                            }
+                        },
+                        {
+                            "className": "StringValue",
+                            "name": "AvatarPartScaleType",
+                            "properties": {
+                                "Value": "Classic"
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "HatAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0.0017491113,
+                                    -0.02821802,
+                                    -0.022822388,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "className": "Vector3Value",
+                                    "name": "OriginalPosition",
+                                    "properties": {
+                                        "Value": [
+                                            0.010730743,
+                                            -0.17311668,
+                                            -0.14001465
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Vector3Value",
+                            "name": "OriginalSize",
+                            "properties": {
+                                "Value": [
+                                    1,
+                                    1,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "SpecialMesh",
+                            "name": "SpecialMesh",
+                            "properties": {
+                                "MeshContent": "rbxassetid://17153100636",
+                                "MeshType": "FileMesh",
+                                "Scale": [
+                                    0.163,
+                                    0.163,
+                                    0.163
+                                ],
+                                "TextureContent": "rbxassetid://17153099458"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "AnimationController",
+            "name": "AnimationController",
+            "children": [
+                {
+                    "className": "Animator",
+                    "name": "Animator"
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Right Leg",
+            "properties": {
+                "AudioCanCollide": false,
+                "CFrame": [
+                    66.545166,
+                    -10.13966,
+                    92.439804,
+                    0,
+                    0,
+                    1.0000011,
+                    0,
+                    1,
+                    0,
+                    -1.0000011,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        17,
+                        17,
+                        17
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FluidFidelityInternal": "UseCollisionGeometry",
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    1,
+                    2,
+                    1
+                ],
+                "Massless": true,
+                "Material": "SmoothPlastic",
+                "MeshContent": "rbxassetid://103898281941030",
+                "RenderFidelity": "Performance",
+                "Size": [
+                    0.163,
+                    0.326,
+                    0.163
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.8067536,
+                    0.3209875,
+                    0.8067536
+                ],
+                "UnscaledVolume": 1.9676647,
+                "VertexCount": 87
+            },
+            "attributes": {
+                "Rojo_Id": "104876bb9b3dbab3cae98edf00003097"
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Clothing",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://10616957068",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://92699198359602"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "HumanoidRootPart",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    66.545166,
+                    -9.81366,
+                    92.5213,
+                    0,
+                    0,
+                    1.0000011,
+                    0,
+                    1,
+                    0,
+                    -1.0000011,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        17,
+                        17,
+                        17
+                    ]
+                },
+                "EnableFluidForces": false,
+                "Massless": true,
+                "Material": "SmoothPlastic",
+                "Size": [
+                    0.326,
+                    0.326,
+                    0.163
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "41b2f63ca7ff6d8ecae98edf000021bb"
+            },
+            "children": [
+                {
+                    "className": "Motor6D",
+                    "name": "RootJoint",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "41b2f63ca7ff6d8ecae98edf000021bb",
+                        "Rojo_Target_Part1": "55f43f5ac0881485cae98edf000004bc"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Head",
+            "properties": {
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    66.545166,
+                    -9.5691595,
+                    92.5213,
+                    0,
+                    0,
+                    1.0000011,
+                    0,
+                    1,
+                    0,
+                    -1.0000011,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        17,
+                        17,
+                        17
+                    ]
+                },
+                "EnableFluidForces": false,
+                "Massless": true,
+                "Material": "SmoothPlastic",
+                "Size": [
+                    0.326,
+                    0.163,
+                    0.163
+                ],
+                "TopSurface": "Smooth"
+            },
+            "attributes": {
+                "Rojo_Id": "7c7ba7d95ab4f5a6cae98edf000020a3"
+            },
+            "children": [
+                {
+                    "className": "SpecialMesh",
+                    "name": "Mesh",
+                    "properties": {
+                        "Scale": [
+                            1.25,
+                            1.25,
+                            1.25
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Left Arm",
+            "properties": {
+                "AudioCanCollide": false,
+                "CFrame": [
+                    66.545166,
+                    -9.81366,
+                    92.7658,
+                    0,
+                    0,
+                    1.0000011,
+                    0,
+                    1,
+                    0,
+                    -1.0000011,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        17,
+                        17,
+                        17
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FluidFidelityInternal": "UseCollisionGeometry",
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    1,
+                    2,
+                    1
+                ],
+                "Massless": true,
+                "Material": "SmoothPlastic",
+                "MeshContent": "rbxassetid://121574401444426",
+                "RenderFidelity": "Performance",
+                "Size": [
+                    0.163,
+                    0.326,
+                    0.163
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.8067536,
+                    0.3209875,
+                    0.8067536
+                ],
+                "UnscaledVolume": 1.9676647,
+                "VertexCount": 87
+            },
+            "attributes": {
+                "Rojo_Id": "4d0884c0ca5745a6cae98edf00000f12"
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Clothing",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://10616904680",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://120907297991852"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Right Arm",
+            "properties": {
+                "AudioCanCollide": false,
+                "CFrame": [
+                    66.545166,
+                    -9.81366,
+                    92.2768,
+                    0,
+                    0,
+                    1.0000011,
+                    0,
+                    1,
+                    0,
+                    -1.0000011,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        17,
+                        17,
+                        17
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FluidFidelityInternal": "UseCollisionGeometry",
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    1,
+                    2,
+                    1
+                ],
+                "Massless": true,
+                "Material": "SmoothPlastic",
+                "MeshContent": "rbxassetid://103898281941030",
+                "RenderFidelity": "Performance",
+                "Size": [
+                    0.163,
+                    0.326,
+                    0.163
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.8067536,
+                    0.3209875,
+                    0.8067536
+                ],
+                "UnscaledVolume": 1.9676647,
+                "VertexCount": 87
+            },
+            "attributes": {
+                "Rojo_Id": "5f7cb31a4744b0fdcae98edf00002753"
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Clothing",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://10616904680",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://120907297991852"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Left Leg",
+            "properties": {
+                "AudioCanCollide": false,
+                "CFrame": [
+                    66.545166,
+                    -10.13966,
+                    92.6028,
+                    0,
+                    0,
+                    1.0000011,
+                    0,
+                    1,
+                    0,
+                    -1.0000011,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        17,
+                        17,
+                        17
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FluidFidelityInternal": "UseCollisionGeometry",
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    1,
+                    2,
+                    1
+                ],
+                "Massless": true,
+                "Material": "SmoothPlastic",
+                "MeshContent": "rbxassetid://121574401444426",
+                "RenderFidelity": "Performance",
+                "Size": [
+                    0.163,
+                    0.326,
+                    0.163
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.8067536,
+                    0.3209875,
+                    0.8067536
+                ],
+                "UnscaledVolume": 1.9676647,
+                "VertexCount": 87
+            },
+            "attributes": {
+                "Rojo_Id": "56407428c2a5e647cae98edf0000099d"
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Clothing",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://10616957068",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://92699198359602"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Torso",
+            "properties": {
+                "AudioCanCollide": false,
+                "CFrame": [
+                    66.545166,
+                    -9.81366,
+                    92.5213,
+                    0,
+                    0,
+                    1.0000011,
+                    0,
+                    1,
+                    0,
+                    -1.0000011,
+                    0,
+                    0
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        17,
+                        17,
+                        17
+                    ]
+                },
+                "EnableFluidForces": false,
+                "FluidFidelityInternal": "UseCollisionGeometry",
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2,
+                    2,
+                    1
+                ],
+                "Massless": true,
+                "Material": "SmoothPlastic",
+                "MeshContent": "rbxassetid://118290354531389",
+                "RenderFidelity": "Performance",
+                "Size": [
+                    0.326,
+                    0.326,
+                    0.163
+                ],
+                "UnscaledVolInertiaDiags": [
+                    1.6300617,
+                    1.6300617,
+                    2.6096735
+                ],
+                "UnscaledVolume": 3.9592147,
+                "VertexCount": 89
+            },
+            "attributes": {
+                "Rojo_Id": "55f43f5ac0881485cae98edf000004bc"
+            },
+            "children": [
+                {
+                    "className": "Motor6D",
+                    "name": "Left Shoulder",
+                    "properties": {
+                        "C0": [
+                            -0.163,
+                            0.0815,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.0815,
+                            0.0815,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "55f43f5ac0881485cae98edf000004bc",
+                        "Rojo_Target_Part1": "4d0884c0ca5745a6cae98edf00000f12"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Neck",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0.163,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0,
+                            -0.0815,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "55f43f5ac0881485cae98edf000004bc",
+                        "Rojo_Target_Part1": "7c7ba7d95ab4f5a6cae98edf000020a3"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Right Hip",
+                    "properties": {
+                        "C0": [
+                            0.163,
+                            -0.163,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.0815,
+                            0.163,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "55f43f5ac0881485cae98edf000004bc",
+                        "Rojo_Target_Part1": "104876bb9b3dbab3cae98edf00003097"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Right Shoulder",
+                    "properties": {
+                        "C0": [
+                            0.163,
+                            0.0815,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.0815,
+                            0.0815,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "55f43f5ac0881485cae98edf000004bc",
+                        "Rojo_Target_Part1": "5f7cb31a4744b0fdcae98edf00002753"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Left Hip",
+                    "properties": {
+                        "C0": [
+                            -0.163,
+                            -0.163,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.0815,
+                            0.163,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "55f43f5ac0881485cae98edf000004bc",
+                        "Rojo_Target_Part1": "56407428c2a5e647cae98edf0000099d"
+                    }
+                },
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Clothing",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://10616904680",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://120907297991852"
+                    }
+                }
+            ]
+        }
+    ]
+}

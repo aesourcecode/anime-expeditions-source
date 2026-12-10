@@ -1,0 +1,129 @@
+{
+    "className": "Part",
+    "properties": {
+        "CFrame": [
+            118.13198,
+            3.5,
+            -2.0712223,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Color": {
+            "Color3uint8": [
+                127,
+                127,
+                127
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "Size": [
+            1,
+            2,
+            1
+        ],
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "63c8d0a29883f404cae98edf00002ce2"
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "LeftShoulderAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "LeftGripAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Weld",
+            "name": "Arm Left",
+            "properties": {
+                "C0": [
+                    0.0036315918,
+                    -0.07738781,
+                    -0.030560732,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "63c8d0a29883f404cae98edf00002ce2",
+                "Rojo_Target_Part1": "10d7d733684a3551cae98edf000033a1"
+            }
+        },
+        {
+            "className": "Weld",
+            "name": "Arm Left Sleeve",
+            "properties": {
+                "C0": [
+                    -0.0152282715,
+                    0.043992043,
+                    -0.030560732,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "63c8d0a29883f404cae98edf00002ce2",
+                "Rojo_Target_Part1": "750cf708e016998ccae98edf00002cb1"
+            }
+        }
+    ]
+}

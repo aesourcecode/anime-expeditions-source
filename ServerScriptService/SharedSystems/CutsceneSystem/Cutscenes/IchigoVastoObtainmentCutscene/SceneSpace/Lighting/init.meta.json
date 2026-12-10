@@ -1,0 +1,145 @@
+{
+    "className": "Configuration",
+    "attributes": {
+        "Ambient": {
+            "Color3": [
+                0.43529415,
+                0.4431373,
+                0.45098042
+            ]
+        },
+        "Brightness": 1.100000023841858,
+        "ClockTime": 7.183610916137695,
+        "ColorShift_Bottom": {
+            "Color3": [
+                0,
+                0,
+                0
+            ]
+        },
+        "ColorShift_Top": {
+            "Color3": [
+                0.6862745,
+                0.79215693,
+                0.83921576
+            ]
+        },
+        "EnvironmentDiffuseScale": 1,
+        "EnvironmentSpecularScale": 0.9599999785423279,
+        "ExposureCompensation": 0.07999999821186066,
+        "FogColor": {
+            "Color3": [
+                0.75294125,
+                0.75294125,
+                0.75294125
+            ]
+        },
+        "FogEnd": 100000,
+        "FogStart": 0,
+        "GeographicLatitude": 5.423618316650391,
+        "GlobalShadows": true,
+        "OutdoorAmbient": {
+            "Color3": [
+                0.32941177,
+                0.34509805,
+                0.34117648
+            ]
+        },
+        "ShadowSoftness": 1
+    },
+    "children": [
+        {
+            "className": "SunRaysEffect",
+            "name": "SunRays",
+            "properties": {
+                "Enabled": false,
+                "Intensity": 0.01,
+                "Spread": 0.1
+            }
+        },
+        {
+            "className": "BloomEffect",
+            "name": "Bloom",
+            "properties": {
+                "Intensity": 1,
+                "Size": 150,
+                "Threshold": 1.414
+            }
+        },
+        {
+            "className": "ColorCorrectionEffect",
+            "name": "ColorCorrection",
+            "properties": {
+                "Brightness": -0.06,
+                "ColorLutIntensity": {
+                    "Float32": 1
+                },
+                "Contrast": 0.7,
+                "Saturation": -0.34,
+                "TintColor": [
+                    1.0196079,
+                    1.0196079,
+                    1.0196079
+                ]
+            }
+        },
+        {
+            "className": "Atmosphere",
+            "name": "Atmosphere",
+            "properties": {
+                "Color": [
+                    0.91372555,
+                    1,
+                    0.6313726
+                ],
+                "Decay": [
+                    0.9176471,
+                    0.9450981,
+                    1
+                ],
+                "Density": 0.429,
+                "Glare": 0.16,
+                "Haze": 2.13,
+                "Offset": 0.182
+            }
+        },
+        {
+            "className": "ColorGradingEffect",
+            "name": "ColorGrading",
+            "properties": {
+                "TonemapperPreset": "Retro"
+            }
+        },
+        {
+            "className": "DepthOfFieldEffect",
+            "name": "DepthOfField",
+            "properties": {
+                "FarIntensity": 0.212,
+                "FocusDistance": 38.1,
+                "InFocusRadius": 50,
+                "NearIntensity": 0.01
+            }
+        },
+        {
+            "className": "Sky",
+            "name": "HuecoSky",
+            "properties": {
+                "MoonAngularSize": 10,
+                "SkyboxBackContent": "rbxassetid://134862065203656",
+                "SkyboxDownContent": "rbxassetid://129448267953914",
+                "SkyboxFrontContent": "rbxassetid://100408781778909",
+                "SkyboxLeftContent": "rbxassetid://92612066153901",
+                "SkyboxOrientation": [
+                    0,
+                    90,
+                    0
+                ],
+                "SkyboxRightContent": "rbxassetid://82559055704474",
+                "SkyboxUpContent": "rbxassetid://79405790866112",
+                "SourceAssetId": 325545295,
+                "SunAngularSize": 7,
+                "SunTextureContent": "rbxassetid://86528686103942"
+            }
+        }
+    ]
+}

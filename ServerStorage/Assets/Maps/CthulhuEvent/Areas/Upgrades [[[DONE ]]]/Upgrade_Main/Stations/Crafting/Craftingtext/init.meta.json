@@ -1,0 +1,257 @@
+{
+    "className": "MeshPart",
+    "properties": {
+        "Anchored": true,
+        "AudioCanCollide": false,
+        "CFrame": [
+            178.48828,
+            32.250122,
+            -436.05988,
+            0.7071075,
+            0,
+            0.7071078,
+            0,
+            1,
+            0,
+            -0.7071078,
+            0,
+            0.7071075
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Color": {
+            "Color3uint8": [
+                179,
+                132,
+                93
+            ]
+        },
+        "InertiaMigrated": false,
+        "InitialSize": [
+            2.3757398,
+            0.6380671,
+            0.12000008
+        ],
+        "Material": "Neon",
+        "MeshContent": "rbxassetid://117457016097181",
+        "Size": [
+            15.5294895,
+            4.1708508,
+            0.784404
+        ],
+        "UnscaledCofm": [
+            -0.022312233,
+            0.0046937796,
+            0
+        ],
+        "UnscaledVolInertiaDiags": [
+            0.001419486,
+            0.030412747,
+            0.031681877
+        ],
+        "UnscaledVolInertiaOffDiags": [
+            -0.0014946945,
+            0,
+            0
+        ],
+        "UnscaledVolume": 0.06264873,
+        "VertexCount": 2054
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "1",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -4.5768623,
+                    -0.07736206,
+                    0,
+                    -1,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "09c45901c83d4091cae98edf00003231"
+            },
+            "children": [
+                {
+                    "className": "Beam",
+                    "name": "Beam",
+                    "properties": {
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            0.1764706,
+                                            0.08627451,
+                                            0.02745098
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            0.1764706,
+                                            0.08627451,
+                                            0.02745098
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "Enabled": false,
+                        "Tags": [
+                            "HQMLobby"
+                        ],
+                        "TextureContent": "rbxassetid://1075864321",
+                        "TextureSpeed": 0,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 0,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 25,
+                        "Width1": 25
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "09c45901c83d4091cae98edf00003231",
+                        "Rojo_Target_Attachment1": "5fdb822779d49160cae98edf0000329f"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Attachment",
+            "name": "2",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -4.500206,
+                    -2.2253113,
+                    0,
+                    -1,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "560898bf1c7d7097cae98edf00001d3b"
+            },
+            "children": [
+                {
+                    "className": "Beam",
+                    "name": "Beam",
+                    "properties": {
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            1,
+                                            0.94509804,
+                                            0.63529414
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            1,
+                                            0.94509804,
+                                            0.63529414
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "Enabled": false,
+                        "LightEmission": 1,
+                        "Tags": [
+                            "HQMLobby"
+                        ],
+                        "TextureContent": "rbxassetid://1075864321",
+                        "TextureSpeed": 0,
+                        "Width0": 15,
+                        "Width1": 15
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "560898bf1c7d7097cae98edf00001d3b",
+                        "Rojo_Target_Attachment1": "3e4b3a9a84c2a348cae98edf00002608"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Attachment",
+            "name": "2",
+            "properties": {
+                "CFrame": [
+                    0,
+                    6.5001984,
+                    -2.2253113,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "3e4b3a9a84c2a348cae98edf00002608"
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "1",
+            "properties": {
+                "CFrame": [
+                    0,
+                    4.3567924,
+                    -0.07736206,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "5fdb822779d49160cae98edf0000329f"
+            }
+        }
+    ]
+}

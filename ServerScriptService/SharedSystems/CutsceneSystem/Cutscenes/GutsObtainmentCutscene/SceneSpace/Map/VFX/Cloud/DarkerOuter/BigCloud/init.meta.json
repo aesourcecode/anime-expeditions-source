@@ -1,0 +1,66 @@
+{
+    "className": "Part",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            15.976624,
+            756.90466,
+            -624.97943,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "Locked": true,
+        "Size": [
+            939.44965,
+            0.0018604158,
+            939.44965
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "5f7e4d4d6e1a62eacae98edf00001db1"
+    },
+    "children": [
+        {
+            "className": "SpecialMesh",
+            "name": "Mesh",
+            "properties": {
+                "MeshType": "Brick",
+                "Scale": [
+                    2,
+                    2,
+                    2
+                ]
+            }
+        },
+        {
+            "className": "Decal",
+            "name": "Decal",
+            "properties": {
+                "Color3": [
+                    0.27450982,
+                    0,
+                    0
+                ],
+                "Face": "Bottom",
+                "ResampleMode": {
+                    "Enum": 0
+                },
+                "TextureContent": "rbxassetid://130453774949867",
+                "Transparency": 0.4,
+                "ZIndex": -10
+            }
+        }
+    ]
+}

@@ -1,0 +1,110 @@
+{
+    "className": "MeshPart",
+    "properties": {
+        "Anchored": true,
+        "AudioCanCollide": false,
+        "CFrame": [
+            -26.388428,
+            16.068604,
+            136.89304,
+            -1.0000011,
+            0.000071347444,
+            -0.000036791767,
+            0.00007134288,
+            1,
+            0.000121878504,
+            0.000036797777,
+            0.00012187601,
+            -1
+        ],
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Color": {
+            "Color3uint8": [
+                179,
+                177,
+                181
+            ]
+        },
+        "InertiaMigrated": false,
+        "InitialSize": [
+            2.0669522,
+            1.1968318,
+            2.0669527
+        ],
+        "Material": "CeramicTiles",
+        "MaterialVariant": "tiles1",
+        "MeshContent": "rbxassetid://112764664651085",
+        "Size": [
+            6.3677197,
+            3.7145033,
+            6.3677197
+        ],
+        "UnscaledCofm": [
+            0,
+            0.20676118,
+            0
+        ],
+        "UnscaledVolInertiaDiags": [
+            0.25503552,
+            0.4272263,
+            0.25503555
+        ],
+        "UnscaledVolume": 0.6798363,
+        "VertexCount": 294
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "Attachmentlight",
+            "properties": {
+                "CFrame": [
+                    -5.854,
+                    3.999,
+                    6.127,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "children": [
+                {
+                    "className": "PointLight",
+                    "name": "PointLight",
+                    "properties": {
+                        "Color": [
+                            0.18823531,
+                            0.89019614,
+                            1
+                        ],
+                        "Range": 24
+                    }
+                },
+                {
+                    "className": "PointLight",
+                    "name": "PointLight",
+                    "properties": {
+                        "Brightness": 2,
+                        "Color": [
+                            0.25882354,
+                            0.96470594,
+                            1
+                        ],
+                        "Enabled": false,
+                        "Range": 12,
+                        "Tags": [
+                            "HQMLobby"
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

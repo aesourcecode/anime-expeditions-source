@@ -1,0 +1,1204 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            0,
+            -2,
+            6,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    0,
+                    3,
+                    0
+                ],
+                "orientation": [
+                    [
+                        1,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        1
+                    ]
+                ]
+            }
+        }
+    },
+    "attributes": {
+        "Rojo_Target_PrimaryPart": "29fbc00792a45e8fcae98edf000034f8"
+    },
+    "children": [
+        {
+            "className": "Humanoid",
+            "name": "Humanoid",
+            "properties": {
+                "DisplayDistanceType": "None",
+                "HealthDisplayDistance": 0,
+                "HealthDisplayType": "AlwaysOff",
+                "NameDisplayDistance": 0
+            },
+            "children": [
+                {
+                    "className": "HumanoidDescription",
+                    "name": "HumanoidDescription",
+                    "properties": {
+                        "BodyTypeScale": 0,
+                        "Pants": 8231088943,
+                        "ProportionScale": 0,
+                        "Shirt": 8231083610
+                    },
+                    "children": [
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "LeftArm",
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "LeftLeg",
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "RightArm",
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "RightLeg",
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "Torso",
+                                "Color": [
+                                    0.3882353,
+                                    0.37254903,
+                                    0.38431373
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Animator",
+                    "name": "Animator"
+                }
+            ]
+        },
+        {
+            "className": "Shirt",
+            "name": "Shirt",
+            "properties": {
+                "ShirtTemplateContent": "http://www.roblox.com/asset/?id=8231083597"
+            }
+        },
+        {
+            "className": "Pants",
+            "name": "Pants",
+            "properties": {
+                "PantsTemplateContent": "http://www.roblox.com/asset/?id=8231088930"
+            }
+        },
+        {
+            "className": "Animation",
+            "name": "Animation",
+            "properties": {
+                "AnimationContent": "rbxassetid://131868521120492"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Head",
+            "properties": {
+                "CFrame": [
+                    0,
+                    4.5,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    2,
+                    1,
+                    1
+                ],
+                "TopSurface": "Smooth"
+            },
+            "attributes": {
+                "Rojo_Id": "6579b9f05ece3e8acae98edf000010b7"
+            },
+            "children": [
+                {
+                    "className": "SpecialMesh",
+                    "name": "Mesh",
+                    "properties": {
+                        "Scale": [
+                            1.25,
+                            1.25,
+                            1.25
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "HairAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0.6,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "HatAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0.6,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "FaceFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            -0.6,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "FaceCenterAttachment"
+                },
+                {
+                    "className": "Decal",
+                    "name": "face",
+                    "properties": {
+                        "ResampleMode": {
+                            "Enum": 0
+                        },
+                        "TextureContent": "rbxasset://textures/face.png"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Torso",
+            "properties": {
+                "CFrame": [
+                    0,
+                    3,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "LeftParamA": 0,
+                "LeftParamB": 0,
+                "LeftSurface": "Weld",
+                "RightParamA": 0,
+                "RightParamB": 0,
+                "RightSurface": "Weld",
+                "Size": [
+                    2,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "21ee54ad0f3e03c7cae98edf0000243c"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "NeckAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "BodyFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "BodyBackAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "LeftCollarAttachment",
+                    "properties": {
+                        "CFrame": [
+                            -1,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "RightCollarAttachment",
+                    "properties": {
+                        "CFrame": [
+                            1,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistCenterAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistBackAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Right Shoulder",
+                    "properties": {
+                        "C0": [
+                            1,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21ee54ad0f3e03c7cae98edf0000243c",
+                        "Rojo_Target_Part1": "1f75fcc16e843b73cae98edf00001991"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Left Shoulder",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21ee54ad0f3e03c7cae98edf0000243c",
+                        "Rojo_Target_Part1": "2b0f221cdb6180b5cae98edf00000cfe"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Right Hip",
+                    "properties": {
+                        "C0": [
+                            1,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21ee54ad0f3e03c7cae98edf0000243c",
+                        "Rojo_Target_Part1": "43eb27a9872b4e3dcae98edf00001f09"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Left Hip",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21ee54ad0f3e03c7cae98edf0000243c",
+                        "Rojo_Target_Part1": "6c9ec53f92d6b924cae98edf00002fcb"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Neck",
+                    "properties": {
+                        "C0": [
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0,
+                            -0.5,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21ee54ad0f3e03c7cae98edf0000243c",
+                        "Rojo_Target_Part1": "6579b9f05ece3e8acae98edf000010b7"
+                    }
+                },
+                {
+                    "className": "Weld",
+                    "name": "Weld",
+                    "properties": {
+                        "C0": [
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            -0.30000114,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21ee54ad0f3e03c7cae98edf0000243c"
+                    }
+                },
+                {
+                    "className": "Weld",
+                    "name": "Weld",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            -0.30000114,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21ee54ad0f3e03c7cae98edf0000243c"
+                    }
+                },
+                {
+                    "className": "Weld",
+                    "name": "Weld",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            0.8500004,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "21ee54ad0f3e03c7cae98edf0000243c"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Left Arm",
+            "properties": {
+                "CFrame": [
+                    -1.5,
+                    3,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "2b0f221cdb6180b5cae98edf00000cfe"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "LeftShoulderAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "LeftGripAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Right Arm",
+            "properties": {
+                "CFrame": [
+                    1.5,
+                    3,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "1f75fcc16e843b73cae98edf00001991"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "RightShoulderAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "RightGripAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Left Leg",
+            "properties": {
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -0.5,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "6c9ec53f92d6b924cae98edf00002fcb"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "LeftFootAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Snap",
+                    "name": "Snap",
+                    "properties": {
+                        "C0": [
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            -1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "6c9ec53f92d6b924cae98edf00002fcb"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Right Leg",
+            "properties": {
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    0.5,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "43eb27a9872b4e3dcae98edf00001f09"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "RightFootAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Snap",
+                    "name": "Snap",
+                    "properties": {
+                        "C0": [
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            -1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "43eb27a9872b4e3dcae98edf00001f09"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "HumanoidRootPart",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    0,
+                    3,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "LeftParamA": 0,
+                "LeftParamB": 0,
+                "RightParamA": 0,
+                "RightParamB": 0,
+                "Size": [
+                    2,
+                    2,
+                    1
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "29fbc00792a45e8fcae98edf000034f8"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "RootAttachment"
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "RootJoint",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "29fbc00792a45e8fcae98edf000034f8",
+                        "Rojo_Target_Part1": "21ee54ad0f3e03c7cae98edf0000243c"
+                    }
+                }
+            ]
+        }
+    ]
+}

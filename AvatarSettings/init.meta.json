@@ -1,0 +1,218 @@
+{
+    "className": "AvatarSettings",
+    "properties": {
+        "RulesSchemaVersion": {
+            "Int32": 0
+        }
+    },
+    "children": [
+        {
+            "className": "AvatarRules",
+            "name": "DefaultAvatarRules",
+            "properties": {
+                "AvatarType": "R6"
+            },
+            "children": [
+                {
+                    "className": "AvatarBodyRules",
+                    "name": "AvatarBodyRules",
+                    "properties": {
+                        "AvatarType": {
+                            "Enum": 0
+                        },
+                        "CustomBuildBodyType": {
+                            "NumberRange": [
+                                0,
+                                1
+                            ]
+                        },
+                        "CustomBuildHead": {
+                            "NumberRange": [
+                                0.95,
+                                1
+                            ]
+                        },
+                        "CustomBuildHeight": {
+                            "NumberRange": [
+                                0.9,
+                                1.05
+                            ]
+                        },
+                        "CustomBuildProportions": {
+                            "NumberRange": [
+                                0,
+                                1
+                            ]
+                        },
+                        "CustomBuildWidth": {
+                            "NumberRange": [
+                                0.7,
+                                1
+                            ]
+                        },
+                        "CustomWorldHeight": {
+                            "NumberRange": [
+                                5.5,
+                                5.5
+                            ]
+                        },
+                        "HeadOverride": {
+                            "Int64": -1
+                        },
+                        "LeftArmOverride": {
+                            "Int64": -1
+                        },
+                        "LeftLegOverride": {
+                            "Int64": -1
+                        },
+                        "RightArmOverride": {
+                            "Int64": -1
+                        },
+                        "RightLegOverride": {
+                            "Int64": -1
+                        },
+                        "ScaleMode": "CustomScale",
+                        "TorsoOverride": {
+                            "Int64": -1
+                        }
+                    }
+                },
+                {
+                    "className": "AvatarCollisionRules",
+                    "name": "AvatarCollisionRules",
+                    "properties": {
+                        "BodyPartsCollidableOnDeath": {
+                            "Bool": true
+                        },
+                        "CollisionMode": "SingleCollider",
+                        "HitboxSize": {
+                            "Vector3": [
+                                2,
+                                5.5,
+                                1
+                            ]
+                        },
+                        "TouchAndQueryDetectionMode": {
+                            "Enum": 0
+                        }
+                    }
+                },
+                {
+                    "className": "AvatarAbilityRules",
+                    "name": "AvatarAbilityRules"
+                },
+                {
+                    "className": "AvatarAnimationRules",
+                    "name": "AvatarAnimationRules",
+                    "properties": {
+                        "ClimbAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "FallAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "IdleAltAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "IdleAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "JumpAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "MoodAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "RunAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "SwimAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "SwimIdleAnimationOverride": {
+                            "Int64": -1
+                        },
+                        "WalkAnimationOverride": {
+                            "Int64": -1
+                        }
+                    }
+                },
+                {
+                    "className": "AvatarAccessoryRules",
+                    "name": "AvatarAccessoryRules",
+                    "properties": {
+                        "BackAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "EnableSpawnEffects": {
+                            "Bool": true
+                        },
+                        "FaceAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "FrontAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "HairAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "HeadAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "NeckAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "ShoulderAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "WaistAccessoryOverride": {
+                            "Int64": -1
+                        }
+                    }
+                },
+                {
+                    "className": "AvatarClothingRules",
+                    "name": "AvatarClothingRules",
+                    "properties": {
+                        "ClassicPantsOverride": {
+                            "Int64": -1
+                        },
+                        "ClassicShirtOverride": {
+                            "Int64": -1
+                        },
+                        "ClassicTShirtOverride": {
+                            "Int64": -1
+                        },
+                        "DressSkirtAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "JacketAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "LeftShoeAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "PantsAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "RightShoeAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "ShirtAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "ShortsAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "SweaterAccessoryOverride": {
+                            "Int64": -1
+                        },
+                        "TShirtAccessoryOverride": {
+                            "Int64": -1
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

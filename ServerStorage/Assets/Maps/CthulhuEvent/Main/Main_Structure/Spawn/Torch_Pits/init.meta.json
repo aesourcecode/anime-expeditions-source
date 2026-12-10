@@ -1,0 +1,2386 @@
+{
+    "className": "Model",
+    "properties": {
+        "SourceAssetId": 113997164628906,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    0.05078125,
+                    15.5686035,
+                    0.0032806396
+                ],
+                "orientation": [
+                    [
+                        -0.7071078,
+                        0,
+                        0.7071076
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        -0.7071076,
+                        0,
+                        -0.7071078
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "MeshPart",
+            "name": "Torch_Pit",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    26.213867,
+                    15.5686035,
+                    -45.958817,
+                    -0.7071078,
+                    0,
+                    0.7071076,
+                    0,
+                    1,
+                    0,
+                    -0.7071076,
+                    0,
+                    -0.7071078
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2.0669522,
+                    1.1968318,
+                    2.0669527
+                ],
+                "Material": "CeramicTiles",
+                "MaterialVariant": "tiles3gold",
+                "MeshContent": "rbxassetid://112764664651085",
+                "Size": [
+                    5.8808537,
+                    3.4304981,
+                    5.8808537
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.20676118,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.25503552,
+                    0.4272263,
+                    0.25503555
+                ],
+                "UnscaledVolume": 0.6798363,
+                "VertexCount": 294
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Fire vfx1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            2.9602842,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir2",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 0.3,
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -555,
+                                        555
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 2,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://11846119288",
+                                "TimeScale": 0.6,
+                                "ZOffset": 2
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "blmvfx",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 0.75,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 10,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 10,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    55,
+                                    55
+                                ],
+                                "TextureContent": "rbxassetid://14006773822",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.21722364,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 10
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": -0.5,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 4,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.001,
+                                        0.001
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://13052525496",
+                                "TimeScale": 0.5,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.22622108,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.74678665,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Torch_Pit",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    46.01294,
+                    15.5686035,
+                    26.165909,
+                    0.7071076,
+                    0,
+                    0.7071078,
+                    0,
+                    1,
+                    0,
+                    -0.7071078,
+                    0,
+                    0.7071076
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2.0669522,
+                    1.1968318,
+                    2.0669527
+                ],
+                "Material": "CeramicTiles",
+                "MaterialVariant": "tiles3gold",
+                "MeshContent": "rbxassetid://112764664651085",
+                "Size": [
+                    5.8808537,
+                    3.4304981,
+                    5.8808537
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.20676118,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.25503552,
+                    0.4272263,
+                    0.25503555
+                ],
+                "UnscaledVolume": 0.6798363,
+                "VertexCount": 294
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Fire vfx1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            2.9602842,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir2",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 0.3,
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -555,
+                                        555
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 2,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://11846119288",
+                                "TimeScale": 0.6,
+                                "ZOffset": 2
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": -0.5,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 4,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.001,
+                                        0.001
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://13052525496",
+                                "TimeScale": 0.5,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.22622108,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.74678665,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "blmvfx",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 0.75,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 10,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 10,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    55,
+                                    55
+                                ],
+                                "TextureContent": "rbxassetid://14006773822",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.21722364,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 10
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Torch_Pit",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -45.911133,
+                    15.5686035,
+                    26.165771,
+                    -0.7071078,
+                    0,
+                    0.7071076,
+                    0,
+                    1,
+                    0,
+                    -0.7071076,
+                    0,
+                    -0.7071078
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2.0669522,
+                    1.1968318,
+                    2.0669527
+                ],
+                "Material": "CeramicTiles",
+                "MaterialVariant": "tiles3gold",
+                "MeshContent": "rbxassetid://112764664651085",
+                "Size": [
+                    5.8808537,
+                    3.4304981,
+                    5.8808537
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.20676118,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.25503552,
+                    0.4272263,
+                    0.25503555
+                ],
+                "UnscaledVolume": 0.6798363,
+                "VertexCount": 294
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Fire vfx1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            2.9602842,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "blmvfx",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 0.75,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 10,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 10,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    55,
+                                    55
+                                ],
+                                "TextureContent": "rbxassetid://14006773822",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.21722364,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 10
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir2",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 0.3,
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -555,
+                                        555
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 2,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://11846119288",
+                                "TimeScale": 0.6,
+                                "ZOffset": 2
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": -0.5,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 4,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.001,
+                                        0.001
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://13052525496",
+                                "TimeScale": 0.5,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.22622108,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.74678665,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Torch_Pit",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -26.112549,
+                    15.5686035,
+                    45.965164,
+                    -0.7071078,
+                    0,
+                    0.7071076,
+                    0,
+                    1,
+                    0,
+                    -0.7071076,
+                    0,
+                    -0.7071078
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2.0669522,
+                    1.1968318,
+                    2.0669527
+                ],
+                "Material": "CeramicTiles",
+                "MaterialVariant": "tiles3gold",
+                "MeshContent": "rbxassetid://112764664651085",
+                "Size": [
+                    5.8808537,
+                    3.4304981,
+                    5.8808537
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.20676118,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.25503552,
+                    0.4272263,
+                    0.25503555
+                ],
+                "UnscaledVolume": 0.6798363,
+                "VertexCount": 294
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Fire vfx1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            2.9602842,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "blmvfx",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 0.75,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 10,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 10,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    55,
+                                    55
+                                ],
+                                "TextureContent": "rbxassetid://14006773822",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.21722364,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 10
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir2",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 0.3,
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -555,
+                                        555
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 2,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://11846119288",
+                                "TimeScale": 0.6,
+                                "ZOffset": 2
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": -0.5,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 4,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.001,
+                                        0.001
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://13052525496",
+                                "TimeScale": 0.5,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.22622108,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.74678665,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Torch_Pit",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -45.910645,
+                    15.5686035,
+                    -26.159836,
+                    0.7071076,
+                    0,
+                    0.7071078,
+                    0,
+                    1,
+                    0,
+                    -0.7071078,
+                    0,
+                    0.7071076
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2.0669522,
+                    1.1968318,
+                    2.0669527
+                ],
+                "Material": "CeramicTiles",
+                "MaterialVariant": "tiles3gold",
+                "MeshContent": "rbxassetid://112764664651085",
+                "Size": [
+                    5.8808537,
+                    3.4304981,
+                    5.8808537
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.20676118,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.25503552,
+                    0.4272263,
+                    0.25503555
+                ],
+                "UnscaledVolume": 0.6798363,
+                "VertexCount": 294
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Fire vfx1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            2.9602842,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": -0.5,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 4,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.001,
+                                        0.001
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://13052525496",
+                                "TimeScale": 0.5,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.22622108,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.74678665,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir2",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 0.3,
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -555,
+                                        555
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 2,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://11846119288",
+                                "TimeScale": 0.6,
+                                "ZOffset": 2
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "blmvfx",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 0.75,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 10,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 10,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    55,
+                                    55
+                                ],
+                                "TextureContent": "rbxassetid://14006773822",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.21722364,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 10
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Torch_Pit",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    -26.11206,
+                    15.5686035,
+                    -45.958824,
+                    0.7071076,
+                    0,
+                    0.7071078,
+                    0,
+                    1,
+                    0,
+                    -0.7071078,
+                    0,
+                    0.7071076
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2.0669522,
+                    1.1968318,
+                    2.0669527
+                ],
+                "Material": "CeramicTiles",
+                "MaterialVariant": "tiles3gold",
+                "MeshContent": "rbxassetid://112764664651085",
+                "Size": [
+                    5.8808537,
+                    3.4304981,
+                    5.8808537
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.20676118,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.25503552,
+                    0.4272263,
+                    0.25503555
+                ],
+                "UnscaledVolume": 0.6798363,
+                "VertexCount": 294
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Fire vfx1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            2.9602842,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": -0.5,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 4,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.001,
+                                        0.001
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://13052525496",
+                                "TimeScale": 0.5,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.22622108,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.74678665,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir2",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 0.3,
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -555,
+                                        555
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 2,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://11846119288",
+                                "TimeScale": 0.6,
+                                "ZOffset": 2
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "blmvfx",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 0.75,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 10,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 10,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    55,
+                                    55
+                                ],
+                                "TextureContent": "rbxassetid://14006773822",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.21722364,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 10
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Torch_Pit",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    26.213867,
+                    15.5686035,
+                    45.96541,
+                    0.7071076,
+                    0,
+                    0.7071078,
+                    0,
+                    1,
+                    0,
+                    -0.7071078,
+                    0,
+                    0.7071076
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    2.0669522,
+                    1.1968318,
+                    2.0669527
+                ],
+                "Material": "CeramicTiles",
+                "MaterialVariant": "tiles3gold",
+                "MeshContent": "rbxassetid://112764664651085",
+                "Size": [
+                    5.8808537,
+                    3.4304981,
+                    5.8808537
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.20676118,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    0.25503552,
+                    0.4272263,
+                    0.25503555
+                ],
+                "UnscaledVolume": 0.6798363,
+                "VertexCount": 294
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Fire vfx1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            2.9602842,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir2",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.32156864,
+                                                    0.627451,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 0.3,
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -555,
+                                        555
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 2,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://11846119288",
+                                "TimeScale": 0.6,
+                                "ZOffset": 2
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "fir1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.21960784,
+                                                    0.5176471,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": -0.5,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 4,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.001,
+                                        0.001
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://13052525496",
+                                "TimeScale": 0.5,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.22622108,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.74678665,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "blmvfx",
+                            "properties": {
+                                "Acceleration": [
+                                    0,
+                                    5,
+                                    0
+                                ],
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.09803922,
+                                                    0.44313726,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Drag": 0.75,
+                                "FlipbookLayout": "Grid4x4",
+                                "FlipbookMode": "OneShot",
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        1,
+                                        1
+                                    ]
+                                },
+                                "LightEmission": 1,
+                                "Rate": 2,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 10,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 10,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    55,
+                                    55
+                                ],
+                                "TextureContent": "rbxassetid://14006773822",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.21722364,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 10
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

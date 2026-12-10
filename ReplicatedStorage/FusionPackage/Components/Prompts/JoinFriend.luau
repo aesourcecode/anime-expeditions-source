@@ -1,0 +1,152 @@
+local Package = script:FindFirstAncestor("FusionPackage")
+
+local Actions = require(Package.Actions)
+local Colors = require(Package.Colors)
+local Constants = require(Package.Constants)
+local Fusion = require("@packages/Fusion")
+local State = require(Package.State)
+local Utils = require(Package.Utils)
+local Children = Fusion.Children
+local OnEvent = Fusion.OnEvent
+local peek = Fusion.peek
+local innerScope = Fusion.innerScope
+
+local Components = {
+    TextBox = require(Package.Components.Base.TextBox),
+    PrimaryButton = require(Package.Components.Base.PrimaryButton),
+    Block = require(Package.Components.Base.Block),
+    StyledBlock = require(Package.Components.Base.StyledBlock),
+    RoundFrame = require(Package.Components.Base.RoundFrame),
+    Stroke = require(Package.Components.Base.Stroke),
+    Sizeless = require(Package.Components.Base.Sizeless),
+    StyledTextLabel = require(Package.Components.Base.StyledTextLabel),
+    GlowTextLabel = require(Package.Components.Base.StyledTextLabel.Glow),
+    DarkTag = require(Package.Components.Labels.DarkTag),
+    ScrollingGradient = require(Package.Components.Effects.ScrollingGradient),
+    IsInGroup = require(Package.Components.Processors.IsInGroup),
+    PromptMenu = require(Package.Components.Base.Prompt.Menu)
+}
+
+type Properties = {
+    [any]: any
+}
+local DefaultProperties = {
+    CornerRadius = Constants.CornerRadius.Menu,
+    Gradient = Colors.Gradients.Rare
+}
+
+return function(scope: Fusion.Scope, props: Properties)
+    local scope = innerScope(scope, Fusion, State, Components)
+    local props = Utils.merge(DefaultProperties, props)
+    local promptScope = scope
+
+    -- States
+    local textInput = scope:Value("")
+    local isBusy = scope:Value(false)
+
+    local isEmpty = scope:Computed(function(use, scope: typeof(scope))
+        local textInput = use(textInput) or ""
+        local toCheck = string.gsub(textInput, " ", "")
+        return toCheck == ""
+    end)
+
+    -- Styling
+    local _intro = scope:Intro(12)
+    local gradient = props.Gradient
+
+    -- Actions
+    local function joinFriend()
+        isBusy:set(true)
+        Actions.JoinFriend(peek(textInput))
+        isBusy:set(false)
+    end
+
+    scope:PromptMenu({
+        Size = UDim2.fromOffset(640, 360),
+        AutomaticSize = Enum.AutomaticSize.None,
+        BackgroundTransparency = 1,
+        Title = "Join Friend",
+        HeaderHeight = 64,
+        Gradient = gradient,
+        SinkInput = false,
+
+        [Children] = scope:Block({
+            Size = UDim2.fromScale(1, 1),
+            AutomaticSize = Enum.AutomaticSize.None,
+            VerticalAlignment = Enum.VerticalAlignment.Center,
+
+            [Children] = {
+                scope:Block({
+                    Size = UDim2.fromScale(1, 0),
+                    AutomaticSize = Enum.AutomaticSize.None,
+                    HorizontalAlignment = Enum.HorizontalAlignment.Center,
+                    VerticalAlignment = Enum.VerticalAlignment.Center,
+                    Padding = UDim.new(0, 16),
+
+                    [Children] = {
+                        scope:New "UIFlexItem" {
+                            FlexMode = Enum.UIFlexMode.Fill
+                        },
+                        scope:New "UIPadding" {
+                            PaddingLeft = UDim.new(0, 32),
+                            PaddingRight = UDim.new(0, 32)
+                        },
+                        scope:StyledTextLabel({
+                            Size = UDim2.fromScale(1, 0),
+                            AutomaticSize = Enum.AutomaticSize.Y,
+                            Text = "Join a friend to spectate their current game!\nYou can join their party after the game ends.",
+                            TextSize = 24,
+                            TextTransparency = 0.25,
+                            TextXAlignment = Enum.TextXAlignment.Center,
+                            FontFace = Font.fromName("Montserrat", Enum.FontWeight.Bold),
+                            TextWrapped = true
+                        }),
+                        scope:TextBox({
+                            Size = UDim2.new(1, 0, 0, 56),
+                            Text = textInput,
+                            TextSize = 24,
+                            PlaceholderText = "Enter Username...",
+                            LayoutOrder = 10
+                        })
+                    }
+                }),
+                scope:StyledBlock({
+                    Size = UDim2.fromScale(1, 0),
+                    AutomaticSize = Enum.AutomaticSize.Y,
+                    FillDirection = Enum.FillDirection.Horizontal,
+                    HorizontalAlignment = Enum.HorizontalAlignment.Center,
+                    Padding = UDim.new(0, 8),
+                    LayoutOrder = 10,
+
+                    Content = {
+                        scope:New "UIPadding" {
+                            PaddingTop = UDim.new(0, 8),
+                            PaddingBottom = UDim.new(0, 8),
+                            PaddingLeft = UDim.new(0, 8),
+                            PaddingRight = UDim.new(0, 8)
+                        },
+                        Join = scope:PrimaryButton({
+                            Size = UDim2.new(0.5, -4, 0, 64),
+                            Text = "Join Player",
+                            TextSize = 24,
+                            Gradient = Colors.Gradients.Green,
+                            Disabled = scope:Or(isEmpty, isBusy),
+
+                            [OnEvent("Activated")] = joinFriend,
+
+                            [Children] = scope:New "UISizeConstraint" {
+                                MaxSize = Vector2.new(320, math.huge)
+                            }
+                        })
+                    },
+                    Styling = scope:RoundFrame({
+                        CornerRadius = props.CornerRadius,
+                        CornerPosition = Vector2.new(0.5, 1),
+                        BackgroundColor3 = Colors.DarkerGray
+                    })
+                })
+            }
+        })
+    })
+    return scope
+end

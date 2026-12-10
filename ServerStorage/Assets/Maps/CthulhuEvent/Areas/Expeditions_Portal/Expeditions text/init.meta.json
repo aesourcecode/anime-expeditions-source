@@ -1,0 +1,369 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            2998.3984,
+            25.30835,
+            20,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Scale": 1.6701516,
+        "SourceAssetId": 113997164628906,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    0.049072266,
+                    58.528687,
+                    188.80795
+                ],
+                "orientation": [
+                    [
+                        1.0000011,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        1.0000011
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "MeshPart",
+            "name": "Texto.007",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    0.049072266,
+                    58.528687,
+                    188.80795,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        255,
+                        216,
+                        124
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    32.807365,
+                    7.3701515,
+                    1.0000012
+                ],
+                "Material": "Metal",
+                "MaterialVariant": "Metal1",
+                "MeshContent": "rbxassetid://96346504696340",
+                "Size": [
+                    54.793274,
+                    12.30927,
+                    1.6701536
+                ],
+                "UnscaledCofm": [
+                    -3.7792716,
+                    0.4141017,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    76.17376,
+                    1947.0913,
+                    2017.1001
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    88.38577,
+                    4.190609e-6,
+                    0.00025684657
+                ],
+                "UnscaledVolume": 45.051453
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "2",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -11.260956,
+                            -1.9240016,
+                            0,
+                            -1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "442545d28a36698ecae98edf000011ee"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Beam",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.2901961,
+                                                    0.9647059,
+                                                    1
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.2901961,
+                                                    0.9647059,
+                                                    1
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "LightEmission": 1,
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://1075864321",
+                                "TextureSpeed": 0,
+                                "Width0": 44.77853,
+                                "Width1": 44.77853
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "442545d28a36698ecae98edf000011ee",
+                                "Rojo_Target_Attachment1": "7eff9c6575d0846dcae98edf00001f2c"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -5.4678946,
+                            0.5978375,
+                            0,
+                            -1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "1b98bd40b3eed7eccae98edf00003060"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Beam",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.09019608,
+                                                    0.21568628,
+                                                    0.22352941
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.09019608,
+                                                    0.21568628,
+                                                    0.22352941
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://1075864321",
+                                "TextureSpeed": 0,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Width0": 74.63088,
+                                "Width1": 74.63088
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "1b98bd40b3eed7eccae98edf00003060",
+                                "Rojo_Target_Attachment1": "18dd913f07b48dc5cae98edf00003b2b"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "2",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            8.275713,
+                            -1.4112332,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "7eff9c6575d0846dcae98edf00001f2c"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            9.167758,
+                            1.1106089,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "18dd913f07b48dc5cae98edf00003b2b"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Texto.008",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    0.049560547,
+                    58.851257,
+                    188.80817,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        87,
+                        170,
+                        170
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    32.572067,
+                    6.7425337,
+                    0.9763828
+                ],
+                "Material": "Neon",
+                "MeshContent": "rbxassetid://75895908073861",
+                "Size": [
+                    54.40029,
+                    11.261053,
+                    1.6307073
+                ],
+                "UnscaledCofm": [
+                    0.8231013,
+                    0.3892191,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    17.332216,
+                    883.95465,
+                    896.79285
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -7.5243897,
+                    0,
+                    -2.1846677e-6
+                ],
+                "UnscaledVolume": 15.713574
+            }
+        }
+    ]
+}

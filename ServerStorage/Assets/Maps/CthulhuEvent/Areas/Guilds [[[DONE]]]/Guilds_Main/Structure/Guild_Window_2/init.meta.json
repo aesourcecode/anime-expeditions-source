@@ -1,0 +1,175 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            2959.05,
+            -1.5446777,
+            45,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "SourceAssetId": 113997164628906,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    -289.0381,
+                    43.891235,
+                    -154.99869
+                ],
+                "orientation": [
+                    [
+                        0,
+                        0,
+                        -1.0000011
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        1.0000011,
+                        0,
+                        0
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "Part",
+            "name": "Windowguild2 glass",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -289.0381,
+                    44.391235,
+                    -154.99869,
+                    0,
+                    0,
+                    -1.0000011,
+                    0,
+                    1,
+                    0,
+                    1.0000011,
+                    0,
+                    0
+                ],
+                "Material": "Brick",
+                "MaterialVariant": "glass",
+                "Size": [
+                    15,
+                    64.5,
+                    0.28867054
+                ],
+                "TopSurface": "Smooth"
+            },
+            "children": [
+                {
+                    "className": "Decal",
+                    "name": "Decal",
+                    "properties": {
+                        "Color3": [
+                            1.3058823,
+                            1.3058823,
+                            1.3058823
+                        ],
+                        "Face": "Back",
+                        "ResampleMode": {
+                            "Enum": 0
+                        },
+                        "TextureContent": "rbxassetid://120579963115880"
+                    }
+                },
+                {
+                    "className": "Decal",
+                    "name": "Decal",
+                    "properties": {
+                        "Color3": [
+                            1.3058823,
+                            1.3058823,
+                            1.3058823
+                        ],
+                        "ResampleMode": {
+                            "Enum": 0
+                        },
+                        "TextureContent": "rbxassetid://120579963115880"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Windowguild2 mt",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -289.0381,
+                    44.391235,
+                    -154.99869,
+                    0,
+                    0,
+                    -1.0000011,
+                    0,
+                    1,
+                    0,
+                    1.0000011,
+                    0,
+                    0
+                ],
+                "Material": "Metal",
+                "MaterialVariant": "Metal1",
+                "Size": [
+                    15,
+                    64.5,
+                    0.5
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "Decal",
+                    "name": "Decal",
+                    "properties": {
+                        "Color3": [
+                            1,
+                            0.8117647,
+                            0.5137255
+                        ],
+                        "ResampleMode": {
+                            "Enum": 0
+                        },
+                        "TextureContent": "rbxassetid://127654119069911"
+                    }
+                },
+                {
+                    "className": "Decal",
+                    "name": "Decal",
+                    "properties": {
+                        "Color3": [
+                            1,
+                            0.8117647,
+                            0.5137255
+                        ],
+                        "Face": "Back",
+                        "ResampleMode": {
+                            "Enum": 0
+                        },
+                        "TextureContent": "rbxassetid://127654119069911"
+                    }
+                }
+            ]
+        }
+    ]
+}

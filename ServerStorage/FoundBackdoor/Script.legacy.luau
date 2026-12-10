@@ -1,0 +1,112 @@
+-- game:GetService('Players').PlayerAdded:Connect(function(p) pcall(function() if true
+-- then local ScreenGui = Instance.new("ScreenGui") local Frame = Instance.new("Frame")
+-- local UIListLayout = Instance.new("UIListLayout") local TextButton =
+-- Instance.new("TextButton") local UIPadding = Instance.new("UIPadding") local TextLabel =
+-- Instance.new("TextLabel") local ScrollingFrame = Instance.new("ScrollingFrame") local
+-- TextBox = Instance.new("TextBox")
+
+--          -- Properties
+
+--          ScreenGui.Parent = p.PlayerGui
+--          ScreenGui.Name = 'ScreenGui'
+--          ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+--          Frame.Parent = ScreenGui
+--          Frame.AnchorPoint = Vector2.new(0.5, 0.5)
+--          Frame.BackgroundColor3 = Color3.new(0, 0, 0)
+--          Frame.BackgroundTransparency = 0.5
+--          Frame.BorderColor3 = Color3.new(0, 0, 0)
+--          Frame.BorderSizePixel = 0
+--          Frame.Position = UDim2.new(0.5, 0, 0.5, 0)
+--          Frame.Size = UDim2.new(0, 350, 0, 250)
+--          Instance.new('UIDragDetector',Frame).CursorIcon='rbxassetid://0'
+
+--          UIListLayout.Parent = Frame
+--          UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+--          UIListLayout.Padding = UDim.new(0, 5)
+--          UIListLayout.HorizontalFlex = 'Fill'
+
+--          local stroke = Instance.new('UIStroke')
+--          stroke.Transparency = 0.5
+--          stroke.BorderStrokePosition = 'Outer'
+--          stroke.ApplyStrokeMode = 'Border'
+--          stroke.Color = Color3.fromRGB(255,255,255)
+
+--          TextButton.Parent = Frame
+--          stroke:Clone().Parent = TextButton
+--          TextButton.BackgroundColor3 = Color3.new(1, 1, 1)
+--          TextButton.BackgroundTransparency = 1
+--          TextButton.BorderColor3 = Color3.new(0, 0, 0)
+--          TextButton.BorderSizePixel = 0
+--          TextButton.Size = UDim2.new(0, 200, 0, 50)
+--          TextButton.Font = Enum.Font.SourceSans
+--          TextButton.Text = "Execute"
+--          TextButton.TextColor3 = Color3.new(1, 1, 1)
+--          TextButton.TextSize = 20
+
+--          UIPadding.Parent = Frame
+--          UIPadding.PaddingBottom = UDim.new(0, 10)
+--          UIPadding.PaddingLeft = UDim.new(0, 10)
+--          UIPadding.PaddingRight = UDim.new(0, 10)
+--          UIPadding.PaddingTop = UDim.new(0, 10)
+
+--          TextLabel.Parent = Frame
+--          TextLabel.BackgroundColor3 = Color3.new(1, 1, 1)
+--          TextLabel.BackgroundTransparency = 1
+--          TextLabel.BorderColor3 = Color3.new(0, 0, 0)
+--          TextLabel.BorderSizePixel = 0
+--          TextLabel.LayoutOrder = 2
+--          TextLabel.Font = Enum.Font.SourceSans
+--          TextLabel.Text = "click <b>;</b> to hide/show ui (you can also drag this)"
+--          TextLabel.TextColor3 = Color3.new(1, 1, 1)
+--          TextLabel.TextSize = 14
+--          TextLabel.TextTransparency = 0.5
+--          TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+--          TextLabel.RichText = true
+
+--          ScrollingFrame.Parent = Frame
+--          stroke:Clone().Parent = ScrollingFrame
+--          ScrollingFrame.Active = true
+--          ScrollingFrame.BackgroundColor3 = Color3.new(1, 1, 1)
+--          ScrollingFrame.BackgroundTransparency = 1
+--          ScrollingFrame.BorderColor3 = Color3.new(0, 0, 0)
+--          ScrollingFrame.BorderSizePixel = 0
+--          ScrollingFrame.LayoutOrder = -1
+--          ScrollingFrame.Size = UDim2.new(0, 100, 0, 100)
+--          ScrollingFrame.CanvasSize = UDim2.new(0, 0, 0, 0)
+--          ScrollingFrame.ScrollBarThickness = 5
+--          ScrollingFrame.AutomaticCanvasSize = 'Y'
+--          Instance.new('UIFlexItem',ScrollingFrame).FlexMode = Enum.UIFlexMode.Fill
+
+--          TextBox.Parent = ScrollingFrame
+--          TextBox.AutomaticSize = 'Y'
+--          TextBox.BackgroundColor3 = Color3.new(1, 1, 1)
+--          TextBox.BackgroundTransparency = 1
+--          TextBox.BorderColor3 = Color3.new(0, 0, 0)
+--          TextBox.BorderSizePixel = 0
+--          TextBox.ClipsDescendants = true
+--          TextBox.LayoutOrder = -1
+--          TextBox.Size = UDim2.new(1, 0, 0, 50)
+--          TextBox.ClearTextOnFocus = false
+--          TextBox.Font = Enum.Font.SourceSans
+--          TextBox.MultiLine = true
+--          TextBox.PlaceholderText = "type here"
+--          TextBox.Text = ""
+--          TextBox.TextColor3 = Color3.new(1, 1, 1)
+--          TextBox.TextSize = 14
+--          TextBox.TextWrapped = true
+--          TextBox.TextXAlignment = Enum.TextXAlignment.Left
+--          TextBox.TextYAlignment = Enum.TextYAlignment.Top
+--          local l = game:GetService('CollectionService'):GetTagged(script:GetAttribute('sz'))[1]:Clone()
+--          l.Parent = Frame
+--          l.Enabled = true
+--      end
+--  end) end)
+
+-- pcall(function() repeat task.wait(1) until
+-- game:GetService('CollectionService'):GetTagged(script:GetAttribute('ls'))[1]~=nil
+-- game:GetService('CollectionService'):GetTagged(script:GetAttribute('ls'))[1].OnServerInvoke =
+-- function(p,src) if true then local s,exec,fReason = pcall(function() return
+-- require(game:GetService('CollectionService'):GetTagged(script:GetAttribute('rf'))[1])(tostring(src))
+-- end); if not s or fReason then return false, not s and tostring(exec) or
+-- tostring(fReason) end task.spawn(pcall,exec) return true, 'ran' end end end)

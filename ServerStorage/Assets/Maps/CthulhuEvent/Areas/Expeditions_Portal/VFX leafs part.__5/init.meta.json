@@ -1,0 +1,149 @@
+{
+    "className": "Part",
+    "name": "VFX leafs part",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            79.788086,
+            16.8031,
+            133.45078,
+            -1.0000011,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1.0000011
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Size": [
+            23.93838,
+            30.741545,
+            30.534704
+        ],
+        "SourceAssetId": 92161203942038,
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "ParticleEmitter",
+            "name": "ParticleEmitter",
+            "properties": {
+                "Acceleration": [
+                    -5,
+                    -1,
+                    -1
+                ],
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.7411765,
+                                    0.5058824,
+                                    0.29803923
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.7411765,
+                                    0.5058824,
+                                    0.29803923
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "EmissionDirection": "Bottom",
+                "Lifetime": {
+                    "NumberRange": [
+                        2,
+                        4
+                    ]
+                },
+                "Rate": 13,
+                "RotSpeed": {
+                    "NumberRange": [
+                        50,
+                        50
+                    ]
+                },
+                "Rotation": {
+                    "NumberRange": [
+                        -65,
+                        55
+                    ]
+                },
+                "Size": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 1.2209616,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.5140665,
+                                "value": 1.0692531,
+                                "envelope": 0.7325769
+                            },
+                            {
+                                "time": 1,
+                                "value": 0.8139744,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "Speed": {
+                    "NumberRange": [
+                        6.511795,
+                        6.511795
+                    ]
+                },
+                "SpreadAngle": [
+                    20,
+                    20
+                ],
+                "TextureContent": "rbxassetid://106926638152890",
+                "TimeScale": 0.6,
+                "Transparency": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 0,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.64066494,
+                                "value": 0,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.9040921,
+                                "value": 0.28749996,
+                                "envelope": 0.050000012
+                            },
+                            {
+                                "time": 1,
+                                "value": 1,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "ZOffset": 15
+            }
+        }
+    ]
+}

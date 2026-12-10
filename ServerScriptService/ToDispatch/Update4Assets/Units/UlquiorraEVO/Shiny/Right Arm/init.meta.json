@@ -1,0 +1,106 @@
+{
+    "className": "Part",
+    "properties": {
+        "AudioCanCollide": false,
+        "CFrame": [
+            224.29948,
+            3.5732715,
+            -42.478714,
+            0.99999666,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0.99999833
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "Color": {
+            "Color3uint8": [
+                127,
+                127,
+                127
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "Size": [
+            1,
+            2,
+            1
+        ],
+        "Transparency": 1
+    },
+    "attributes": {
+        "Rojo_Id": "09f190e9650814becae98edf00003873"
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "RightGripAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "RightShoulderAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Motor6D",
+            "name": "RightHandle",
+            "properties": {
+                "C0": [
+                    0,
+                    -0.95,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "attributes": {
+                "Rojo_Target_Part0": "09f190e9650814becae98edf00003873",
+                "Rojo_Target_Part1": "44cd6edc442775f4cae98edf0000206d"
+            }
+        }
+    ]
+}

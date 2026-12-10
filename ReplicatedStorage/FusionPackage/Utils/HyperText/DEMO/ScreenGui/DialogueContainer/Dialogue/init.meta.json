@@ -1,0 +1,282 @@
+{
+    "className": "ImageButton",
+    "properties": {
+        "Active": false,
+        "AnchorPoint": [
+            0.5,
+            1
+        ],
+        "BackgroundColor3": [
+            1,
+            1,
+            1
+        ],
+        "BackgroundTransparency": 1,
+        "BorderColor3": [
+            0,
+            0,
+            0
+        ],
+        "BorderSizePixel": 0,
+        "ImageContent": "rbxassetid://84154006886045",
+        "LayoutOrder": 1,
+        "Position": {
+            "UDim2": [
+                [
+                    0.5,
+                    0
+                ],
+                [
+                    1,
+                    0
+                ]
+            ]
+        },
+        "Selectable": false,
+        "Size": {
+            "UDim2": [
+                [
+                    1,
+                    0
+                ],
+                [
+                    1,
+                    0
+                ]
+            ]
+        }
+    },
+    "children": [
+        {
+            "className": "Frame",
+            "name": "Container",
+            "properties": {
+                "AnchorPoint": [
+                    0.5,
+                    0.5
+                ],
+                "BackgroundColor3": [
+                    1,
+                    1,
+                    1
+                ],
+                "BorderColor3": [
+                    0,
+                    0,
+                    0
+                ],
+                "BorderSizePixel": 0,
+                "Position": {
+                    "UDim2": [
+                        [
+                            0.5,
+                            0
+                        ],
+                        [
+                            0.5,
+                            0
+                        ]
+                    ]
+                },
+                "Size": {
+                    "UDim2": [
+                        [
+                            0.9,
+                            0
+                        ],
+                        [
+                            0.4074074,
+                            0
+                        ]
+                    ]
+                }
+            }
+        },
+        {
+            "className": "ImageLabel",
+            "name": "Top",
+            "properties": {
+                "AnchorPoint": [
+                    0,
+                    1
+                ],
+                "BackgroundColor3": [
+                    1,
+                    1,
+                    1
+                ],
+                "BackgroundTransparency": 1,
+                "BorderColor3": [
+                    0,
+                    0,
+                    0
+                ],
+                "BorderSizePixel": 0,
+                "ImageContent": "rbxassetid://91737621572198",
+                "Size": {
+                    "UDim2": [
+                        [
+                            1,
+                            0
+                        ],
+                        [
+                            0.13461539,
+                            0
+                        ]
+                    ]
+                }
+            },
+            "children": [
+                {
+                    "className": "UIAspectRatioConstraint",
+                    "name": "UIAspectRatioConstraint",
+                    "properties": {
+                        "AspectRatio": 31.428572,
+                        "AspectType": "ScaleWithParentSize"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "ImageLabel",
+            "name": "Bottom",
+            "properties": {
+                "BackgroundColor3": [
+                    1,
+                    1,
+                    1
+                ],
+                "BackgroundTransparency": 1,
+                "BorderColor3": [
+                    0,
+                    0,
+                    0
+                ],
+                "BorderSizePixel": 0,
+                "ImageContent": "rbxassetid://135602330141314",
+                "LayoutOrder": 2,
+                "Position": {
+                    "UDim2": [
+                        [
+                            0,
+                            0
+                        ],
+                        [
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "Size": {
+                    "UDim2": [
+                        [
+                            1,
+                            0
+                        ],
+                        [
+                            0.34615386,
+                            0
+                        ]
+                    ]
+                },
+                "ZIndex": 2
+            },
+            "children": [
+                {
+                    "className": "ImageLabel",
+                    "name": "Continue",
+                    "properties": {
+                        "AnchorPoint": [
+                            0.5,
+                            0.5
+                        ],
+                        "BackgroundColor3": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "BackgroundTransparency": 1,
+                        "BorderColor3": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "BorderSizePixel": 0,
+                        "ImageContent": "rbxassetid://82971554900852",
+                        "Position": {
+                            "UDim2": [
+                                [
+                                    0.93,
+                                    0
+                                ],
+                                [
+                                    0.2,
+                                    0
+                                ]
+                            ]
+                        },
+                        "Size": {
+                            "UDim2": [
+                                [
+                                    0.5,
+                                    0
+                                ],
+                                [
+                                    0.5,
+                                    0
+                                ]
+                            ]
+                        },
+                        "Visible": false
+                    },
+                    "children": [
+                        {
+                            "className": "UIAspectRatioConstraint",
+                            "name": "UIAspectRatioConstraint",
+                            "properties": {
+                                "AspectRatio": 1.244
+                            }
+                        },
+                        {
+                            "className": "UIGradient",
+                            "name": "UIGradient",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    1,
+                                                    0.16078432,
+                                                    0.16078432
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    1,
+                                                    0.5568628,
+                                                    0.5568628
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Rotation": 90
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "UIAspectRatioConstraint",
+                    "name": "UIAspectRatioConstraint",
+                    "properties": {
+                        "AspectRatio": 12.222222,
+                        "AspectType": "ScaleWithParentSize"
+                    }
+                }
+            ]
+        }
+    ]
+}

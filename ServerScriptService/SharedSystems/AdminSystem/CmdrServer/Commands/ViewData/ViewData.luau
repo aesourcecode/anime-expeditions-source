@@ -1,0 +1,18 @@
+return {
+    Name = "ViewData",
+    Aliases = { "ViewData" },
+    Description = "View Data",
+    Group = "Custom",
+    Args = {
+        {
+            Type = "userId",
+            Name = "userId",
+            Description = "UserId of the player to roll back"
+        },
+        {
+            Type = "string",
+            Name = "beforeDate",
+            Description = "UTC date, format: YYYY-MM-DD"
+        }
+    }
+}

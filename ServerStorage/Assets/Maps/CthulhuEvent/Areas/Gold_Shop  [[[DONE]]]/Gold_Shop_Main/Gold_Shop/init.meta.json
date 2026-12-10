@@ -1,0 +1,533 @@
+{
+    "className": "Model",
+    "properties": {
+        "LevelOfDetail": "StreamingMesh",
+        "ModelMeshCFrame": [
+            3037.219,
+            41.70936,
+            -545.90753,
+            -0.34202036,
+            0,
+            0.9396926,
+            0,
+            1,
+            0,
+            -0.9396926,
+            0,
+            -0.34202036
+        ],
+        "ModelMeshSize": [
+            27.314474,
+            33.711685,
+            27.309238
+        ],
+        "ModelStreamingMode": "PersistentPerPlayer",
+        "SlimHash": {
+            "SharedString": "MGYyY2Q3N2RkZTcxMDEyM2Q4MGNmZGI5YjM0OGE2MGU="
+        },
+        "SourceAssetId": 113997164628906,
+        "Tags": [
+            "PPR"
+        ],
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    37.217773,
+                    41.70935,
+                    -545.90845
+                ],
+                "orientation": [
+                    [
+                        -0.3420207,
+                        0,
+                        0.93969357
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        -0.93969357,
+                        0,
+                        -0.3420207
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "MeshPart",
+            "name": "shop text",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    28.28955,
+                    46.30786,
+                    -542.65857,
+                    -0.3420207,
+                    0,
+                    0.93969357,
+                    0,
+                    1,
+                    0,
+                    -0.93969357,
+                    0,
+                    -0.3420207
+                ],
+                "CastShadow": false,
+                "Color": {
+                    "Color3uint8": [
+                        177,
+                        161,
+                        114
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    6.761999,
+                    3.7048,
+                    0.60000044
+                ],
+                "Material": "Neon",
+                "MeshContent": "rbxassetid://100841944979572",
+                "RenderFidelity": "Precise",
+                "Size": [
+                    10.849761,
+                    5.9444246,
+                    0.9627126
+                ],
+                "UnscaledCofm": [
+                    0.16777286,
+                    0.29693756,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    2.8255966,
+                    20.423836,
+                    22.949427
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -2.102709,
+                    0,
+                    0
+                ],
+                "UnscaledVolume": 5.0000668,
+                "VertexCount": 2207
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            4.226631,
+                            0.6800537,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "457d715539e6701acae98edf00003ca1"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "1",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -3.4385605,
+                            0.6800537,
+                            0,
+                            -1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "2ac0f497d1258022cae98edf00002636"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Beam",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.1764706,
+                                                    0.09803922,
+                                                    0.023529412
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.1764706,
+                                                    0.09803922,
+                                                    0.023529412
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Tags": [
+                                    "HQMLobby"
+                                ],
+                                "TextureContent": "rbxassetid://1075864321",
+                                "TextureSpeed": 0,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Width0": 19,
+                                "Width1": 19
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "2ac0f497d1258022cae98edf00002636",
+                                "Rojo_Target_Attachment1": "457d715539e6701acae98edf00003ca1"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "tubes",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    37.21631,
+                    37.34204,
+                    -545.90765,
+                    -0.3420207,
+                    0,
+                    0.93969357,
+                    0,
+                    1,
+                    0,
+                    -0.93969357,
+                    0,
+                    -0.3420207
+                ],
+                "Color": {
+                    "Color3uint8": [
+                        255,
+                        240,
+                        162
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    25.00372,
+                    4.135458,
+                    3.8636951
+                ],
+                "Material": "ForceField",
+                "MeshContent": "rbxassetid://108703805950292",
+                "PhysicalConfigData": {
+                    "SharedString": "Q1NHUEhTCAAAAAMAKLUv/WCUAU0JAGQKAgAAADAAAABYAAAAGAAAACwArkACAACeB0jBrFUEwMhG97+eB0hBrFUEQMhG9z/QUlUKsclnKQLu12eiCuCqfbd2zW8dAAB/40O/Rne/MpM4yiXW6Gu3NMDMS7K0wD/KDFoOxR4pwkb3qNDKRne/7TUKwD9AqFqqGQxaDu01ClqqGVqqGQxaDlqqGcDBWaoZwcGeB0h/40PBxR4pwcHBwTKTOH/jQ0qo8b2AlWK9tgOgLBCpsgNgDAnhxVt46vxglPE2i+oZoRhnIy91YH9FPjREHKSgEO+kHeUVdHcJE/Yi7f5jmf0T9eX7id5wsbyIMPwcyid8I5IrjDn7FKYr6OGPDTZsXvByc8HZl2Z3ZxHucGHigOS/OWeuVPR7kov+O8dNULSmGg=="
+                },
+                "Size": [
+                    25.00372,
+                    4.221165,
+                    3.8636951
+                ],
+                "Transparency": -5,
+                "UnscaledVolInertiaDiags": [
+                    103.35369,
+                    7687.931,
+                    7680.583
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    0,
+                    0,
+                    8.2729675e-6
+                ],
+                "UnscaledVolume": 55.47332,
+                "VertexCount": 192
+            }
+        },
+        {
+            "className": "MeshPart",
+            "name": "Floorshop",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    37.225586,
+                    26.043213,
+                    -545.886,
+                    -0.3420207,
+                    0,
+                    0.93969357,
+                    0,
+                    1,
+                    0,
+                    -0.93969357,
+                    0,
+                    -0.3420207
+                ],
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    26.954014,
+                    2.379396,
+                    27.309235
+                ],
+                "MeshContent": "rbxassetid://98205161905034",
+                "PhysicalConfigData": {
+                    "SharedString": "Q1NHUEhTCAAAAAMAKLUv/WAMCUUkAIZnnEuQkJoOrxWbtFYRAOA3YMJuHMdmcmlyiqTmLnml2TGcG6nbuuQTi9mKevE3A5XHYt9y8HjkHRzQiwhDpKSFRGNyPtLG2NKLkDyWhwyQAIUAiAA2Bh67rCBS2t4uSXY7Zx86b3dhfNhRc9bL7A0PqJUGU0HTcwPZ0wgMTW8EF11RCbBGtQW+EetTJwPuVQLxeoI+cc50pMLiUw68YosFZPNwZXRQysUc6JKR2ZmNEIepEhOuZd2bDp3ieMIZk9XgmMWl/46ANf+iB2F8BPx4Cq9VziBBxJw7olRwOXNckOacQwImfqNOdVU77AJZSFNqgNlhv01j3NYTu6G3MRaarjKd4Ap6uyQAJx1marjof2+o4NT/f9DJ9cMZqh86zO9lNm1XtTdg3nJU8ZYZoYYKRn+ASwwuDfVjwGWrsVT4pClEmGSV+dyh2Nv4+uXDGenbemRBp9ffqNT4iKbLY2zA/jZ1sDOLkbF9uY29ququ2s0tOfoKEdVxSCFIbfShk5QL2u1obwnNfUmnnbRjYsPCjI0de3+6r+lHzT0canNodtjMO2BqFo8lZ5iTnGNrfIytWi22sYpnv0wH9lsE4F+GSK1+mRA8DfEFVhurfLR+Vi2pv+FqeSg5/6xxjzY+C/wLjgjPlrN+i0SeJifKIzE+A5511wF1Yfcu39pKp4S4SRT6NYkiHoIPibiJvG6lVM/WPwJeB1RD/9z+AZXLr4nEbj1E/FyZlVY6ha/TYKtpPYTzuTAZDq2U8tHYKysNuwbx5Zpb0qOxYybCXMNawyg6aedER3tMY27y//t/hWj6/+9LOm3uyM9XkGKOSzbY0QBZX4iBUKghrpGcJLUK7QYRoUARpDS1DRFNYohVkO1nW/PDvAT/zn9+7dML3JzxG8vLgQudwP2Mjc3Cua1WHy1wULP/bGuthnVwhDzvu8/J3b8CgJ/dXvi3o0zTAH1KoHv7BbE0T/wr/E9AGFn6B737pF9zi1PnoD3F45fw897pAvUFGYzJreCvYXs9wm/v3Or9un9LvoB65PPl5s7/kabGw73Dh8/dt2J28KAPzkz+mv5Spl2xmt0oZpVv1680lyFIwAi3OMDwoDmo3lx7pkfsjW+lcY5oLHqFWEHX28AaxlekbMEj7H+4cJXcj/qQ2xx+GPMuPV3+gfSfE317emr39P6/Qi/gr3634d6g5eibkIeAkzPfD+um/uR8onabNonZ4+qcQR3E7//HZzs263t5ds5rTdoWn7eEHEI4MkIjI4Le4TzyBuWloa5Yhz4XzdZ7RZrejip+kP403vnCvDoPvi3+dmF+SxSm3UkpPir/Q7lUt26HjjjM39rbnP5bujt33epztmyBXd7P7yl7Po+3q92df/P/1E+Qo2f2sB2ELWiPpa+yDwb0y2+b5eBWsa1ZbjGlgeaKnc0vcspDDdavWfNEjxrwWC6Yd9IYBoPfs2/EX7XzDD3f46hv8RetA86aV2sbPiStuAl3xX2eulu3ITj3qTtqD3fv9GcBarjJhfr0Pk8739XS+1tKey0lh/QCwN2/044+"
+                },
+                "Size": [
+                    26.954014,
+                    2.379396,
+                    27.309235
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.19242845,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    35359.086,
+                    81112.375,
+                    46362.402
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    9.14312e-6,
+                    0,
+                    0.005718675
+                ],
+                "UnscaledVolume": 849.70123,
+                "VertexCount": 328
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "interest2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://129021391535939",
+                        "MetalnessMapContent": "rbxassetid://122037193168745",
+                        "NormalMapContent": "rbxassetid://124274212267843",
+                        "RoughnessMapContent": "rbxassetid://84739716223897",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://74415268584996"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Gold shop",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    37.216064,
+                    42.80829,
+                    -545.90765,
+                    -0.3420207,
+                    0,
+                    0.93969357,
+                    0,
+                    1,
+                    0,
+                    -0.93969357,
+                    0,
+                    -0.3420207
+                ],
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    27.31447,
+                    31.51382,
+                    15.124259
+                ],
+                "MeshContent": "rbxassetid://85292851137710",
+                "PhysicalConfigData": {
+                    "SharedString": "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"
+                },
+                "RenderFidelity": "Precise",
+                "Size": [
+                    27.31447,
+                    31.51382,
+                    15.124259
+                ],
+                "UnscaledCofm": [
+                    0,
+                    -3.2309034,
+                    0
+                ],
+                "UnscaledVolInertiaDiags": [
+                    49186.15,
+                    84485.85,
+                    106749.35
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -0.0007184244,
+                    0.00002532836,
+                    -0.0031516398
+                ],
+                "UnscaledVolume": 1352.1212,
+                "VertexCount": 4302
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Attachmentlight",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            -10,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "PointLight",
+                            "name": "PointLight",
+                            "properties": {
+                                "Color": [
+                                    1,
+                                    0.7843138,
+                                    0.23529413
+                                ],
+                                "Enabled": false,
+                                "Range": 18,
+                                "Tags": [
+                                    "HQMLobby"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Attachmentlight",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -9,
+                            -3.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "PointLight",
+                            "name": "PointLight",
+                            "properties": {
+                                "Brightness": 3,
+                                "Color": [
+                                    1,
+                                    0.75294125,
+                                    0.4666667
+                                ],
+                                "Range": 12
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "interest2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://129021391535939",
+                        "MetalnessMapContent": "rbxassetid://122037193168745",
+                        "NormalMapContent": "rbxassetid://124274212267843",
+                        "RoughnessMapContent": "rbxassetid://84739716223897",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://74415268584996"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Part",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    40.560547,
+                    36.09851,
+                    -547.391,
+                    0.3420207,
+                    0,
+                    -0.93969357,
+                    0,
+                    1,
+                    0,
+                    0.93969357,
+                    0,
+                    0.3420207
+                ],
+                "Color": {
+                    "Color3uint8": [
+                        60,
+                        60,
+                        61
+                    ]
+                },
+                "Material": "Brick",
+                "MaterialVariant": "bricks1",
+                "Size": [
+                    10.5,
+                    13.581274,
+                    0.10558322
+                ],
+                "TopSurface": "Smooth"
+            }
+        }
+    ]
+}

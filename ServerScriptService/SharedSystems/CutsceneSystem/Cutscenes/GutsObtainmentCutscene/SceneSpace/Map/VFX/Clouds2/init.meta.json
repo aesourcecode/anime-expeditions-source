@@ -1,0 +1,1234 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            -538.0625,
+            593.3039,
+            -452.0213,
+            1.0004398,
+            2.5771092e-6,
+            0.00032995755,
+            2.5771092e-6,
+            1.0004398,
+            -4.2959623e-6,
+            0.00032995755,
+            -4.296178e-6,
+            1.0004398
+        ],
+        "Scale": 2.51483,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    4.01416,
+                    673.61597,
+                    -282.42853
+                ],
+                "orientation": [
+                    [
+                        0.6908622,
+                        -0.0019349878,
+                        -0.72298396
+                    ],
+                    [
+                        -0.007873914,
+                        -0.9999573,
+                        -0.0048478046
+                    ],
+                    [
+                        -0.7229436,
+                        0.009041878,
+                        -0.69084793
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "Part",
+            "name": "Star",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    4.0078125,
+                    877.18604,
+                    -284.65338,
+                    -0.99974215,
+                    -0.0019350632,
+                    0.022714645,
+                    0.0021398494,
+                    -0.99995923,
+                    0.0089955265,
+                    0.022693574,
+                    0.009041799,
+                    0.9997029
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "EnableFluidForces": false,
+                "Size": [
+                    7.5697694,
+                    7.5697694,
+                    7.5697694
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            4.5636644,
+                            -0.041870747,
+                            -700.03467,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            -0.7071067,
+                            0,
+                            -0.7071067,
+                            -0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "420acfd24f190149cae98edf00002417"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 946.2212,
+                                "CurveSize1": -946.2212,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": -0.05,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Width0": 404.69363,
+                                "Width1": 404.69363,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "420acfd24f190149cae98edf00002417",
+                                "Rojo_Target_Attachment1": "19ed88d513aeeb0ccae98edf0000246a"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            4.507507,
+                            -0.040631983,
+                            700.404,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            -0.70710665,
+                            0,
+                            0.70710665,
+                            0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "4c6e598f0d6310e0cae98edf00002362"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 946.2212,
+                                "CurveSize1": -946.2212,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": -0.05,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Width0": 404.69363,
+                                "Width1": 404.69363,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "4c6e598f0d6310e0cae98edf00002362",
+                                "Rojo_Target_Attachment1": "6d03cce138500423cae98edf00000d5c"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            4.5669675,
+                            -0.05037705,
+                            700.40326,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            0.70710665,
+                            0,
+                            0.70710665,
+                            -0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "19ed88d513aeeb0ccae98edf0000246a"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            4.4942927,
+                            -0.041623004,
+                            -700.03467,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            0.7071067,
+                            0,
+                            -0.7071067,
+                            0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "6d03cce138500423cae98edf00000d5c"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Star",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    4.343689,
+                    868.4531,
+                    -284.74286,
+                    -0.99621856,
+                    -0.0019346179,
+                    0.086871445,
+                    0.002712687,
+                    -0.99995923,
+                    0.008839665,
+                    0.0868479,
+                    0.009041895,
+                    0.9961818
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "EnableFluidForces": false,
+                "Size": [
+                    9.909083,
+                    9.909083,
+                    9.909083
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.9783144,
+                            -0.06594526,
+                            916.85114,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            0.70710665,
+                            0,
+                            0.70710665,
+                            -0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "6b823729f38f68abcae98edf00001a5d"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.8831825,
+                            -0.054485913,
+                            -916.3691,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            0.7071067,
+                            0,
+                            -0.7071067,
+                            0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "69208e17ebc12400cae98edf00003b4d"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.973991,
+                            -0.054810233,
+                            -916.3691,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            -0.7071067,
+                            0,
+                            -0.7071067,
+                            -0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "6c6696646e338399cae98edf00003408"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 1238.6354,
+                                "CurveSize1": -1238.6354,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": 0.07,
+                                "Width0": 529.75757,
+                                "Width1": 529.75757,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "6c6696646e338399cae98edf00003408",
+                                "Rojo_Target_Attachment1": "6b823729f38f68abcae98edf00001a5d"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.90048,
+                            -0.053188622,
+                            916.8522,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            -0.70710665,
+                            0,
+                            0.70710665,
+                            0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "445637b1ea661f63cae98edf0000000d"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 1238.6354,
+                                "CurveSize1": -1238.6354,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": 0.07,
+                                "Width0": 529.75757,
+                                "Width1": 529.75757,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "445637b1ea661f63cae98edf0000000d",
+                                "Rojo_Target_Attachment1": "69208e17ebc12400cae98edf00003b4d"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Star",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    4.0857544,
+                    711.3268,
+                    -282.7721,
+                    -0.722985,
+                    -0.001934965,
+                    -0.6908626,
+                    -0.0048477557,
+                    -0.9999591,
+                    0.007873806,
+                    -0.69084996,
+                    0.009041775,
+                    0.72294307
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "EnableFluidForces": false,
+                "Size": [
+                    8.486116,
+                    8.486116,
+                    8.486116
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.038343,
+                            -0.04666161,
+                            -784.7762,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            0.7071067,
+                            0,
+                            -0.7071067,
+                            0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "25a48aee6dbecb77cae98edf0000337f"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.053157,
+                            -0.04555061,
+                            785.19006,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            -0.70710665,
+                            0,
+                            0.70710665,
+                            0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "2b08844130398aa1cae98edf00003cb9"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 1060.7646,
+                                "CurveSize1": -1060.7646,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": -0.03,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Width0": 453.68323,
+                                "Width1": 453.68323,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "2b08844130398aa1cae98edf00003cb9",
+                                "Rojo_Target_Attachment1": "25a48aee6dbecb77cae98edf0000337f"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.116112,
+                            -0.046939354,
+                            -784.7762,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            -0.7071067,
+                            0,
+                            -0.7071067,
+                            -0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "6f6d0c48d349aa20cae98edf000022b8"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 1060.7646,
+                                "CurveSize1": -1060.7646,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": -0.03,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Width0": 453.68323,
+                                "Width1": 453.68323,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "6f6d0c48d349aa20cae98edf000022b8",
+                                "Rojo_Target_Attachment1": "5be2eec2d57429cbcae98edf000022d6"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.1198144,
+                            -0.056475356,
+                            785.18933,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            0.70710665,
+                            0,
+                            0.70710665,
+                            -0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "5be2eec2d57429cbcae98edf000022d6"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Star",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    3.9906616,
+                    868.45544,
+                    -284.57416,
+                    -0.690862,
+                    -0.0019347183,
+                    0.72298586,
+                    0.0078735445,
+                    -0.99995923,
+                    0.0048478353,
+                    0.7229438,
+                    0.0090416465,
+                    0.6908494
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "EnableFluidForces": false,
+                "Size": [
+                    9.909083,
+                    9.909083,
+                    9.909083
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.973991,
+                            -0.054810233,
+                            -916.3691,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            -0.7071067,
+                            0,
+                            -0.7071067,
+                            -0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "4e0266993ab58080cae98edf00003b89"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 1238.6354,
+                                "CurveSize1": -1238.6354,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": -0.05,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Width0": 529.75757,
+                                "Width1": 529.75757,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "4e0266993ab58080cae98edf00003b89",
+                                "Rojo_Target_Attachment1": "55112b0480f034c7cae98edf00002273"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.90048,
+                            -0.053188622,
+                            916.8522,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            -0.70710665,
+                            0,
+                            0.70710665,
+                            0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "5c49ef3c3b80d248cae98edf00003145"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 1238.6354,
+                                "CurveSize1": -1238.6354,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": -0.05,
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Width0": 529.75757,
+                                "Width1": 529.75757,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "5c49ef3c3b80d248cae98edf00003145",
+                                "Rojo_Target_Attachment1": "713492cc616e708acae98edf000035b4"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.9783144,
+                            -0.06594526,
+                            916.85114,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            0.70710665,
+                            0,
+                            0.70710665,
+                            -0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "55112b0480f034c7cae98edf00002273"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.8831825,
+                            -0.054485913,
+                            -916.3691,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            0.7071067,
+                            0,
+                            -0.7071067,
+                            0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "713492cc616e708acae98edf000035b4"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Star",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    4.0876465,
+                    711.32666,
+                    -282.77185,
+                    -0.08687115,
+                    -0.0019348905,
+                    -0.99621856,
+                    -0.008839573,
+                    -0.9999591,
+                    0.0027129503,
+                    -0.99618196,
+                    0.009041825,
+                    0.08684772
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "EnableFluidForces": false,
+                "Size": [
+                    8.486116,
+                    8.486116,
+                    8.486116
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.116112,
+                            -0.046939354,
+                            -784.7762,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            -0.7071067,
+                            0,
+                            -0.7071067,
+                            -0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "0621e5e1ebd6b1e5cae98edf0000064b"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 1060.7646,
+                                "CurveSize1": -1060.7646,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": -0.05,
+                                "Width0": 453.68323,
+                                "Width1": 453.68323,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "0621e5e1ebd6b1e5cae98edf0000064b",
+                                "Rojo_Target_Attachment1": "4eb4dce35ec3b131cae98edf00000fb9"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.053157,
+                            -0.04555061,
+                            785.19006,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            -0.70710665,
+                            0,
+                            0.70710665,
+                            0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "2476f4879daa2f87cae98edf00003d0a"
+                    },
+                    "children": [
+                        {
+                            "className": "Beam",
+                            "name": "Texture",
+                            "properties": {
+                                "Brightness": 4.815,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.5764706,
+                                                    0.54901963,
+                                                    0.5411765
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "CurveSize0": 1060.7646,
+                                "CurveSize1": -1060.7646,
+                                "Enabled": false,
+                                "Segments": 200,
+                                "TextureContent": "rbxassetid://70894973270217",
+                                "TextureLength": 2,
+                                "TextureSpeed": -0.05,
+                                "Width0": 453.68323,
+                                "Width1": 453.68323,
+                                "ZOffset": -5
+                            },
+                            "attributes": {
+                                "Rojo_Target_Attachment0": "2476f4879daa2f87cae98edf00003d0a",
+                                "Rojo_Target_Attachment1": "3ead7136a0e4a5ffcae98edf00001d5d"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.038343,
+                            -0.04666161,
+                            -784.7762,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0.7071068,
+                            0.7071067,
+                            0,
+                            -0.7071067,
+                            0.7071068
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "3ead7136a0e4a5ffcae98edf00001d5d"
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Beam1",
+                    "properties": {
+                        "CFrame": [
+                            5.1198144,
+                            -0.056475356,
+                            785.18933,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0.707107,
+                            0.70710665,
+                            0,
+                            0.70710665,
+                            -0.707107
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Id": "4eb4dce35ec3b131cae98edf00000fb9"
+                    }
+                }
+            ]
+        }
+    ]
+}

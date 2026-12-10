@@ -1,0 +1,2779 @@
+{
+    "className": "MaterialService",
+    "properties": {
+        "AsphaltName": "Floor tiles1",
+        "CobblestoneName": "Cobblestone1",
+        "GlacierName": "grass stylized red",
+        "GrassName": "grass stylized",
+        "GroundName": "Dirt",
+        "LeafyGrassName": "Branches",
+        "LimestoneName": "grass stylized green",
+        "MudName": "grass stylized purple",
+        "RockName": "Rock1",
+        "SaltName": "Floor tiles2",
+        "SandName": "grass stylized blue",
+        "SandstoneName": "Rock2",
+        "SlateName": "Floor tiles1 marble",
+        "SnowName": "grass stylized yellow",
+        "Use2022MaterialsXml": true,
+        "WoodName": "WoodLobby",
+        "WoodPlanksName": "Woodguild"
+    },
+    "children": [
+        {
+            "className": "Folder",
+            "name": "FullMetalAlchemist",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "Moss",
+                    "properties": {
+                        "BaseMaterial": "Grass",
+                        "ColorMapContent": "rbxassetid://16102976891",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://13280829022",
+                        "NormalMapContent": "rbxassetid://16102976952",
+                        "RoughnessMapContent": "rbxassetid://16102977058",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://121265283936753"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Ground10Textures",
+                    "properties": {
+                        "BaseMaterial": "Ground",
+                        "ColorMapContent": "rbxassetid://119104965462221",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://81561482873318",
+                        "RoughnessMapContent": "rbxassetid://14957127786",
+                        "StudsPerTile": 7,
+                        "TexturePackContent": "rbxassetid://78990360586388"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Tile",
+                    "properties": {
+                        "AlphaMode": "Overlay",
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://121238505651080",
+                        "NormalMapContent": "rbxassetid://120003914812759",
+                        "RoughnessMapContent": "rbxassetid://89434722000367",
+                        "StudsPerTile": 12,
+                        "TexturePackContent": "rbxassetid://125115138920883"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Destroy",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://128531740444220",
+                        "MetalnessMapContent": "rbxassetid://139860189258125",
+                        "RoughnessMapContent": "rbxassetid://88864248798664",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://95833394122287"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "T_Ground4",
+                    "properties": {
+                        "AlphaMode": "TintMask",
+                        "BaseMaterial": "Ground",
+                        "ColorMapContent": "rbxassetid://119657246676189",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://139503734704571",
+                        "RoughnessMapContent": "rbxassetid://14957127786",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://133980759213676"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Water",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://98575377106912",
+                        "NormalMapContent": "rbxassetid://72310192895808",
+                        "RoughnessMapContent": "rbxassetid://5825490604",
+                        "StudsPerTile": 35,
+                        "TexturePackContent": "rbxassetid://136815757058360"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "SoulFurnace",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "Ground1",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://74387251244626",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://95325908027089",
+                        "NormalMapContent": "rbxassetid://113723262618105",
+                        "RoughnessMapContent": "rbxassetid://95325908027089",
+                        "StudsPerTile": 43,
+                        "TexturePackContent": "rbxassetid://113248014364942"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Brick1",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://96556822829407",
+                        "NormalMapContent": "rbxassetid://111384729394258",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://79446158358300"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MaterialVariant",
+            "name": "HuecoMundo_Wet_Mud",
+            "properties": {
+                "ColorMapContent": "rbxassetid://77295185643629",
+                "CustomPhysicalProperties": {
+                    "PhysicalProperties": {
+                        "density": 0.0001,
+                        "friction": 0,
+                        "elasticity": 0,
+                        "frictionWeight": 0,
+                        "elasticityWeight": 0,
+                        "acousticAbsorption": 0
+                    }
+                },
+                "MaterialPattern": "Organic",
+                "NormalMapContent": "rbxassetid://109814344824818",
+                "RoughnessMapContent": "rbxassetid://97803616265826",
+                "StudsPerTile": 30,
+                "TexturePackContent": "rbxassetid://75177706884832"
+            }
+        },
+        {
+            "className": "MaterialVariant",
+            "name": "GridTexture",
+            "properties": {
+                "ColorMapContent": "rbxassetid://10531596700",
+                "TexturePackContent": "rbxassetid://100263683698362"
+            }
+        },
+        {
+            "className": "MaterialVariant",
+            "name": "HuecoMundo_Sand",
+            "properties": {
+                "ColorMapContent": "rbxassetid://128442547529970",
+                "MaterialPattern": "Organic",
+                "MetalnessMapContent": "rbxassetid://120664375846729",
+                "NormalMapContent": "rbxassetid://78537660362298",
+                "RoughnessMapContent": "rbxassetid://134916257340859",
+                "StudsPerTile": 70,
+                "TexturePackContent": "rbxassetid://126622500794184"
+            }
+        },
+        {
+            "className": "Folder",
+            "name": "HillOfSwords",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "Dress2",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://140345038642964",
+                        "MetalnessMapContent": "rbxassetid://83963718934529",
+                        "NormalMapContent": "rbxassetid://133150571588520",
+                        "RoughnessMapContent": "rbxassetid://125705836095569",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://139393488302403"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "castle",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://15201495005",
+                        "NormalMapContent": "rbxassetid://15221725069",
+                        "RoughnessMapContent": "rbxassetid://9886845408",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://129459946677780"
+                    }
+                },
+                {
+                    "className": "Folder",
+                    "name": "Myron",
+                    "children": [
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Snow2",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://91821773360049",
+                                "MaterialPattern": "Organic",
+                                "MetalnessMapContent": "rbxassetid://127616457721412",
+                                "NormalMapContent": "rbxassetid://79446790158453",
+                                "RoughnessMapContent": "rbxassetid://76912915074029",
+                                "TexturePackContent": "rbxassetid://117229453875024"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "GroundTest",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://89038577479704",
+                                "MaterialPattern": "Organic",
+                                "MetalnessMapContent": "rbxassetid://91260661430926",
+                                "NormalMapContent": "rbxassetid://95584118001892",
+                                "RoughnessMapContent": "rbxassetid://99681724550633",
+                                "StudsPerTile": 22,
+                                "TexturePackContent": "rbxassetid://116120589347784"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "WaterMaterial3",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://92553144659655",
+                                "EmissiveMaskContent": "rbxassetid://102776333527425",
+                                "EmissiveStrength": 4,
+                                "MaterialPattern": "Organic",
+                                "MetalnessMapContent": "rbxassetid://107895020024024",
+                                "NormalMapContent": "rbxassetid://75071615057036",
+                                "StudsPerTile": 200,
+                                "TexturePackContent": "rbxassetid://137929401400195"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Ground",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://108860058542622",
+                                "MaterialPattern": "Organic",
+                                "MetalnessMapContent": "rbxassetid://103407958156909",
+                                "NormalMapContent": "rbxassetid://77473072726930",
+                                "RoughnessMapContent": "rbxassetid://137403968514705",
+                                "StudsPerTile": 25,
+                                "TexturePackContent": "rbxassetid://138794102028659"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Snow",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://91821773360049",
+                                "MaterialPattern": "Organic",
+                                "MetalnessMapContent": "rbxassetid://127616457721412",
+                                "NormalMapContent": "rbxassetid://79446790158453",
+                                "RoughnessMapContent": "rbxassetid://76912915074029",
+                                "StudsPerTile": 65,
+                                "TexturePackContent": "rbxassetid://117229453875024"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "GroundNEW",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://85104134776418",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://120120937056817",
+                                "RoughnessMapContent": "rbxassetid://73459580004287",
+                                "StudsPerTile": 15.92,
+                                "TexturePackContent": "rbxassetid://114875910268404"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "Misc",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "MaterialVariant2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://104216125833945",
+                        "NormalMapContent": "rbxassetid://99754417497425",
+                        "RoughnessMapContent": "rbxassetid://98978217917969",
+                        "TexturePackContent": "rbxassetid://113801343713533"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://117630608497420",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://135509088660389",
+                        "RoughnessMapContent": "rbxassetid://79984018075408",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://70375516458366"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Water",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://98575377106912",
+                        "NormalMapContent": "rbxassetid://72310192895808",
+                        "RoughnessMapContent": "rbxassetid://5825490604",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://136815757058360"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Brick  - Material Pack",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://15201495005",
+                        "NormalMapContent": "rbxassetid://15221725069",
+                        "RoughnessMapContent": "rbxassetid://9886845408",
+                        "StudsPerTile": 10.946,
+                        "TexturePackContent": "rbxassetid://129459946677780"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "MaterialVariant",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://132593929174460",
+                        "TexturePackContent": "rbxassetid://117273119561997"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "MaterialVariant3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://96775305594364",
+                        "NormalMapContent": "rbxassetid://72577865473454",
+                        "RoughnessMapContent": "rbxassetid://90378228544887",
+                        "TexturePackContent": "rbxassetid://131565133390350"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GroundTest",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://72804080643503",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                        "NormalMapContent": "rbxassetid://95584118001892",
+                        "RoughnessMapContent": "rbxassetid://99681724550633",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://75950256891512"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "TestFloorVariation",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://120406176443802",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 5.274,
+                        "TexturePackContent": "rbxassetid://116409462279000"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://120406176443802",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://116409462279000"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Cracked Concrete",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://120808608434029",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://94514217028433",
+                        "RoughnessMapContent": "rbxassetid://82461002302354",
+                        "SourceAssetId": 121706156595961,
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://107062552292783"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Wood12",
+                    "properties": {
+                        "BaseMaterial": "Wood",
+                        "ColorMapContent": "rbxassetid://8444119366",
+                        "NormalMapContent": "rbxassetid://8444119954",
+                        "RoughnessMapContent": "rbxassetid://8444120335",
+                        "TexturePackContent": "rbxassetid://140521526607708"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://121031950139546",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://132135612870781",
+                        "RoughnessMapContent": "rbxassetid://96532613162600",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://73893513452182"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "TiledConcrete",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://127440450437696",
+                        "MetalnessMapContent": "rbxassetid://83633027804253",
+                        "NormalMapContent": "rbxassetid://111841897586718",
+                        "RoughnessMapContent": "rbxassetid://119422436168990",
+                        "SourceAssetId": 121706156595961,
+                        "StudsPerTile": 45,
+                        "TexturePackContent": "rbxassetid://100240444702831"
+                    }
+                },
+                {
+                    "className": "Folder",
+                    "name": "Folder",
+                    "children": [
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Sand5",
+                            "properties": {
+                                "BaseMaterial": "Sand",
+                                "ColorMapContent": "rbxassetid://84116686750872",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://92862857396984",
+                                "RoughnessMapContent": "rbxassetid://92338606919121",
+                                "StudsPerTile": 25,
+                                "TexturePackContent": "rbxassetid://100777446335473"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Sand3",
+                            "properties": {
+                                "BaseMaterial": "Sand",
+                                "ColorMapContent": "rbxassetid://96551109560159",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://104864870532901",
+                                "RoughnessMapContent": "rbxassetid://108857651405961",
+                                "StudsPerTile": 25,
+                                "TexturePackContent": "rbxassetid://137204668658896"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Grass",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://101576873389497",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://118972470020770",
+                                "RoughnessMapContent": "rbxassetid://80121590919353",
+                                "StudsPerTile": 15,
+                                "TexturePackContent": "rbxassetid://74183706007266"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Sand4",
+                            "properties": {
+                                "BaseMaterial": "Sand",
+                                "ColorMapContent": "rbxassetid://140465964133901",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://121408651461633",
+                                "RoughnessMapContent": "rbxassetid://89388395569174",
+                                "StudsPerTile": 25,
+                                "TexturePackContent": "rbxassetid://124313977469290"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Sand4",
+                            "properties": {
+                                "BaseMaterial": "Sand",
+                                "ColorMapContent": "rbxassetid://14882674758",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://14882675915",
+                                "RoughnessMapContent": "rbxassetid://8978779932",
+                                "StudsPerTile": 20,
+                                "TexturePackContent": "rbxassetid://128079938778305"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "Grass3",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://86775583685569",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://76692654319979",
+                                "RoughnessMapContent": "rbxassetid://126759355282999",
+                                "StudsPerTile": 25,
+                                "TexturePackContent": "rbxassetid://139826755132041"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "IslandRock",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://133814030470180",
+                                "MaterialPattern": "Organic",
+                                "MetalnessMapContent": "rbxassetid://114548423098549",
+                                "NormalMapContent": "rbxassetid://92400799187411",
+                                "RoughnessMapContent": "rbxassetid://136051041354479",
+                                "StudsPerTile": 45,
+                                "TexturePackContent": "rbxassetid://71285031835087"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "grass4variant2",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://99237477440386",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://134078026057883",
+                                "RoughnessMapContent": "rbxassetid://140253264786966",
+                                "StudsPerTile": 25,
+                                "TexturePackContent": "rbxassetid://95476932550417"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "grass4",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://99237477440386",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://134078026057883",
+                                "RoughnessMapContent": "rbxassetid://140253264786966",
+                                "StudsPerTile": 25,
+                                "TexturePackContent": "rbxassetid://95476932550417"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "bark",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://118992930587651",
+                                "MaterialPattern": "Organic",
+                                "StudsPerTile": 12,
+                                "TexturePackContent": "rbxassetid://85313843622581"
+                            }
+                        },
+                        {
+                            "className": "MaterialVariant",
+                            "name": "grass2",
+                            "properties": {
+                                "ColorMapContent": "rbxassetid://90831687519943",
+                                "MaterialPattern": "Organic",
+                                "NormalMapContent": "rbxassetid://131845407025856",
+                                "RoughnessMapContent": "rbxassetid://140253264786966",
+                                "StudsPerTile": 25,
+                                "TexturePackContent": "rbxassetid://134172516458122"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "SchoolGrounds",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "Bark",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://10024132565",
+                        "TexturePackContent": "rbxassetid://117336254448907"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://81922399295994",
+                        "NormalMapContent": "rbxassetid://127366076707610",
+                        "RoughnessMapContent": "rbxassetid://122662039484194",
+                        "TexturePackContent": "rbxassetid://102877869395313"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "ground3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://77286873126139",
+                        "NormalMapContent": "rbxassetid://14872479805",
+                        "RoughnessMapContent": "rbxassetid://135041124505399",
+                        "TexturePackContent": "rbxassetid://110642787152703"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://91933299623734",
+                        "NormalMapContent": "rbxassetid://97192024681671",
+                        "RoughnessMapContent": "rbxassetid://131665878090314",
+                        "TexturePackContent": "rbxassetid://87083410753719"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Water",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://98575377106912",
+                        "NormalMapContent": "rbxassetid://72310192895808",
+                        "RoughnessMapContent": "rbxassetid://5825490604",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://136815757058360"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Barren2",
+                    "properties": {
+                        "BaseMaterial": "Rock",
+                        "ColorMapContent": "rbxassetid://131520621480263",
+                        "NormalMapContent": "rbxassetid://124478521261460",
+                        "RoughnessMapContent": "rbxassetid://106582595594012",
+                        "StudsPerTile": 85,
+                        "TexturePackContent": "rbxassetid://116485178940974"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Dress2",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://140345038642964",
+                        "MetalnessMapContent": "rbxassetid://83963718934529",
+                        "NormalMapContent": "rbxassetid://133150571588520",
+                        "RoughnessMapContent": "rbxassetid://125705836095569",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://139393488302403"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "MaterialVariant",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://139100083346011",
+                        "NormalMapContent": "rbxassetid://118107316284024",
+                        "RoughnessMapContent": "rbxassetid://132178011541977",
+                        "TexturePackContent": "rbxassetid://96418319062760"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "castle",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://15201495005",
+                        "NormalMapContent": "rbxassetid://15221725069",
+                        "RoughnessMapContent": "rbxassetid://9886845408",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://129459946677780"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "water1",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://81078573153218",
+                        "StudsPerTile": 18,
+                        "TexturePackContent": "rbxassetid://91360377981103"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "water2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://126826374745687",
+                        "MetalnessMapContent": "rbxassetid://13563665369",
+                        "NormalMapContent": "rbxassetid://118976361281339",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://87422881788949"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Cobblestone",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://106570018546493",
+                        "NormalMapContent": "rbxassetid://78625878239494",
+                        "RoughnessMapContent": "rbxassetid://87478163120618",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://86315834206816"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://106240959488101",
+                        "NormalMapContent": "rbxassetid://109996127968421",
+                        "RoughnessMapContent": "rbxassetid://135816146597015",
+                        "TexturePackContent": "rbxassetid://128269532098143"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "water3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://85658904323014",
+                        "MetalnessMapContent": "rbxassetid://13563665369",
+                        "NormalMapContent": "rbxassetid://118976361281339",
+                        "RoughnessMapContent": "rbxassetid://12913813590",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://128498167632068"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://102658697206781",
+                        "NormalMapContent": "rbxassetid://115912013724350",
+                        "RoughnessMapContent": "rbxassetid://87332719145726",
+                        "TexturePackContent": "rbxassetid://93289475831007"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "floor2",
+                    "properties": {
+                        "BaseMaterial": "Cobblestone",
+                        "ColorMapContent": "rbxassetid://100018437428287",
+                        "NormalMapContent": "rbxassetid://71493028996470",
+                        "RoughnessMapContent": "rbxassetid://79509601520272",
+                        "StudsPerTile": 11.144,
+                        "TexturePackContent": "rbxassetid://110450919085740"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Barren Ground Rock",
+                    "properties": {
+                        "BaseMaterial": "Rock",
+                        "ColorMapContent": "rbxassetid://11264809993",
+                        "NormalMapContent": "rbxassetid://11264811356",
+                        "RoughnessMapContent": "rbxassetid://11264811438",
+                        "TexturePackContent": "rbxassetid://133854239598279"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Ground3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://77286873126139",
+                        "NormalMapContent": "rbxassetid://121143363275503",
+                        "RoughnessMapContent": "rbxassetid://135041124505399",
+                        "StudsPerTile": 12,
+                        "TexturePackContent": "rbxassetid://104979281514450"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Leaves",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "ColorMapContent": "rbxassetid://95556844505285",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://87912232393201",
+                        "NormalMapContent": "rbxassetid://76187853969293",
+                        "RoughnessMapContent": "rbxassetid://96227401006748",
+                        "StudsPerTile": 60,
+                        "TexturePackContent": "rbxassetid://111792133836288"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodPlanks",
+                    "properties": {
+                        "BaseMaterial": "WoodPlanks",
+                        "ColorMapContent": "rbxassetid://16154036218",
+                        "NormalMapContent": "rbxassetid://16154039064",
+                        "RoughnessMapContent": "rbxassetid://16154040071",
+                        "StudsPerTile": 16,
+                        "TexturePackContent": "rbxassetid://119256157476067"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodPlanks",
+                    "properties": {
+                        "BaseMaterial": "WoodPlanks",
+                        "ColorMapContent": "rbxassetid://16154036218",
+                        "NormalMapContent": "rbxassetid://16154039064",
+                        "RoughnessMapContent": "rbxassetid://16154040071",
+                        "StudsPerTile": 8,
+                        "TexturePackContent": "rbxassetid://119256157476067"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark5",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://123862215757828",
+                        "NormalMapContent": "rbxassetid://85169542820712",
+                        "RoughnessMapContent": "rbxassetid://98692491024099",
+                        "TexturePackContent": "rbxassetid://94750126022064"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GroundTest",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://72804080643503",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                        "NormalMapContent": "rbxassetid://95584118001892",
+                        "RoughnessMapContent": "rbxassetid://99681724550633",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://75950256891512"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Snowforbros",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://130118307660738",
+                        "MetalnessMapContent": "rbxassetid://77206132748459",
+                        "NormalMapContent": "rbxassetid://107120460745077",
+                        "RoughnessMapContent": "rbxassetid://136028953433159",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://77675211904297"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Lily Pads",
+                    "properties": {
+                        "BaseMaterial": "Ground",
+                        "ColorMapContent": "rbxassetid://12913812652",
+                        "NormalMapContent": "rbxassetid://12913814990",
+                        "RoughnessMapContent": "rbxassetid://12913813590",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://98099771099236"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GroundTiles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://134360013829414",
+                        "NormalMapContent": "rbxassetid://137380522144968",
+                        "RoughnessMapContent": "rbxassetid://105208031664013",
+                        "StudsPerTile": 19,
+                        "TexturePackContent": "rbxassetid://83340424212824"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "floor",
+                    "properties": {
+                        "BaseMaterial": "Cobblestone",
+                        "ColorMapContent": "rbxassetid://108291257323188",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://93882669839002",
+                        "RoughnessMapContent": "rbxassetid://88640071191871",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://72260822837308"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Mud",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://89038577479704",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                        "NormalMapContent": "rbxassetid://95584118001892",
+                        "RoughnessMapContent": "rbxassetid://117905447175564",
+                        "StudsPerTile": 35,
+                        "TexturePackContent": "rbxassetid://113660036531479"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Snow grass",
+                    "properties": {
+                        "BaseMaterial": "Grass",
+                        "ColorMapContent": "rbxassetid://127776021272804",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://18742247459",
+                        "NormalMapContent": "rbxassetid://105122650826045",
+                        "RoughnessMapContent": "rbxassetid://18816980167",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://139912617058726"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "WestCity",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "MaterialVariant",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://72747933031340",
+                        "RoughnessMapContent": "rbxassetid://118358067116214",
+                        "StudsPerTile": 100,
+                        "TexturePackContent": "rbxassetid://136259725250072"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "sand",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://101936178085672",
+                        "MetalnessMapContent": "rbxassetid://73014052515141",
+                        "NormalMapContent": "rbxassetid://132491805801664",
+                        "RoughnessMapContent": "rbxassetid://96440019048345",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://101222328374446"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor1",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://16694645273",
+                        "MetalnessMapContent": "rbxassetid://16694643002",
+                        "NormalMapContent": "rbxassetid://16694642728",
+                        "RoughnessMapContent": "rbxassetid://16694640401",
+                        "StudsPerTile": 3.384,
+                        "TexturePackContent": "rbxassetid://74113508139070"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "water4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://126826374745687",
+                        "MetalnessMapContent": "rbxassetid://13563665369",
+                        "NormalMapContent": "rbxassetid://118976361281339",
+                        "RoughnessMapContent": "rbxassetid://12913813590",
+                        "StudsPerTile": 70,
+                        "TexturePackContent": "rbxassetid://98681651372677"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "squaretiles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://77373704553066",
+                        "NormalMapContent": "rbxassetid://70844516925557",
+                        "RoughnessMapContent": "rbxassetid://75749325393869",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://93577728411417"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "StyleConcrete3",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://136244246410651",
+                        "NormalMapContent": "rbxassetid://115501726804617",
+                        "RoughnessMapContent": "rbxassetid://131109754600514",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://79499370147948"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "road",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://88025572044851",
+                        "MetalnessMapContent": "rbxassetid://72062234781091",
+                        "NormalMapContent": "rbxassetid://112451530413382",
+                        "RoughnessMapContent": "rbxassetid://136309886577301",
+                        "TexturePackContent": "rbxassetid://136704228053650"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "tiles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://131854399867255",
+                        "MetalnessMapContent": "rbxassetid://90514582094471",
+                        "NormalMapContent": "rbxassetid://76511196010176",
+                        "RoughnessMapContent": "rbxassetid://104588950733371",
+                        "StudsPerTile": 12.538,
+                        "TexturePackContent": "rbxassetid://119739761747442"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Concrete wall",
+                    "properties": {
+                        "BaseMaterial": "Slate",
+                        "ColorMapContent": "rbxassetid://16742033847",
+                        "NormalMapContent": "rbxassetid://16742032379",
+                        "RoughnessMapContent": "rbxassetid://16742031172",
+                        "TexturePackContent": "rbxassetid://98649073405717"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "base",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://124334334576316",
+                        "MetalnessMapContent": "rbxassetid://97720353793174",
+                        "NormalMapContent": "rbxassetid://139217066692844",
+                        "RoughnessMapContent": "rbxassetid://105277913015734",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://112345423571275"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GroundTest",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://93773981000226",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                        "NormalMapContent": "rbxassetid://95584118001892",
+                        "RoughnessMapContent": "rbxassetid://99681724550633",
+                        "StudsPerTile": 45,
+                        "TexturePackContent": "rbxassetid://103062389118080"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "SpiritCity",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "Bark",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://10024132565",
+                        "TexturePackContent": "rbxassetid://117336254448907"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://117630608497420",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://135509088660389",
+                        "RoughnessMapContent": "rbxassetid://79984018075408",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://70375516458366"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://81922399295994",
+                        "NormalMapContent": "rbxassetid://127366076707610",
+                        "RoughnessMapContent": "rbxassetid://122662039484194",
+                        "TexturePackContent": "rbxassetid://102877869395313"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "ground3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://77286873126139",
+                        "NormalMapContent": "rbxassetid://14872479805",
+                        "RoughnessMapContent": "rbxassetid://135041124505399",
+                        "TexturePackContent": "rbxassetid://110642787152703"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://91933299623734",
+                        "NormalMapContent": "rbxassetid://97192024681671",
+                        "RoughnessMapContent": "rbxassetid://131665878090314",
+                        "TexturePackContent": "rbxassetid://87083410753719"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Water",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://98575377106912",
+                        "NormalMapContent": "rbxassetid://72310192895808",
+                        "RoughnessMapContent": "rbxassetid://5825490604",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://136815757058360"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Barren2",
+                    "properties": {
+                        "BaseMaterial": "Rock",
+                        "ColorMapContent": "rbxassetid://131520621480263",
+                        "NormalMapContent": "rbxassetid://124478521261460",
+                        "RoughnessMapContent": "rbxassetid://106582595594012",
+                        "StudsPerTile": 85,
+                        "TexturePackContent": "rbxassetid://116485178940974"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "MaterialVariant",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://139100083346011",
+                        "NormalMapContent": "rbxassetid://118107316284024",
+                        "RoughnessMapContent": "rbxassetid://132178011541977",
+                        "TexturePackContent": "rbxassetid://96418319062760"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "water1",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://81078573153218",
+                        "StudsPerTile": 18,
+                        "TexturePackContent": "rbxassetid://91360377981103"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "water2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://126826374745687",
+                        "MetalnessMapContent": "rbxassetid://13563665369",
+                        "NormalMapContent": "rbxassetid://118976361281339",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://87422881788949"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Cobblestone",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://106570018546493",
+                        "NormalMapContent": "rbxassetid://78625878239494",
+                        "RoughnessMapContent": "rbxassetid://87478163120618",
+                        "StudsPerTile": 50,
+                        "TexturePackContent": "rbxassetid://86315834206816"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://106240959488101",
+                        "NormalMapContent": "rbxassetid://109996127968421",
+                        "RoughnessMapContent": "rbxassetid://135816146597015",
+                        "TexturePackContent": "rbxassetid://128269532098143"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "water3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://85658904323014",
+                        "MetalnessMapContent": "rbxassetid://13563665369",
+                        "NormalMapContent": "rbxassetid://118976361281339",
+                        "RoughnessMapContent": "rbxassetid://12913813590",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://128498167632068"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://102658697206781",
+                        "NormalMapContent": "rbxassetid://115912013724350",
+                        "RoughnessMapContent": "rbxassetid://87332719145726",
+                        "TexturePackContent": "rbxassetid://93289475831007"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Barren Ground Rock",
+                    "properties": {
+                        "BaseMaterial": "Rock",
+                        "ColorMapContent": "rbxassetid://11264809993",
+                        "NormalMapContent": "rbxassetid://11264811356",
+                        "RoughnessMapContent": "rbxassetid://11264811438",
+                        "TexturePackContent": "rbxassetid://133854239598279"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Ground3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://77286873126139",
+                        "NormalMapContent": "rbxassetid://121143363275503",
+                        "RoughnessMapContent": "rbxassetid://135041124505399",
+                        "StudsPerTile": 12,
+                        "TexturePackContent": "rbxassetid://104979281514450"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Leaves",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "ColorMapContent": "rbxassetid://95556844505285",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://87912232393201",
+                        "NormalMapContent": "rbxassetid://76187853969293",
+                        "RoughnessMapContent": "rbxassetid://96227401006748",
+                        "StudsPerTile": 60,
+                        "TexturePackContent": "rbxassetid://111792133836288"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodPlanks",
+                    "properties": {
+                        "BaseMaterial": "WoodPlanks",
+                        "ColorMapContent": "rbxassetid://16154036218",
+                        "NormalMapContent": "rbxassetid://16154039064",
+                        "RoughnessMapContent": "rbxassetid://16154040071",
+                        "StudsPerTile": 8,
+                        "TexturePackContent": "rbxassetid://119256157476067"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodPlanks",
+                    "properties": {
+                        "BaseMaterial": "WoodPlanks",
+                        "ColorMapContent": "rbxassetid://16154036218",
+                        "NormalMapContent": "rbxassetid://16154039064",
+                        "RoughnessMapContent": "rbxassetid://16154040071",
+                        "StudsPerTile": 16,
+                        "TexturePackContent": "rbxassetid://119256157476067"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodBark5",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://123862215757828",
+                        "NormalMapContent": "rbxassetid://85169542820712",
+                        "RoughnessMapContent": "rbxassetid://98692491024099",
+                        "TexturePackContent": "rbxassetid://94750126022064"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GroundTest",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://72804080643503",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                        "NormalMapContent": "rbxassetid://95584118001892",
+                        "RoughnessMapContent": "rbxassetid://99681724550633",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://75950256891512"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GroundTest",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://72804080643503",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                        "NormalMapContent": "rbxassetid://95584118001892",
+                        "RoughnessMapContent": "rbxassetid://99681724550633",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://75950256891512"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://120406176443802",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://116409462279000"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "TestFloorVariation",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://120406176443802",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 5.274,
+                        "TexturePackContent": "rbxassetid://116409462279000"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Cracked Concrete",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://120808608434029",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://94514217028433",
+                        "RoughnessMapContent": "rbxassetid://82461002302354",
+                        "SourceAssetId": 121706156595961,
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://107062552292783"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Wood12",
+                    "properties": {
+                        "BaseMaterial": "Wood",
+                        "ColorMapContent": "rbxassetid://8444119366",
+                        "NormalMapContent": "rbxassetid://8444119954",
+                        "RoughnessMapContent": "rbxassetid://8444120335",
+                        "TexturePackContent": "rbxassetid://140521526607708"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Wood12",
+                    "properties": {
+                        "BaseMaterial": "Wood",
+                        "ColorMapContent": "rbxassetid://8444119366",
+                        "NormalMapContent": "rbxassetid://8444119954",
+                        "RoughnessMapContent": "rbxassetid://8444120335",
+                        "TexturePackContent": "rbxassetid://140521526607708"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://121031950139546",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://132135612870781",
+                        "RoughnessMapContent": "rbxassetid://96532613162600",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://73893513452182"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://121031950139546",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://132135612870781",
+                        "RoughnessMapContent": "rbxassetid://96532613162600",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://73893513452182"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Lily Pads",
+                    "properties": {
+                        "BaseMaterial": "Ground",
+                        "ColorMapContent": "rbxassetid://12913812652",
+                        "NormalMapContent": "rbxassetid://12913814990",
+                        "RoughnessMapContent": "rbxassetid://12913813590",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://98099771099236"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "TestFloorVariation4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://130279968281017",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://79107377738145"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "TestFloorVariation3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://130279968281017",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 14,
+                        "TexturePackContent": "rbxassetid://79107377738145"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "TestFloorVariation4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://130279968281017",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://79107377738145"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "TestFloorVariation2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://130279968281017",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 5.274,
+                        "TexturePackContent": "rbxassetid://79107377738145"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor3",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://91565076619119",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                        "NormalMapContent": "rbxassetid://84005369949453",
+                        "RoughnessMapContent": "rbxassetid://104920182477045",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://119522974526974"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GroundTiles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://134360013829414",
+                        "NormalMapContent": "rbxassetid://137380522144968",
+                        "RoughnessMapContent": "rbxassetid://105208031664013",
+                        "StudsPerTile": 19,
+                        "TexturePackContent": "rbxassetid://83340424212824"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "magma",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://106537987924133",
+                        "NormalMapContent": "rbxassetid://15288773539",
+                        "RoughnessMapContent": "rbxassetid://82526143483636",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://137555940637268"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Snow grass",
+                    "properties": {
+                        "BaseMaterial": "Grass",
+                        "ColorMapContent": "rbxassetid://127776021272804",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://18742247459",
+                        "NormalMapContent": "rbxassetid://105122650826045",
+                        "RoughnessMapContent": "rbxassetid://18816980167",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://139912617058726"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Shingles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://123614378192950",
+                        "MaterialPattern": "Organic",
+                        "RoughnessMapContent": "rbxassetid://92766159703369",
+                        "TexturePackContent": "rbxassetid://101809920398838"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GrassTest",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://104704011055891",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://89011396539902",
+                        "RoughnessMapContent": "rbxassetid://94344010816378",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://123084257578477"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Ground ROck",
+                    "properties": {
+                        "BaseMaterial": "Rock",
+                        "ColorMapContent": "rbxassetid://122040495894252",
+                        "NormalMapContent": "rbxassetid://11264811356",
+                        "RoughnessMapContent": "rbxassetid://11264811438",
+                        "TexturePackContent": "rbxassetid://72915214396439"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Mud",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://89038577479704",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                        "NormalMapContent": "rbxassetid://95584118001892",
+                        "RoughnessMapContent": "rbxassetid://117905447175564",
+                        "StudsPerTile": 35,
+                        "TexturePackContent": "rbxassetid://113660036531479"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Shingles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://123614378192950",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://136305342444770",
+                        "RoughnessMapContent": "rbxassetid://92766159703369",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://130823408900752"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "LavaRock",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://117837471692965",
+                        "EmissiveMaskContent": "rbxassetid://87679288390913",
+                        "EmissiveStrength": 10,
+                        "EmissiveTint": [
+                            1,
+                            0.24705884,
+                            0.09411766
+                        ],
+                        "NormalMapContent": "rbxassetid://90976767525809",
+                        "RoughnessMapContent": "rbxassetid://112624562272739",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://76568922011652"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "LavaRock2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://117837471692965",
+                        "EmissiveMaskContent": "rbxassetid://87679288390913",
+                        "EmissiveStrength": 80,
+                        "EmissiveTint": [
+                            1,
+                            0.24705884,
+                            0.09411766
+                        ],
+                        "NormalMapContent": "rbxassetid://90976767525809",
+                        "RoughnessMapContent": "rbxassetid://112624562272739",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://76568922011652"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "EnelPortalMap",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "Water",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://98575377106912",
+                        "NormalMapContent": "rbxassetid://72310192895808",
+                        "RoughnessMapContent": "rbxassetid://5825490604",
+                        "StudsPerTile": 35,
+                        "TexturePackContent": "rbxassetid://136815757058360"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "EnelPath",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://82062896674643",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://126065543937792",
+                        "NormalMapContent": "rbxassetid://103714143924981",
+                        "RoughnessMapContent": "rbxassetid://112370000624419",
+                        "StudsPerTile": 5,
+                        "TexturePackContent": "rbxassetid://121753925538811"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "MainFlooring",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://135658828767468",
+                        "MetalnessMapContent": "rbxassetid://74976643681035",
+                        "NormalMapContent": "rbxassetid://88836861513638",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://104236765393635"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Grass",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://122412704464891",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://107007063646842",
+                        "RoughnessMapContent": "rbxassetid://14957127786",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://87273548231979"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "SummerEvent",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "SummerSand",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://87954590289665",
+                        "NormalMapContent": "rbxassetid://94343498266041",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://135335821664446"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "Summer2026Event",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "MaterialVariant",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://72747933031340",
+                        "RoughnessMapContent": "rbxassetid://118358067116214",
+                        "StudsPerTile": 100,
+                        "TexturePackContent": "rbxassetid://136259725250072"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "sand",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://101936178085672",
+                        "MetalnessMapContent": "rbxassetid://73014052515141",
+                        "NormalMapContent": "rbxassetid://132491805801664",
+                        "RoughnessMapContent": "rbxassetid://96440019048345",
+                        "StudsPerTile": 25,
+                        "TexturePackContent": "rbxassetid://101222328374446"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor1",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://16694645273",
+                        "MetalnessMapContent": "rbxassetid://16694643002",
+                        "NormalMapContent": "rbxassetid://16694642728",
+                        "RoughnessMapContent": "rbxassetid://16694640401",
+                        "StudsPerTile": 3.384,
+                        "TexturePackContent": "rbxassetid://74113508139070"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "squaretiles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://77373704553066",
+                        "NormalMapContent": "rbxassetid://70844516925557",
+                        "RoughnessMapContent": "rbxassetid://75749325393869",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://93577728411417"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "water5",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://119396226252341",
+                        "MetalnessMapContent": "rbxassetid://13563665369",
+                        "NormalMapContent": "rbxassetid://118976361281339",
+                        "RoughnessMapContent": "rbxassetid://12913813590",
+                        "StudsPerTile": 70,
+                        "TexturePackContent": "rbxassetid://84402686025483"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "RadialTiles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://118973745534323",
+                        "NormalMapContent": "rbxassetid://129135001263621",
+                        "RoughnessMapContent": "rbxassetid://116767462121578",
+                        "StudsPerTile": 32,
+                        "TexturePackContent": "rbxassetid://131605801497933"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "StyleConcrete3",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://136244246410651",
+                        "NormalMapContent": "rbxassetid://115501726804617",
+                        "RoughnessMapContent": "rbxassetid://131109754600514",
+                        "StudsPerTile": 40,
+                        "TexturePackContent": "rbxassetid://79499370147948"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "road",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://88025572044851",
+                        "MetalnessMapContent": "rbxassetid://72062234781091",
+                        "NormalMapContent": "rbxassetid://112451530413382",
+                        "RoughnessMapContent": "rbxassetid://136309886577301",
+                        "TexturePackContent": "rbxassetid://136704228053650"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "tiles",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://131854399867255",
+                        "MetalnessMapContent": "rbxassetid://90514582094471",
+                        "NormalMapContent": "rbxassetid://76511196010176",
+                        "RoughnessMapContent": "rbxassetid://104588950733371",
+                        "StudsPerTile": 12.538,
+                        "TexturePackContent": "rbxassetid://119739761747442"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Concrete wall",
+                    "properties": {
+                        "BaseMaterial": "Slate",
+                        "ColorMapContent": "rbxassetid://16742033847",
+                        "NormalMapContent": "rbxassetid://16742032379",
+                        "RoughnessMapContent": "rbxassetid://16742031172",
+                        "TexturePackContent": "rbxassetid://98649073405717"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "base",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://124334334576316",
+                        "MetalnessMapContent": "rbxassetid://97720353793174",
+                        "NormalMapContent": "rbxassetid://139217066692844",
+                        "RoughnessMapContent": "rbxassetid://105277913015734",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://112345423571275"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "GroundTest",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://93773981000226",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                        "NormalMapContent": "rbxassetid://95584118001892",
+                        "RoughnessMapContent": "rbxassetid://99681724550633",
+                        "StudsPerTile": 45,
+                        "TexturePackContent": "rbxassetid://103062389118080"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "AETextures",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "floor",
+                    "properties": {
+                        "BaseMaterial": "Cobblestone",
+                        "ColorMapContent": "rbxassetid://108291257323188",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://93882669839002",
+                        "RoughnessMapContent": "rbxassetid://88640071191871",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://72260822837308"
+                    }
+                },
+                {
+                    "className": "Folder",
+                    "name": "Nature",
+                    "children": [
+                        {
+                            "className": "Folder",
+                            "name": "Stone"
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "Foliage",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Leaves",
+                                    "properties": {
+                                        "BaseMaterial": "SmoothPlastic",
+                                        "ColorMapContent": "rbxassetid://95556844505285",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://87912232393201",
+                                        "NormalMapContent": "rbxassetid://76187853969293",
+                                        "RoughnessMapContent": "rbxassetid://96227401006748",
+                                        "StudsPerTile": 60,
+                                        "TexturePackContent": "rbxassetid://111792133836288"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "Wood",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Wood12",
+                                    "properties": {
+                                        "BaseMaterial": "Wood",
+                                        "ColorMapContent": "rbxassetid://8444119366",
+                                        "NormalMapContent": "rbxassetid://8444119954",
+                                        "RoughnessMapContent": "rbxassetid://8444120335",
+                                        "TexturePackContent": "rbxassetid://140521526607708"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Wood",
+                                    "properties": {
+                                        "BaseMaterial": "Wood",
+                                        "ColorMapContent": "rbxassetid://92023095826573",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                                        "NormalMapContent": "rbxassetid://122659331395482",
+                                        "RoughnessMapContent": "rbxassetid://125963374270488",
+                                        "StudsPerTile": 20,
+                                        "TexturePackContent": "rbxassetid://102953249886365"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "Water",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Water",
+                                    "properties": {
+                                        "BaseMaterial": "SmoothPlastic",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://98575377106912",
+                                        "NormalMapContent": "rbxassetid://72310192895808",
+                                        "RoughnessMapContent": "rbxassetid://5825490604",
+                                        "StudsPerTile": 50,
+                                        "TexturePackContent": "rbxassetid://136815757058360"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "Ground",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "GroundTest",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://72804080643503",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                                        "NormalMapContent": "rbxassetid://95584118001892",
+                                        "RoughnessMapContent": "rbxassetid://99681724550633",
+                                        "StudsPerTile": 20,
+                                        "TexturePackContent": "rbxassetid://75950256891512"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "GrassTest",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://104704011055891",
+                                        "MaterialPattern": "Organic",
+                                        "NormalMapContent": "rbxassetid://89011396539902",
+                                        "RoughnessMapContent": "rbxassetid://94344010816378",
+                                        "StudsPerTile": 35,
+                                        "TexturePackContent": "rbxassetid://123084257578477"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "PatchyGrass",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://119686987196371",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                                        "NormalMapContent": "rbxassetid://89011396539902",
+                                        "RoughnessMapContent": "rbxassetid://136669508876543",
+                                        "StudsPerTile": 35,
+                                        "TexturePackContent": "rbxassetid://133209925727391"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "MossGround",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://97761998618970",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                                        "NormalMapContent": "rbxassetid://80958995744933",
+                                        "RoughnessMapContent": "rbxassetid://71394699512234",
+                                        "StudsPerTile": 35,
+                                        "TexturePackContent": "rbxassetid://136231597738816"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "PatchyGrass",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://81336138970668",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                                        "NormalMapContent": "rbxassetid://89011396539902",
+                                        "RoughnessMapContent": "rbxassetid://136669508876543",
+                                        "StudsPerTile": 35,
+                                        "TexturePackContent": "rbxassetid://91438683689829"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Mud",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://89038577479704",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://91260661430926",
+                                        "NormalMapContent": "rbxassetid://95584118001892",
+                                        "RoughnessMapContent": "rbxassetid://117905447175564",
+                                        "StudsPerTile": 20,
+                                        "TexturePackContent": "rbxassetid://113660036531479"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "Structural",
+                    "children": [
+                        {
+                            "className": "Folder",
+                            "name": "Brick"
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "CobbleStone",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Floor",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://121031950139546",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://75045851695625",
+                                        "NormalMapContent": "rbxassetid://132135612870781",
+                                        "RoughnessMapContent": "rbxassetid://96532613162600",
+                                        "StudsPerTile": 40,
+                                        "TexturePackContent": "rbxassetid://73893513452182"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "Croncrete",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Cracked Concrete",
+                                    "properties": {
+                                        "BaseMaterial": "Concrete",
+                                        "ColorMapContent": "rbxassetid://120808608434029",
+                                        "MaterialPattern": "Organic",
+                                        "NormalMapContent": "rbxassetid://94514217028433",
+                                        "RoughnessMapContent": "rbxassetid://82461002302354",
+                                        "SourceAssetId": 121706156595961,
+                                        "StudsPerTile": 25,
+                                        "TexturePackContent": "rbxassetid://107062552292783"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Old,Rough,Concrete",
+                                    "properties": {
+                                        "BaseMaterial": "Concrete",
+                                        "ColorMapContent": "rbxassetid://107502412889875",
+                                        "MaterialPattern": "Organic",
+                                        "MetalnessMapContent": "rbxassetid://121662850026817",
+                                        "NormalMapContent": "rbxassetid://133422760219777",
+                                        "RoughnessMapContent": "rbxassetid://109506181196340",
+                                        "SourceAssetId": 136182854490978,
+                                        "StudsPerTile": 20,
+                                        "TexturePackContent": "rbxassetid://97012891564402"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Concrete",
+                                    "properties": {
+                                        "MaterialPattern": "Organic",
+                                        "StudsPerTile": 124
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "GothicTile",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "GothicTile1",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://117118666801585",
+                                        "MetalnessMapContent": "rbxassetid://86768635140015",
+                                        "NormalMapContent": "rbxassetid://82339858442481",
+                                        "RoughnessMapContent": "rbxassetid://119114467139046",
+                                        "StudsPerTile": 45,
+                                        "TexturePackContent": "rbxassetid://82429189481096"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "StoneTiles",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "StoneTile2",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://93146431615252",
+                                        "NormalMapContent": "rbxassetid://136566825780828",
+                                        "RoughnessMapContent": "rbxassetid://138538410217079",
+                                        "StudsPerTile": 20,
+                                        "TexturePackContent": "rbxassetid://92349157699375"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "StoneTile2LRG",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://93146431615252",
+                                        "NormalMapContent": "rbxassetid://136566825780828",
+                                        "RoughnessMapContent": "rbxassetid://138538410217079",
+                                        "StudsPerTile": 154,
+                                        "TexturePackContent": "rbxassetid://92349157699375"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "StoneTile2MD",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://93146431615252",
+                                        "NormalMapContent": "rbxassetid://136566825780828",
+                                        "RoughnessMapContent": "rbxassetid://138538410217079",
+                                        "StudsPerTile": 28,
+                                        "TexturePackContent": "rbxassetid://92349157699375"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "StoneTile1",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://127563832566705",
+                                        "MetalnessMapContent": "rbxassetid://99238692821725",
+                                        "NormalMapContent": "rbxassetid://123529640229316",
+                                        "RoughnessMapContent": "rbxassetid://117734131299856",
+                                        "StudsPerTile": 44,
+                                        "TexturePackContent": "rbxassetid://99166455714963"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Tile 1",
+                                    "properties": {
+                                        "BaseMaterial": "Concrete",
+                                        "ColorMapContent": "rbxassetid://8444067891",
+                                        "NormalMapContent": "rbxassetid://8444068356",
+                                        "RoughnessMapContent": "rbxassetid://8444068643",
+                                        "StudsPerTile": 36,
+                                        "TexturePackContent": "rbxassetid://126360254545190"
+                                    }
+                                },
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "StoneTile3",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://108134466608953",
+                                        "MetalnessMapContent": "rbxassetid://79731835776134",
+                                        "NormalMapContent": "rbxassetid://117196049983143",
+                                        "RoughnessMapContent": "rbxassetid://94713364675462",
+                                        "StudsPerTile": 54,
+                                        "TexturePackContent": "rbxassetid://89966825183320"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "Metals",
+                            "children": [
+                                {
+                                    "className": "MaterialVariant",
+                                    "name": "Gold1",
+                                    "properties": {
+                                        "ColorMapContent": "rbxassetid://73829289381281",
+                                        "MetalnessMapContent": "rbxassetid://98358680902855",
+                                        "NormalMapContent": "rbxassetid://122073456917054",
+                                        "RoughnessMapContent": "rbxassetid://85367150732121",
+                                        "StudsPerTile": 54,
+                                        "TexturePackContent": "rbxassetid://139520903526440"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "Expeditions",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "Grass",
+                    "properties": {
+                        "BaseMaterial": "Grass",
+                        "ColorMapContent": "rbxassetid://101576873389497",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://118972470020770",
+                        "RoughnessMapContent": "rbxassetid://80121590919353",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://74183706007266"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Wet_Mud",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://77295185643629",
+                        "CustomPhysicalProperties": {
+                            "PhysicalProperties": {
+                                "density": 0.0001,
+                                "friction": 0,
+                                "elasticity": 0,
+                                "frictionWeight": 0,
+                                "elasticityWeight": 0,
+                                "acousticAbsorption": 0
+                            }
+                        },
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://109814344824818",
+                        "RoughnessMapContent": "rbxassetid://97803616265826",
+                        "StudsPerTile": 17.214,
+                        "TexturePackContent": "rbxassetid://75177706884832"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "IslandRock2",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://133814030470180",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://114548423098549",
+                        "NormalMapContent": "rbxassetid://92400799187411",
+                        "RoughnessMapContent": "rbxassetid://136051041354479",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://71285031835087"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "LobbyMaterials",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "grass stylized",
+                    "properties": {
+                        "BaseMaterial": "Grass",
+                        "ColorMapContent": "rbxassetid://11842213275",
+                        "NormalMapContent": "rbxassetid://11842232941",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "SourceAssetId": 12128237977,
+                        "TexturePackContent": "rbxassetid://100229737342267"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "StoneBricks",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://11825217886",
+                        "NormalMapContent": "rbxassetid://11825221553",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "SourceAssetId": 12128237977,
+                        "TexturePackContent": "rbxassetid://114344759447769"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "bricks1Gold",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://123721026818628",
+                        "MetalnessMapContent": "rbxassetid://93904375277193",
+                        "NormalMapContent": "rbxassetid://77732970059116",
+                        "RoughnessMapContent": "rbxassetid://109370959621943",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://94091307235877"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Rock1",
+                    "properties": {
+                        "BaseMaterial": "Rock",
+                        "ColorMapContent": "rbxassetid://83813133176808",
+                        "NormalMapContent": "rbxassetid://106976904156192",
+                        "RoughnessMapContent": "rbxassetid://125467636313958",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://83415107101039"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "concrete2",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://109438541641839",
+                        "NormalMapContent": "rbxassetid://81429109506739",
+                        "RoughnessMapContent": "rbxassetid://125467636313958",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://70778518726695"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Roof1",
+                    "properties": {
+                        "BaseMaterial": "RoofShingles",
+                        "ColorMapContent": "rbxassetid://108716830642357",
+                        "NormalMapContent": "rbxassetid://109598578903748",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://86480773024249"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Cobblestone0",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://115262455082592",
+                        "NormalMapContent": "rbxassetid://74340758909211",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://116618177750408"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Woodguild",
+                    "properties": {
+                        "BaseMaterial": "WoodPlanks",
+                        "ColorMapContent": "rbxassetid://115445756581861",
+                        "NormalMapContent": "rbxassetid://132847845833655",
+                        "RoughnessMapContent": "rbxassetid://92266116665849",
+                        "TexturePackContent": "rbxassetid://139317720318285"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "WoodLobby",
+                    "properties": {
+                        "BaseMaterial": "Wood",
+                        "ColorMapContent": "rbxassetid://81965716457294",
+                        "NormalMapContent": "rbxassetid://75918674755686",
+                        "RoughnessMapContent": "rbxassetid://125467636313958",
+                        "TexturePackContent": "rbxassetid://140698551860350"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Metal2",
+                    "properties": {
+                        "BaseMaterial": "Metal",
+                        "ColorMapContent": "rbxassetid://109438541641839",
+                        "RoughnessMapContent": "rbxassetid://85518377585212",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://129077322265550"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Cobblestone1",
+                    "properties": {
+                        "BaseMaterial": "Cobblestone",
+                        "ColorMapContent": "rbxassetid://128320564267966",
+                        "NormalMapContent": "rbxassetid://74340758909211",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://124452977255601"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "tiles3gold",
+                    "properties": {
+                        "BaseMaterial": "CeramicTiles",
+                        "ColorMapContent": "rbxassetid://108023956371940",
+                        "MetalnessMapContent": "rbxassetid://93904375277193",
+                        "NormalMapContent": "rbxassetid://127141900394312",
+                        "RoughnessMapContent": "rbxassetid://109370959621943",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://104981576227340"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "tiles4",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://18343157387",
+                        "NormalMapContent": "rbxassetid://18343140099",
+                        "RoughnessMapContent": "rbxassetid://18309128256",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://129635582904073"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "glass",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://115262455082592",
+                        "NormalMapContent": "rbxassetid://74340758909211",
+                        "RoughnessMapContent": "rbxassetid://92266116665849",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://125697231987038"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Branches",
+                    "properties": {
+                        "BaseMaterial": "LeafyGrass",
+                        "ColorMapContent": "rbxassetid://79843072835534",
+                        "NormalMapContent": "rbxassetid://135312366412189",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "TexturePackContent": "rbxassetid://122433033489244"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "bricks1",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://123721026818628",
+                        "NormalMapContent": "rbxassetid://77732970059116",
+                        "RoughnessMapContent": "rbxassetid://109370959621943",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://105333503946318"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor tiles1 marble",
+                    "properties": {
+                        "BaseMaterial": "Slate",
+                        "ColorMapContent": "rbxassetid://94351276187096",
+                        "MetalnessMapContent": "rbxassetid://84828799686618",
+                        "NormalMapContent": "rbxassetid://87446364772045",
+                        "RoughnessMapContent": "rbxassetid://109369921740047",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://130907644045371"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor tiles2",
+                    "properties": {
+                        "BaseMaterial": "Salt",
+                        "ColorMapContent": "rbxassetid://109658315715091",
+                        "NormalMapContent": "rbxassetid://72691135828011",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://98082044456892"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "grass stylized grey",
+                    "properties": {
+                        "BaseMaterial": "Snow",
+                        "ColorMapContent": "rbxassetid://139613554204468",
+                        "NormalMapContent": "rbxassetid://139750637558010",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SourceAssetId": 12128237977,
+                        "TexturePackContent": "rbxassetid://111290959571675"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Metal1",
+                    "properties": {
+                        "BaseMaterial": "Metal",
+                        "ColorMapContent": "rbxassetid://109438541641839",
+                        "MetalnessMapContent": "rbxassetid://120691815018720",
+                        "RoughnessMapContent": "rbxassetid://85518377585212",
+                        "StudsPerTile": 20,
+                        "TexturePackContent": "rbxassetid://110120617668088"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Dirt",
+                    "properties": {
+                        "BaseMaterial": "Ground",
+                        "ColorMapContent": "rbxassetid://13489930342",
+                        "MaterialPattern": "Organic",
+                        "NormalMapContent": "rbxassetid://11362013098",
+                        "RoughnessMapContent": "rbxassetid://125467636313958",
+                        "SourceAssetId": 12128237977,
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://114543221620171"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Floor tiles1",
+                    "properties": {
+                        "BaseMaterial": "Asphalt",
+                        "ColorMapContent": "rbxassetid://121394854168857",
+                        "NormalMapContent": "rbxassetid://87446364772045",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://72087182642029"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "bricks2",
+                    "properties": {
+                        "BaseMaterial": "Brick",
+                        "ColorMapContent": "rbxassetid://84400826629654",
+                        "NormalMapContent": "rbxassetid://123194751454351",
+                        "RoughnessMapContent": "rbxassetid://109370959621943",
+                        "TexturePackContent": "rbxassetid://101008986265599"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "tiles5",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://78014778955518",
+                        "NormalMapContent": "rbxassetid://122236436391464",
+                        "RoughnessMapContent": "rbxassetid://109370959621943",
+                        "TexturePackContent": "rbxassetid://130287640359025"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Trunk1",
+                    "properties": {
+                        "BaseMaterial": "Wood",
+                        "ColorMapContent": "rbxassetid://76679556493702",
+                        "NormalMapContent": "rbxassetid://87387408793045",
+                        "RoughnessMapContent": "rbxassetid://125467636313958",
+                        "TexturePackContent": "rbxassetid://120926372270425"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "concrete",
+                    "properties": {
+                        "BaseMaterial": "Concrete",
+                        "ColorMapContent": "rbxassetid://134961164574346",
+                        "NormalMapContent": "rbxassetid://81429109506739",
+                        "RoughnessMapContent": "rbxassetid://125467636313958",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://124097596248205"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Coin",
+                    "properties": {
+                        "BaseMaterial": "Ice",
+                        "ColorMapContent": "rbxassetid://133372531389759",
+                        "MetalnessMapContent": "rbxassetid://93562944696909",
+                        "NormalMapContent": "rbxassetid://72840239642169",
+                        "TexturePackContent": "rbxassetid://82312277812372"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "tiles1",
+                    "properties": {
+                        "BaseMaterial": "CeramicTiles",
+                        "ColorMapContent": "rbxassetid://89403463347068",
+                        "NormalMapContent": "rbxassetid://120590975202707",
+                        "RoughnessMapContent": "rbxassetid://79824302748646",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://84824664351171"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "grass stylized blue",
+                    "properties": {
+                        "BaseMaterial": "Sand",
+                        "ColorMapContent": "rbxassetid://93270480716194",
+                        "NormalMapContent": "rbxassetid://139750637558010",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SourceAssetId": 12128237977,
+                        "TexturePackContent": "rbxassetid://87157280693873"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "grass stylized green",
+                    "properties": {
+                        "BaseMaterial": "Limestone",
+                        "ColorMapContent": "rbxassetid://93270480716194",
+                        "NormalMapContent": "rbxassetid://139750637558010",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SourceAssetId": 12128237977,
+                        "TexturePackContent": "rbxassetid://87157280693873"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "grass stylized purple",
+                    "properties": {
+                        "BaseMaterial": "Mud",
+                        "ColorMapContent": "rbxassetid://93270480716194",
+                        "NormalMapContent": "rbxassetid://139750637558010",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SourceAssetId": 12128237977,
+                        "TexturePackContent": "rbxassetid://87157280693873"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "grass stylized red",
+                    "properties": {
+                        "BaseMaterial": "Glacier",
+                        "ColorMapContent": "rbxassetid://93270480716194",
+                        "NormalMapContent": "rbxassetid://139750637558010",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SourceAssetId": 12128237977,
+                        "TexturePackContent": "rbxassetid://87157280693873"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "grass stylized yellow",
+                    "properties": {
+                        "BaseMaterial": "Snow",
+                        "ColorMapContent": "rbxassetid://93270480716194",
+                        "NormalMapContent": "rbxassetid://139750637558010",
+                        "RoughnessMapContent": "rbxassetid://93904375277193",
+                        "SourceAssetId": 12128237977,
+                        "TexturePackContent": "rbxassetid://87157280693873"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "tiles3",
+                    "properties": {
+                        "BaseMaterial": "CeramicTiles",
+                        "ColorMapContent": "rbxassetid://108023956371940",
+                        "NormalMapContent": "rbxassetid://127141900394312",
+                        "RoughnessMapContent": "rbxassetid://109370959621943",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://93789780382499"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Rock2",
+                    "properties": {
+                        "BaseMaterial": "Sandstone",
+                        "ColorMapContent": "rbxassetid://126276355328157",
+                        "NormalMapContent": "rbxassetid://77544686472568",
+                        "RoughnessMapContent": "rbxassetid://125467636313958",
+                        "StudsPerTile": 15,
+                        "TexturePackContent": "rbxassetid://138779073757167"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "FlamingMonastery",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "Water",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://98575377106912",
+                        "NormalMapContent": "rbxassetid://72310192895808",
+                        "RoughnessMapContent": "rbxassetid://5825490604",
+                        "StudsPerTile": 35,
+                        "TexturePackContent": "rbxassetid://136815757058360"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Destroy",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://128531740444220",
+                        "MetalnessMapContent": "rbxassetid://139860189258125",
+                        "RoughnessMapContent": "rbxassetid://88864248798664",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://95833394122287"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "MaterialVariant",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://128531740444220",
+                        "MetalnessMapContent": "rbxassetid://139860189258125",
+                        "NormalMapContent": "rbxassetid://120851227050562",
+                        "RoughnessMapContent": "rbxassetid://88864248798664",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://123761409877898"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Folder",
+            "name": "BeniBossRush",
+            "children": [
+                {
+                    "className": "MaterialVariant",
+                    "name": "FloorBeige",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://128531740444220",
+                        "MetalnessMapContent": "rbxassetid://139860189258125",
+                        "NormalMapContent": "rbxassetid://120851227050562",
+                        "RoughnessMapContent": "rbxassetid://88864248798664",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://123761409877898"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "FloorGrey",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://115505693410110",
+                        "MetalnessMapContent": "rbxassetid://139860189258125",
+                        "NormalMapContent": "rbxassetid://70773554548431",
+                        "RoughnessMapContent": "rbxassetid://129096940457937",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://79410789053817"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Water",
+                    "properties": {
+                        "BaseMaterial": "SmoothPlastic",
+                        "MaterialPattern": "Organic",
+                        "MetalnessMapContent": "rbxassetid://98575377106912",
+                        "NormalMapContent": "rbxassetid://72310192895808",
+                        "RoughnessMapContent": "rbxassetid://5825490604",
+                        "StudsPerTile": 35,
+                        "TexturePackContent": "rbxassetid://136815757058360"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "psd",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://109682591911291",
+                        "NormalMapContent": "rbxassetid://102260292600302",
+                        "RoughnessMapContent": "rbxassetid://118744824602502",
+                        "SourceAssetId": 91725224431711,
+                        "StudsPerTile": 16.716,
+                        "TexturePackContent": "rbxassetid://103082163648586"
+                    }
+                },
+                {
+                    "className": "MaterialVariant",
+                    "name": "Destroy",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://128531740444220",
+                        "MetalnessMapContent": "rbxassetid://139860189258125",
+                        "RoughnessMapContent": "rbxassetid://88864248798664",
+                        "StudsPerTile": 30,
+                        "TexturePackContent": "rbxassetid://95833394122287"
+                    }
+                }
+            ]
+        }
+    ]
+}

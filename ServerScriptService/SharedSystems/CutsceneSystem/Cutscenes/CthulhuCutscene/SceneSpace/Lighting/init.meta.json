@@ -1,0 +1,133 @@
+{
+    "className": "Configuration",
+    "attributes": {
+        "Ambient": {
+            "Color3": [
+                0.27450982,
+                0.27450982,
+                0.27450982
+            ]
+        },
+        "Brightness": 0,
+        "ClockTime": 0,
+        "ColorShift_Bottom": {
+            "Color3": [
+                0,
+                0,
+                0
+            ]
+        },
+        "ColorShift_Top": {
+            "Color3": [
+                0,
+                0,
+                0
+            ]
+        },
+        "EnvironmentDiffuseScale": 1,
+        "EnvironmentSpecularScale": 1,
+        "ExposureCompensation": -0.5,
+        "GeographicLatitude": 50.62562561035156,
+        "GlobalShadows": true,
+        "OutdoorAmbient": {
+            "Color3": [
+                0.27450982,
+                0.27450982,
+                0.27450982
+            ]
+        },
+        "ShadowSoftness": 1
+    },
+    "children": [
+        {
+            "className": "ColorCorrectionEffect",
+            "name": "ImpactFrame",
+            "properties": {
+                "ColorLutIntensity": {
+                    "Float32": 1
+                }
+            }
+        },
+        {
+            "className": "BlurEffect",
+            "name": "Blur",
+            "properties": {
+                "Size": 0
+            }
+        },
+        {
+            "className": "SunRaysEffect",
+            "name": "SunRays",
+            "properties": {
+                "Intensity": 0.01,
+                "Spread": 0.1
+            }
+        },
+        {
+            "className": "DepthOfFieldEffect",
+            "name": "DepthOfField",
+            "properties": {
+                "FarIntensity": 0.67,
+                "FocusDistance": 0,
+                "InFocusRadius": 55,
+                "NearIntensity": 1
+            }
+        },
+        {
+            "className": "BloomEffect",
+            "name": "Bloom",
+            "properties": {
+                "Intensity": 11,
+                "Size": 999999,
+                "Threshold": 0.67
+            }
+        },
+        {
+            "className": "Atmosphere",
+            "name": "Atmosphere",
+            "properties": {
+                "Color": [
+                    0.16470589,
+                    0.24313727,
+                    0.18823531
+                ],
+                "Decay": [
+                    0.16078432,
+                    0.31764707,
+                    0.16862746
+                ],
+                "Density": 0.4,
+                "Haze": 2,
+                "Offset": 0.2
+            }
+        },
+        {
+            "className": "Sky",
+            "name": "Sky",
+            "properties": {
+                "MoonTextureContent": "rbxassetid://6444320592",
+                "SkyboxBackContent": "rbxassetid://6444884337",
+                "SkyboxDownContent": "rbxassetid://6444884785",
+                "SkyboxFrontContent": "rbxassetid://6444884337",
+                "SkyboxLeftContent": "rbxassetid://6444884337",
+                "SkyboxRightContent": "rbxassetid://6444884337",
+                "SkyboxUpContent": "rbxassetid://6412503613",
+                "SourceAssetId": 332039975,
+                "SunAngularSize": 11,
+                "SunTextureContent": "rbxassetid://6196665106"
+            }
+        },
+        {
+            "className": "ColorCorrectionEffect",
+            "name": "CC",
+            "properties": {
+                "Brightness": -0.05,
+                "ColorLutIntensity": {
+                    "Float32": 1
+                },
+                "Contrast": 0.1,
+                "Saturation": -0.15
+            }
+        }
+    ]
+}

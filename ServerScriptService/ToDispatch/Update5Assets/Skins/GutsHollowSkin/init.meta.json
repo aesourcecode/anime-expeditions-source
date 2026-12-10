@@ -1,0 +1,2483 @@
+{
+    "attributes": {
+        "SetupWorkflow": "UnitSetup",
+        "SourceModel": "GutsHollow",
+        "UploadState": "Verified",
+        "UploadedAssetId": "106634451552188"
+    },
+    "children": [
+        {
+            "className": "Model",
+            "name": "Model",
+            "properties": {
+                "ModelMeshCFrame": [
+                    -85.09404,
+                    -14.5,
+                    113.56868,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    -1
+                ],
+                "WorldPivotData": {
+                    "OptionalCFrame": {
+                        "position": [
+                            -85.09404,
+                            0.5,
+                            91.06868
+                        ],
+                        "orientation": [
+                            [
+                                1,
+                                0,
+                                0
+                            ],
+                            [
+                                0,
+                                1,
+                                0
+                            ],
+                            [
+                                0,
+                                0,
+                                1
+                            ]
+                        ]
+                    }
+                }
+            },
+            "attributes": {
+                "Rojo_Target_PrimaryPart": "61ab4978f7ccf2aacae98edf000037b7"
+            },
+            "children": [
+                {
+                    "className": "Folder",
+                    "name": "Animations",
+                    "children": [
+                        {
+                            "className": "Animation",
+                            "name": "Idle",
+                            "properties": {
+                                "AnimationContent": "rbxassetid://140437752207298"
+                            }
+                        },
+                        {
+                            "className": "Animation",
+                            "name": "Run",
+                            "properties": {
+                                "AnimationContent": "rbxassetid://101226496806785"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "Primary",
+                    "children": [
+                        {
+                            "className": "MeshPart",
+                            "name": "ArmLeft",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -86.70108,
+                                    3.838062,
+                                    91.047424,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "DoubleSided": true,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.3948936,
+                                    2.4444964,
+                                    1.3055184
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://77584832025681",
+                                "PhysicalConfigData": {
+                                    "SharedString": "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"
+                                },
+                                "PivotOffset": [
+                                    0.016246796,
+                                    0.3094449,
+                                    -0.0359601,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.3948936,
+                                    2.4444964,
+                                    1.3055184
+                                ],
+                                "TextureContent": "rbxassetid://121551118878179",
+                                "UnscaledCofm": [
+                                    0.012159326,
+                                    0.09272734,
+                                    0.024790216
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    1.5538738,
+                                    0.748842,
+                                    1.5391179
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    0.0747742,
+                                    0.006070506,
+                                    -0.01576577
+                                ],
+                                "UnscaledVolume": 3.747705,
+                                "VertexCount": 748
+                            },
+                            "attributes": {
+                                "Rojo_Id": "4fa2712fc6d21a21cae98edf00000a65"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "ArmRight",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -83.49962,
+                                    3.83732,
+                                    91.0623,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "DoubleSided": true,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.3948936,
+                                    2.4444964,
+                                    1.3055184
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://89898918841983",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WB4LtXrAEp02Vk3EBBLTwf2nu80x7/PCkIOM65RrD4x6sv36CtEtiwk1K+xaRmZBcXKsE/RnLEDHmNbOkr1JrS2A58FigWGBZyxrwkiWXa6syi6GLKuhNejxKs2xwrSsX7cUdsDkmyz/wmIs9Vi7XChL+px3aGR3TNnOWZdQy+3wI/Rx3RAoDgeJZrtjoi2mTlkvVDIT9DoQ6fLqjJx9NZbUDdwrKSX9aPmjQ9D9nGZ318xqBvn7BkDGnfgikV/tIH0zIRP6eZx6XHWJm54rJ0nTNjx5cQ5Xup5iWVWiV9u+CxldPJBzWcbwFAc1/nOfYsAkjr4voUst/LlQmboTebKtLHtN1CGnYcRIHsDpSU1wb3Yb50H5G4Uuk7MfsAVQxfWqrGz0tw+TiYTHCpAlnxJPEBOOoqhnZUxCGcMinqcQreuqpRFnAW2NNHl3Bla6sSr9iyzAGd2QRCVQaABLtC+RcSqD9u2b5pdywG5MUBQAOnrcRNX931+TJYKHpG+3RYs8mf36W1sw26gDEY4IwEyBZjc9e0sCh1m30JCtA+ucoG3thi4k8ayf7QBkwPeLBYIevA2kp/bhkPl3zgwMaSog085Rd9OjAn4nnxG2WsbTJo9f+MydyL/zg5czD1g0NO6zzVHhtlsh2FAZ+YhgfMsKH10HhFozGAv0v7PLacHxlSZmURXP1CIYz+CQmMWimr6P8/SNZghgnSgjXUZrJ5U0szU61VlSTk62b/3K2FxJuz7LM3Mo2pRn5ZC2wCd9Om2Gmot7r7PyBlbmtp5RS6HBywSpRtlgThDaEH1MrzeeobGIOcFSGQfQ5Wn75WoPfMDPu/H4LPnGMy84hnPMNs14euTnA6kotRTnyZ07XwQKEgd6doP40WIrlQlg63wZ0iuyxgRQQ2oZFdaeMNNW/G21mCeXYNxISWIZ79aj6Q1rhk0Hx2dMcYHKEsnUD5y+6ACBFIKHvskWOn5fcNfgYCNIilUAaAsCfvgAQ0KUvRJLrXaMIcpBCRhmj5Hq+/Raly64xhVRVLn8SLFqwqngtAdWxuLz3FM/DacMjUgzlpLZKfca0Rqu9Kz8L6ESdAuernFswA/f7CEg/PPDDJCLC5ulSw8CHIKva95maSc8CgXUPvXPNRI2amJ3o6Gefw7RptDOE09Cxi75wYOMp/PZU2wZscaW4r7CNQQ7gqSVk3XTfNluiZWKyIavtUWae/tIb7cI/deuHVKKj984FbWy1CVvZrh25oLpFQqm4Db7dXEZUQb3xVDGVck93aakuW2mqUfQA+O4I3fopBfW1NwH33e2G4J+RgtTMo00ZcXh/TaprS/cVA61GjGFSdxfni7OG2DpifQ+cankGJ48prh7cQo2lJACp3WOPaH7hWPVmRXZZIpBOM1BLm0KLS6ekQeziAqyeOK9FXycQNM0fL3ygdiZJ+i4Yw8KmKX17ZcXK6Y7hgjsCfryxFsEpNLSOQjLalY3KSMsbJrQ1biIZbdudJJ5OtVou0uYZUIGLTIfpxQotX1A8WUgS1REGVJknAvoA+9spgM5YTwzTiOX0dpLWWZEnBl2pYFrghR0XgsG3m+ONMGtDwdEOQar36UNZmiWauUfTzLojGW8iarRAMBXehFszYDFQzNVtf5MBREfdNx5VKCEqzOlHqYlSmIRKtHHpHVpcAuKwc/zhQteWy89ahVinCupN1iomjDVur6sRVp2Wh1LvQ6oX58kCoWBxmf5jLJ/ZCdybLMaj1F43lUm1pyrOScYgmWFqaVEEpmucEN1e7KwIhMBLwnUpNciHIGk/kYFwKZkoDrVnL8Gjsy6hjDbEyUQuYFwJTUq1cxU9fO7GMlj/hRAVcPpVNc4lM8gasbqGMNtUOe1jhyPXU4fhUjqSxt67jjUzcdYsUdUEonlldul2VK0HyVqAXEhTIS3LRmetHUPV8zXG1gtOupvh+Vjq11XUtKqKSoCAM6Ov4Xrh3+056Fu0AQhLtwDfF+SjOtsG2w2rZtMG2sA7b9YmvbLUhs2zYQrLdjUzY/bkJCi5MfiRy3Z+E8wG/XSY/mjZ5q/BKVhV+usv4uRdFdHQJO+edjR0SGiwqgjisQfpcSBmhY/djHb0wMxo+rrEjQvv44B9eSyvkjR7GgtMZ3WvIJhFbwTz0MfvAq/6lFwzvt5NawliGcQVBFPbmSxSPC83RefdVd/o3NBDoJolz05YnUOeyDbGqAPNj+UYMaoCm2HyDnmHUh6WV0prwOkQyfJkmBv4JxMNsj8mEZNmgsCDyKkbi71UzeI2TQkYx6I8TJz1ZQI6fHMfrox0BLcjwxcFMj2A+LtQptpX0LDDGX1wkuiwQ0FzPmoQAYEiHFedqzUcYxwfNmXQJqIoMawYdwaPIiS5RsZ8twLKZANjYkNRssvs9IhXMDwKhPs+2pSLPAQInvSHrkkEvIj5dk4M5u7XCC5w1OeSdpho1y+GlU3Kg+H5vPcNCvIIRrZwtyLKg8PDH+IicoxZnngFEBj0Eu33Hg6HugYnzdEBuaULgkF6knA86HwAObml+VE1AuOTaFV4AAr1JTAHwk6fH04HK2dB4vh4af7Zf1OHIo8Wi9iqOQsvk5jG7fJqBEGMjWm2ED4JCrNV+BXINDpvL8hM8knHIv6cUTzr7GNYKGwiUPswQtEgSFD3rCmM6l7LvBc46Egugdn4PEOPSysFdO3IyCwbEfppTta1SBXqYs+1Bxr5XhKjRu69zNpdEky+54CJTpE36ASHvaWZhm2bCSoufZZMEDqJ3OzqbLhNn6CIZSLHLr+tEHpK2WTYfjrOS8NjW9hZSlO+jJhsg9njtoSNyU1QpRWiBwGdkBcLlq2JY9MQLQuJ13TyyTkcJKrnpb95GPF47kkao7+mm4fzK5OFL15kFs0WuJpHkrlY8fvj6QoXwRtsEtZJV04yTOOLPaMVCPp2xBA5+dbsWAxkwlMFZfvEs5WobtjospMnNGe6HQDcHyZad7q6ECC1ZXWnH6IoaGLmKyrYtE7vqIBHQSBD2R7Mp3O2R1FiJw2H5ZdThRMcfaUVw/rh3VLWLfzRupEwkHgkKx5zHEmbRprusiCN9DYyr4ACjovuYZvIUwdL5DZQgJ3IOrU8AhkaVwIk6hSU1AeI4apzfYCJQbkOdBT6VD+hF31lDJuGNcwFi20LtjbsZwN3mtWLnCk57CqLhIf81pFmefwpoaRGTD/WPaBNp/XbiBqW8y3eLbnErqO1wlw1tflO4kntQ+mha887qDDjgJpcjJ1eo8XpivwHXQHrt8OzKVZGgUW2HRo3pG6ZqiUIhAFOumdR58m32E/ZNu9A5iklG/3D++UEG9EHqVGHT8whAIN/kLqZ8+4Xs1sjDTG9gyK81tW5m1qvX2yR3ID9yajSkv/aCYOq4zwe00ZdU7l2g4iXa3zBToGsre2TN0k0Fl7pYJ/MvsRl3Inleb+euzPWZeLRE3083J3691Vaqx1sIACY8+1QHUiHunkO0T2FRxP7UY0qsEIvnh3e2gjaxOehj6bx+Ge+hL9f4ZxaxlnOydZU0nUDL5s7LCjwBqFFKpM6YksQ261T4oi9Eq1HfZXd30RvYur/7ddoUGrXAxt44SkveaPb11Oqi/67fsbjFb+BJXPDvlX40ZnmXB2hcuW43QKA9lHUdsh6rcs+TVVA3nmSldyHTDsfprW6VpUqlotiOe9w/mrZix7A6KZMF06yQov5cUR50nn99l59xB68kpqGw8ijtPBntQK3mvqhm3DhDO95qz7b5KeB9NRq/r6nA5nPVB+Go3cqg5QZVqMvPGxsmx8Mh9GwjRTgjr4ysIZXkx6orOw8WHjyr9dkccsi/2MNolWYfMa7nDf3Hx4hXgrPMVuvxL+KqFCQJzveW0S5AIR6fjyuWMA2YyB5zohQRWOQfY9sQJQrZgaR3uU0cS0Bw8VOKXBxSfJGv4nilVuq8phbGcmmHOqJQPj3i7dSzhZNVQdnDxsqAM0KlbEZVSfJWosqvKUIGFXDphGQxGdTTrSRUkEBYzcWvOIPBPV8IHR7h5Eq3Mnr4BKbfkA22NO9Fp5E0x+y6rbUd44A8fHiVzxMtsOZF8zPBFmym4jUHvi9A3PLQyngAk6M3MgzWPcJ0HJh7cZ+dIcFI81fdZPf/SSHin2xRc8kb2nV5d9DRhZ5FiuKcFZQW8mH2ncVUUUv6petdjs1jgMlLQ/EXNBR9xSXW+dVF43gxy7bhamzamk56b2A2WPLGHJnSDA5sIldg3+E/RUAME/kI4hUdAYjyzvu20AqJRWDnvUZnstjhZfgB1Kk2q8HQU0dgfLHj5L+92NIMD1p77IYu9++Rq0DHLwCaXVHpw4ywW8q2ZGw5ImeK+AXzru3F6CHiatotPipXePjto8MVbv24bw/FGBuyi44/7JrBoJ0kNXuokh87lYg+FmFsA4Akqez12aFpyzqQEtDaxvFMZyWJ2KqpsPF27ynncfn1YrOtuMXDgc0hjhDzs+BYYc1lVRV5mp4csKooP2bB4g1kxvF3P3Vj3ZUGzXiI4XKY+V5kCLuuDKgsjPFgDyRjFJpAE0x8wdwLIS+uNiIxmRTZ5Hg+cX01oLyBU0Uys+WEMc7dtg+rRYiv5q4omNqpdrpslZi7chIey3lU+Hp+qLyiHxzPavHUq7e8wOaSzrIsqBkQ6wueqBo6FS4mZAjMozA8XLWHrIsF1mfSgQbDxWNOxO9kyXx/K8tGx6pw+XpoEpyST+KIBgH6qZHij9QuQB803GkCNDrPhsaUMuNRcd4kQNioTfFcswizK/nAZcUysxo8p2GRNFj3P1qPUZtYDwYX4fC1RUzv2Tj1YgNAP/smnVEsK6I8ej5Cgpf0xDr4xGlk//jGLKyDzLmY0d1GW+DoHUu9bkf4vBUwvgHQEVQyPGdaM7O/sfnBKoaXeN6fk8Zhw2BGx4aJge3VdcS/Ci3h6ddxviAK7Igdca8txqYGQNS6ZFVumhDcCUDO4o1PJqzAUxwZkSMcywOvbwHhQgd46KfijdQMcLgetV5ic49aXkcnAqzDebsCvL2iRx0MqWsH7eH1k1hutx0sv4jnldr8evacSc+moce4eCrNdNgb6a2i/OCUP54+xLKhgdKhcZqsUkUo7tdky7QrkN0eiT6cqmWFNhP0dXgYnPU7p48MuiCcyIOp+OYUvwETw9l5wvwEymEcB+Ps0LVjUi6bd/Wx2vJ1Rmmt16OE7Ni2RKiE/NKWHGdYRhwc5dXHR3nFejBZZMbltZionYmcZ+DgR4FQllkvatL6Tq5DzgBWpeqXvxCPbxD+dEHEjzx4/ZFVlV2jxRakPzj0iZs+/RamSGVoQvZGVAC551RfjjWxyzkAkyFzyZfSfxOj4JY4ujGqKGCs8qIGUHLTIxhWILmneJe/dTT9YqMuu0PdFqlS4JOLRG2Uo/TGQg5zP9edsTY3Rp0YCXnDJLL7P1ywv1tIQhmzgoUXMDvOv8m8YX0SFCLP56g/a31iV4GADaTqHnHwSqPw9VHJ8eITUlxMPTZGMvswnA23tk5qY8EwED3CkOVOVxJvHP/OUHSxeYNgcbXDkYhwyrkOUVbi8yW8UHhpaH8zzxHM2dfAo0rpjtoZfqZ19WXHKiwsKk1kQfNnFhTKhK2+t8+MvMGZaxrpuJC+PsJacmdhhDVHCLJnxNUwCxaO/nDPoxR6MfI1qEKcEoaDsusUpyYhe2j75iMgh51tF9HmT6MmHJX25jK+IFzchwAvHrrSYkI0KMWUDeQX5I6idLMqj50FC9WUHAKPZXs+HBV/RV0l4FE4XTRxnd6x9vEcI263PuOgV0jgezXcJfAmaZhAmHFclQ+mWT61vn/F0TAFqSC+/dV4SCpmsrnZf/NNSW4vRH1gZwnk/M8y88Cv1FKJrupaF07mFcN141birWQaiB98C5oFmt0z99TZ9S3qgJQ1v4WwOXjJcjmuo01lTSGkRI/E3jHNmPSFharmpLgqOQgPWQk9TuLxtDDd7KVJMz9uU61FIdd0QC9pNwLbJYCa7nMNuRVLAXMdyRIojCdsyJsbFlG6JRuy4RZZqJEDoqWYgfl7a+mjeExV8txBYpqbvpFmPQ10vHU26f8IecStARgjdvUKuodRLRZTeVugiDUpP3QokH40H1TXELqUaxXk5qWZeBOFLzhbvIEw9rrpFeWdN3d0Eypqcden2BqTQ4f4Ru8Bfzao3YZJa7rr+BDvAekcDyklrGJYjiS99bxkBcdto6r1t6QJ6Vvt0A/K5O+bOfZm40RronG9pq5IhDeVNPIXSCsp5BaMGkwQDzx9aBG5y8wqfv4lcnKGS/BYTQdRyYfaTJIgyYnjRHHBexV7PRhqVO+e3hHwbF409kJIKx32k0FnxAnGsiNeHNmYGh4LcQCJhusALZJJcUPQ4VmBquI917I8AHHeAia/ZXQHGMPQ2UG20sAnepkIjlDGit0mjjUSyvv3L2HLirTcMxHo08G8ae6yOofgvgp4H/2IjN2CIQHEnYh9MGxfwJ1TG+OhRr2khFietO+vps5Dml2AfmNRd3lvrCh7647i8Q2avPHcMAs59BAYS3iEnvQ28yngbBoJuWbZm143omGqdG0p+HLYT9W2y2B7EHnzbKK0LwSTkkS1pvXPp27Rvf2KKgp+gQEc+YPO2rwsjlC1vY2EMhUzzbRxs4LSw/GuuxIKtpnhuCTSO5s2LiWzBFNnxNn5+HXFN+2AcJCY/1HFev1AYvjvMdiTWggju+aCLm94wLUSr+HIdEE56edgL1xaP+O4Bos6Iufs6dg03ZZvRuSDSltEhb0VfCazFfLueAp2heoNfsBpiaOy3SuIiBRDpuAD8ee7QY0PvqdkaYpqQKqvzDlRyBS2kMvA+JfTdJyd6kiXctw0o6oSO6Nrddhc0Zu1G37XFbCC21noQTC8wiiiWUdMuKDZ73gkBhAq/uUHXaSfhbnJZ52wLvdvlcjezsEPcT+2t6SBmle9Ury6GdY0FMN6+U/CIKzcCRXmDI2HXh70EOJQxx96LOsA6Cg8gjvsA87YrC6wW6al7aCaV9fBpctK7G8SyDldy1WNqaNZ1Wacix6UdCxIJ3LWKDylgDHHdyaDtevJG+F+iPvTTKxrrXTHIlzmb601+Y8Dk2E7YQwSjimWmorTDsvdwlk2d6aq3lluBfjL5ht0L1xi/bOfXTwutcDTxumVv0I5rp/mVqqkXnmV+WZDLbMUNdJ1JqOIJ+B1wtf3jpoTrWApyd7hNjXtGCd0umXmzdEm6ba7uqesuE3JP4qR3A8EYh/2E7Fg8gXTEIJMPxnHbfXFzwVYD9FMbWjiaYN3yypWd1iFmVyB1Mq4Uvv19Ge/ObAV2qke69LzShx7zLRYR6KBRr510TeSROqu9dh0mWfjqcpPP1Bw0DNIchROnR8aAX+msrjOBctkZ78HXse24Ktj45krn8rqY1LDJTeH+hkj2JEG9oFhZfYkMLEVKr/TSsaH7SxOLL/lhcyewpTfg0+XbRCbcgBD+eA1wsg5svFUO6yYT8XTttfcjl6SR+pWlhv+gneKeTqvcdcX4JixyxF0HoHETbvosuboBzXqPqbdbZfrtNNAdwF4c5x2kIqPRvAlq7wDocNyGLrhR3HnSQh64AwnEdtYVFG7BJSBzYNrunSFG8EdZIZQbBneSHOA8PJDoTEvAjVxpvHdCyby0Se4VDiAweWDeBAsAN47iAi6eMfjgHnXnDYSpqGOkmKQgg1JzgpCJ0EySpDVjVQt4LNBWtXV1A/HERg3YplkOC9Z+ufCfBJ35cO2vnf9f3y/rWGtTDgdcnfceeH+7CzC/mOETJ+KcUGivhKdcuy8exv8nQHXGwl/nh7R1AHcGu9aVesKZe47gyiilH2ltZ8NdANzQmgqCT10QzGtcf2jQJ+mgzkr5RnaahX4jHcicysRnVMF7EixS+n82IUifAIuQ/emB0GodvsffMQZjXkHn+BJ0jk38OEJP4gmHGbECGgbom8CBxe9GgLuyoN7n2DetL/Tjz94hRSJ23tX1DR7vV9fV7BkI/zWJmZHfZu1mGnceYwTfanO+sucm3Ehn/9ZTvgDk6rgwk/+9lpS7oSOq/fLeoucpPaImv/AU5k/r3+69Dz8aVrkqX2onbJE+fdEFsmVGM+bo2Ki9i1qAPm/bm1nx/CvB94v5nL9uHeQjfDCCRbyTBDuLD1lep4OvOzrx2tyFcK0If96C4rafNjtQCavRvMZOelcl/KIzzM8Jw5n5+jDenncLBH7COC2Mlu37NaCH2E40dovn0/85NlvCsVTNGBwobyw5j9YXE/uX6RQE3ZsdD6+e1j8NbuooGjOGFmCE/L1Jqbkde3L00qHPppwA+Y0Zysky/zUw33pa1XuRUIY+hcY9/Oft8bI/AHPaCWAjuw6OcPkfbLmDPXBTDkcT237bNHUbOW4PpridXbbi5xEvzg7/bGG8rdaFQ0vKRCRxV9zPwCcP96Q4fLc49eqUncmeCW9e6wLV6CYnHxxlDcSCoT5Yd/L1BbEkIxQcNAZ6y57ZpYH1OMjzHtcOijNxfN90Ra+DDqXwUm0Ue42B/tmjdHuGi7JsWUHM/+HuG9HQBUgn3+qCtzhRGUejYr00GW/QgPK7v9t1wvK5N/TCb8HVpj6xls8p9o1ANAxevFs6Il1LzVmqWGE5rx97LF6iX8mGhr6QXz7sRUfNS/diYP8Eq0fvJ7Z3Qni93p3j3GLCnn1lpZ2NPh65akfIlUs3TndggglP98SST31Bb4RkTfZjRbn+yLabW/ZKEcQS3j/77vKgHM9UtPodr5OedFlPPtGN/j8Xa89L4XuuEwB3keBsNcC3e+uS6WWTUY3jn3e4Fpf7NP4Re61RsuQErHncW/ofP/11r50ngkq8CwR9YULrUutj13cq1NzJvT3pbXY6npdaTRf+bl4WXkVSsxVj97U/vc6vnMR7D9Lwz3R4jdZVh8aRZbt25oMtUctxwAujj7qJleGCSNOU07zgTzjiLuAlaXKQDlx9d36Si884M93DHMYsRbc5R++c8o1AZhR0dfEpjMz/LsS8RWP5EEvngI9D2jWTz4prhnzyerQsTsL/+ydgchw8fJk5B1D5ab1rt1v5nQtfeqg2V8S7K/0/cq/xvO+Q/+Bu+HrftwDX48+eN+TUleW8oncWte+VAuv7vOaLafrYlD0jxPCM1XMAV1cXfgQWzb7ansXB453XcS3GBf5ED3mHqVEkQf9brsMfOT4Sn39NeJMT+X9KlewwRU2b4rn/wNmd1qCdF86sK5zpvFS8inoksYZpmfubbJ3ZGmA9FjZ78ISW//8vfcoy2V2GyJqwnHItFlaCUNo/ejN59ys9FF0a5KuLe5V8u7s4p2NuTB/HQ778Wk0qCu+VQI8XRyw8frBAHoCEdQjx2I2ulM+8Gyn4neh7bcZvhrjTFfy+5+MlakV6xu2fIszIcrj0g9vGPOv1HvYL+gnx+bQjtyOBWCaR+B4MztZZP9Nz0xebLwyKV51UT8P8sXDaONZCef1IbQrR4zf/1pZoS7mct+PlslY6RMYkWRAV9794J7TYwFflDTsv6VMXu17jYr95sX0Mcbfq6rhFIFjORJIOMyKZXgyx/fZojDuXPTL4FDF2DtJ16z1FLouae1v3qTfXOKfZqN7ZX3pr5ikVbA9of7rITHS5cd7ydA4OkL7oL/cNQTP+Rr6rEc0xCh/aPF4It/FX6BARcTrKpmaL48Z9tBAaWTDsti+Dpivy/ndknMNKQxU+WS/efWFv4xCHIPF74zJWeqTTiLs4OS+iMV/S+5TrV15zh+wUZYxex/vWQellOlR1Ip1lvcsulodw+Nk53AkRgJsDl5yeSKOfRM60M8S3bM11WzeTnASPLf/sjebA5CL0rn0/RuUsLSxyoj/H36+xr1g7GPS+Lt2Me6J03rcXh/l88Uk4Dl4dVr2YJPoxRh1WG7dWNCV4IJmVST9Qh/dPNgoM9nPSaZVCs3WYlwH7Av25zNLp9pHx48z4L3BYLhb/yCkxsDxf6uM7fxiWwo/DFPvWVuOdOroeQ2CBope6ZYVxaaSfOJ5n+56dtvHoFHrRxnY1lpHjryhXEfxyj47bebOXiuJvtzu7Ari3SvmX75Y="
+                                },
+                                "PivotOffset": [
+                                    -0.016246796,
+                                    0.3094449,
+                                    -0.0359601,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.3948936,
+                                    2.4444964,
+                                    1.3055184
+                                ],
+                                "TextureContent": "rbxassetid://121551118878179",
+                                "UnscaledCofm": [
+                                    -0.012159326,
+                                    0.09272734,
+                                    0.024790216
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    1.5538738,
+                                    0.748842,
+                                    1.5391179
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.0747742,
+                                    -0.006070506,
+                                    -0.01576577
+                                ],
+                                "UnscaledVolume": 3.747705,
+                                "VertexCount": 741
+                            },
+                            "attributes": {
+                                "Rojo_Id": "5a5b4acf97c962d0cae98edf00003198"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "LegLeft",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -85.57994,
+                                    1.4939225,
+                                    91.083206,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.1441154,
+                                    1.987845,
+                                    1.132942
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://74286180922451",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WCEBZ0gADZxw0dg1lYHxWg+MuB8gNMIDvVru9jzBUoNbr/7yVTxdGWtYEp9441RsD6ZrgSBhPOEycJOAgfCTXHNjUqqBvutz4MY5H/25F59GbAAsACwAPooBOTfwL3dV6XqY4E0v4Oi4XXWrS5CYbNrUecisOFh9gDseChEB6es+4uSIWbemVYD0PvasbcHDRYQj7tiesUTVOetJPf2tLkd05ge6rDpmiNWWwUduJUbF3KS+8+0GFheplRMxKZtn98SFQ9E1GyqQVUJaLvWhMWA5M09nZryiNkFTGZZWdoaTF9UYDlN7IcBUlVrjaSS+5uhv7TqyCNTNHOWMS5zDk7xni7TnDMxXC/V9eFuzulfXYlS1nWNL8WAVNsKsS1xoGh5qZclu4bkp1FB59WeCH8Mc3Xvjs/+OwrxMTkuPoAAnL0X482R6IQ9cgqDphkr4md31w/+eO2es1gXm4psLwQFWjg0l9HynKtUlYXC5hZJMWKdLwwb8XnnwxebOXbfn9LD2yojBp4PA2JpU3YfBnN9QvKwloOWWuWNUUHMIXxHnkWK+jXIDtIpD3s/yFxNh1TWB+3u0jFRcVm2JecmsAqzbcHMMyrxR4SiCAojAya9cL0hd7wnjlv9q7RL0lzmnEG91EnmbkhNXsDpoggHV+OD7Hxyb+7nLT4sD2ijgS0pLlG0jHJJtIKRb1HqgmST/OEhb9FyNyMaG9BI+Tdwcr71mDIeJir7/6Jj+bxwR1zWwW5u0lml6NyjJ2+se9LCIhuv7Q0ysb9ctHac4Yu71UKCN6h2kzkN1a77/2e6nsWnraMZXHoGQmhQGDzV5YA57ROnPMwbToLgnQjxZcC3vdNknIPde1/VnqiEugOfUaEXG6cDs/L7nxpiv0zQjo4H9GEwd9mm/TXCbJsGrof1rowg0P4wDMd+oxL9ENDHHnOCuxqFus5HxSsusroYJj5PfLMdiHSz8UgQ2d4ZXfFO2cN1Ui1X/DNgfUke7peBwJpV2tD/WDSvUVQ8Er4zZjseXqFtiMs6GE0KdJb5d4LQxwBpfUX40cWAj6jBKKOkMgqTgoKCFIY1oCwYoeocMBIaKYVaxuuk7JgMX0n1J9LdOroU3cjIb+3OH/HG1y5viyfafcX5Zs+8GuGgS3Vzxfnw5rsZ16WvTo5TXyTaiafXUfHS6cJhgw0MlJxqmpf3OKxgTcE8+7SYC43DXRDF3C/inDwBYX93iDYv7Fbc4FtJ7ZrI14eON+z5LfC923X44z5OwVsf8tV56c/f47R7dri/bo4V/zShTVhf6tNlD3MwvYL5506JG9XK5T54dcNc+IWd4cX7+v/2hx3WAs+lttEZ9HDX5ohXZLEX87IC8hLszHPJ7pBKbrzZL8uWArlTLShcoBCjAGAAAx4T"
+                                },
+                                "PivotOffset": [
+                                    -0.04096222,
+                                    -0.08216679,
+                                    -0.05756708,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.1441154,
+                                    1.987845,
+                                    1.132942
+                                ],
+                                "TextureContent": "rbxassetid://121551118878179",
+                                "UnscaledCofm": [
+                                    -0.02364558,
+                                    -0.16020629,
+                                    0.0007617097
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.5941249,
+                                    0.34889832,
+                                    0.5895812
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    0.00431194,
+                                    0.0011627825,
+                                    0.002204146
+                                ],
+                                "UnscaledVolume": 1.7279383,
+                                "VertexCount": 158
+                            },
+                            "attributes": {
+                                "Rojo_Id": "68fc5ab82a4219d5cae98edf00001311"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Torso",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -85.09236,
+                                    3.6936855,
+                                    91.08945,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "DoubleSided": true,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    2.1986465,
+                                    2.1875577,
+                                    1.2037516
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://113965459105764",
+                                "PhysicalConfigData": {
+                                    "SharedString": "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"
+                                },
+                                "PivotOffset": [
+                                    -0.00075912476,
+                                    0.063988686,
+                                    -0.34024978,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    2.1986465,
+                                    2.1875577,
+                                    1.2037516
+                                ],
+                                "TextureContent": "rbxassetid://121551118878179",
+                                "UnscaledCofm": [
+                                    -0.005938026,
+                                    0.004103913,
+                                    -0.03131852
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    2.3184462,
+                                    2.1714377,
+                                    3.4501207
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.0044436734,
+                                    0.001986113,
+                                    -0.0111187715
+                                ],
+                                "UnscaledVolume": 4.904046,
+                                "VertexCount": 748
+                            },
+                            "attributes": {
+                                "Rojo_Id": "12140bcc8f6de80bcae98edf0000160f"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "LegRight",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -84.62381,
+                                    1.4939225,
+                                    91.083206,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.1441154,
+                                    1.987845,
+                                    1.132942
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://75957252642415",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WDwBE0cAFQqBAAAAHXaIkCwAQAAOHwFAADWbhK/tHF+vz4EEb9AchI/Pz+UlhYKSmmVor+sellu97YJKFpcFJtw4bPAe5vVpT2hKE2qly742SrvUkoVUCfeltr2plKlt18AAA5S8D4sv30/1A4LP2SYuz6xpu8+qXkJp/DxPkST3r4uAXVNjAC/aFt0oPfxvlRrfkVrEj+eHrU+y4LvvjniDD8AEMw4cU7tPpooAT+86Lc+r7AJP4ml9j7v/v0+Ki8OP+eu5L6GYOg+uhkOP8AeBL+wVeY+xyH3PpvrAr/gt+o9NsL0vlESC78WEw0/exf/PqsO+b4lH/c+vPoOvzIhpT7ccwm/Q9QMP9U47b7adUu+6rgA2TYDPyYx9z6vWQg/8bch1GAIP2+92L4C7/qRI+0+rmsBv6sE8b7dieC+TOAKv4lk4r5I86w9LGIMv0759j6WQAi/Vx9hngO/UByzvnHnCr/wO8fh/Aq/tVu89Qq/eOd1JO0+z39IvwCAaDh/Tfw+UsDQYgg/iCr/vsM7Br/T7GS/PjbrPowcDL8iPFcqmAm/RZUvv3g++L4AcDf5ZkbqPQBUprouXwg/KDKbkDEHPxZQ6b6GRsi+iOV2vyRCrj7uTuW+RkFvvxBKfsvW874AMAy8QMHmO7FDfr9gtxc8xkrIPv0+rr7paSgI8b4E/vy+4B5jvNkVvNQjvr8QiODA3gq/zlnYMPgKvzxGxxcDC794KrOn6Qq/8poHv7+7vri+vL4EWrE+Yt92v4FDyD7AL+c7tHFoy/RH8T6i8LI3Cj+DPes+vr4ArJe6sj5+v+POFrwSRX6/DPDkuzs8PpCFiOz9PtbPET87Rvw+vr+/v1CXjFsIP2cs9z6aEDgDP1vkDMxI7T4I3UM67b7UHgDQnQO/JXk+CL9/qCGtMRKRZZIarR2AjtDQVgdhTMyMkoDX3xdUnT1ZSDuiVufFZ4/m6yu7gj8/OYcVoecVl5Q7hy/8Z3IimSHnq664c7jkqHi3vbbFWiQXFo9mp4Z2ll83uR7b9UFttDXiC5gksalcBLQnePS+c/zL1J5fdfHi+T3K/7/J/IbAiMM+mhT59IDY3cWRLyLAIRpPjkaEYVEp9ogfE4d5gZSbf34heSC5LjFX/t53d3SdPNbcbLxV3X3twQ3wQ2bJ5lXQS8fMDRdSB1JhmpvDtF79DP4X+MWkK2Acq7ZeY/clWkMT"
+                                },
+                                "PivotOffset": [
+                                    0.04096222,
+                                    -0.08216679,
+                                    -0.05756708,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.1441154,
+                                    1.987845,
+                                    1.132942
+                                ],
+                                "TextureContent": "rbxassetid://121551118878179",
+                                "UnscaledCofm": [
+                                    0.02364558,
+                                    -0.16020629,
+                                    0.0007617097
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.5941249,
+                                    0.34889832,
+                                    0.5895812
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.00431194,
+                                    -0.0011627825,
+                                    0.002204146
+                                ],
+                                "UnscaledVolume": 1.7279383,
+                                "VertexCount": 158
+                            },
+                            "attributes": {
+                                "Rojo_Id": "4b1ebc61a62d8b53cae98edf00000487"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Head",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -85.10188,
+                                    6.169238,
+                                    91.389786,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.8741035,
+                                    3.099986,
+                                    1.8906975
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://77433589995804",
+                                "PhysicalConfigData": {
+                                    "SharedString": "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"
+                                },
+                                "PivotOffset": [
+                                    0.0015106201,
+                                    -0.19257975,
+                                    -0.05570993,
+                                    0,
+                                    0,
+                                    1,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "Size": [
+                                    1.8741035,
+                                    3.099986,
+                                    1.8906975
+                                ],
+                                "TextureContent": "rbxassetid://133681755358978",
+                                "UnscaledCofm": [
+                                    0.000029982379,
+                                    -0.50563425,
+                                    -0.16802533
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.6040184,
+                                    0.42100623,
+                                    0.7979443
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.00009379212,
+                                    -0.000033389035,
+                                    -0.19392861
+                                ],
+                                "UnscaledVolume": 1.0944163,
+                                "VertexCount": 1599
+                            },
+                            "attributes": {
+                                "Rojo_Id": "578f19a2c6858023cae98edf00000de6"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "Secondary",
+                    "children": [
+                        {
+                            "className": "MeshPart",
+                            "name": "ArmLeft Accessory",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -86.60187,
+                                    3.2685504,
+                                    91.05522,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1,
+                                    0.48565817,
+                                    0.9440309
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://133254238207165",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WAQAH0FANQHAQAAABEAAAAeOwjMvzCoeL4BrPG+PzCoeD4BrPE+bdWFArd7qgK4TEU+LF3QvgGs3j74dms+LF3QYMLePT5YvhM+B88LvgdH/z2/tbX2vzDZ4j2+XkLBPeWf8ZtZUJb69rwwqHi+PgUaLz7HL7U9aSGhvwmHn05ZPSxd0L4aKCAvqB5wWIlqOHtw4yf6eoGP4yAfSz8FUQIxExD94pNHHR6vJ6vlxJdMBAuU4wg="
+                                },
+                                "PivotOffset": [
+                                    -0.011867523,
+                                    0.044961452,
+                                    -0.21159308,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1,
+                                    0.48565817,
+                                    0.9440309
+                                ],
+                                "UnscaledCofm": [
+                                    -0.015763158,
+                                    0.092428766,
+                                    -0.018633118
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.0029175468,
+                                    0.0058210604,
+                                    0.0031711922
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.00025889205,
+                                    0.000105414154,
+                                    -0.00017076402
+                                ],
+                                "UnscaledVolume": 0.03138766,
+                                "VertexCount": 31
+                            },
+                            "attributes": {
+                                "Rojo_Id": "1ec379c6976b161acae98edf00003831"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "ArmRight Accessory",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -83.60187,
+                                    3.2685504,
+                                    91.05522,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1,
+                                    0.48565817,
+                                    0.9440309
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://93220333631715",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WAQAM0FADQIAQAAABEAAAAeOwjMvzCoeL4BrPG+PzCoeD4BrPE+PgulUK/blgK4TEU+LF3QvgGs3r74dmsFGi8+5Z/xvpb69jwwqHi+5Z8+m1lQPV5CwdniPSxd0L4+WL4TPmDC3j3HL7U9AazxPmkhob8Jhz0/n05ZP7W19j4HR/++B88LPgGs8T4aKNAuEKoDYFqpXAOAfEYui0xJS4Mn3MYBCXdOd+9u3wd5AGo7Hrfl6yFwV8rFn3LQTvAI"
+                                },
+                                "PivotOffset": [
+                                    0.011867523,
+                                    0.044961452,
+                                    -0.21159308,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1,
+                                    0.48565817,
+                                    0.9440309
+                                ],
+                                "UnscaledCofm": [
+                                    0.015763158,
+                                    0.092428766,
+                                    -0.018633118
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.0029175468,
+                                    0.0058210604,
+                                    0.0031711922
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    0.00025889205,
+                                    -0.000105414154,
+                                    -0.00017076402
+                                ],
+                                "UnscaledVolume": 0.03138766,
+                                "VertexCount": 31
+                            },
+                            "attributes": {
+                                "Rojo_Id": "64d8563c232fa42acae98edf00001e9f"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "Torso Skirt",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -85.09236,
+                                    2.6508322,
+                                    91.040665,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "DoubleSided": true,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    2.9809341,
+                                    1.9725394,
+                                    2.1097226
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://70993168524896",
+                                "PhysicalConfigData": {
+                                    "SharedString": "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"
+                                },
+                                "PivotOffset": [
+                                    0,
+                                    0.11379981,
+                                    0.029803427,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    2.9809341,
+                                    1.9725394,
+                                    2.1097226
+                                ],
+                                "TextureContent": "rbxassetid://121551118878179",
+                                "UnscaledCofm": [
+                                    0,
+                                    -0.1714884,
+                                    0.015969703
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    1.377971,
+                                    2.403176,
+                                    2.5351393
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    0,
+                                    0,
+                                    -0.06603174
+                                ],
+                                "UnscaledVolume": 4.088907,
+                                "VertexCount": 154
+                            },
+                            "attributes": {
+                                "Rojo_Id": "42d8192dccc22a22cae98edf00000a95"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "LegLeft Accessory",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -85.59775,
+                                    1.5067585,
+                                    91.08356,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.0373497,
+                                    0.8745698,
+                                    1.0809106
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://116346282249037",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WB0AA0LAHQUAQAAABkAAAAuWwwsAQAAwMcEv87j375HWwq/AMgEP87j3z5HWwo/uZQqFLKutkCvt1wHHIwEP9oqoT7dmu8+9IfDPsF48D6lCuc++x3GPps4Cj8ZyOY+ppqxPkTzCT/W/Oa+EMDe7LbfPk4R8b6H7+a+gFbRv7Xbxr6M4r4+8BUKvwyFAj/SVIq+nLnovm5qAj/xB5u+iFjovvpkqD5Iq9S+DrIEvwpQIj7O49++c4gEvzji5r6kP8Y+IgEKP8mzBL9LJso+ajPwPj46sPA+Iq0EvxJbwz4FXfC+mcfmvrqcsj5V7Am/9ZofvqQ6k74DiQW/nTGnvWGDtr4iEwW/k5qHPF/o0b79uAS/KzESvoVHiT3yBgi/DJLiPui2qb6KUQW/0FziPs++vb5DBQW/Uh1UvhW2Sb6PIQa/ocMGPa5Qvr5U/gS/CQDV02QEVmPY+hKa0FHrBoC4cCCExj0C"
+                                },
+                                "PivotOffset": [
+                                    -0.03860855,
+                                    0.006409347,
+                                    -0.25301751,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.0373497,
+                                    0.8745698,
+                                    1.0809106
+                                ],
+                                "UnscaledCofm": [
+                                    -0.023547003,
+                                    0.17801319,
+                                    -0.02625226
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.0061682193,
+                                    0.008193305,
+                                    0.0056027602
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    0.0011971452,
+                                    -0.00062569114,
+                                    -0.0017274318
+                                ],
+                                "UnscaledVolume": 0.03800642,
+                                "VertexCount": 41
+                            },
+                            "attributes": {
+                                "Rojo_Id": "5bdd215eb51ca7d5cae98edf000003ee"
+                            }
+                        },
+                        {
+                            "className": "MeshPart",
+                            "name": "LegRight Accessory",
+                            "properties": {
+                                "AudioCanCollide": false,
+                                "CFrame": [
+                                    -84.606,
+                                    1.5067585,
+                                    91.08356,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "CanCollide": false,
+                                "CanQuery": false,
+                                "CanTouch": false,
+                                "InertiaMigrated": false,
+                                "InitialSize": [
+                                    1.0373497,
+                                    0.8745698,
+                                    1.0809106
+                                ],
+                                "Material": "Fabric",
+                                "MeshContent": "rbxassetid://110195699273457",
+                                "PhysicalConfigData": {
+                                    "SharedString": "Q1NHUEhTCAAAAAIAKLUv/WB0AA0LAKQUAQAAABkAAAAuWwwsyAS/zuPfvkdbCr/AxwQ/zuPfPkdbCj+qlEIL0qJ1q7dflgbJswQ/SybKPmoz8D46sPA+1vzmPhDA3jji5j6kP8Y+IgEKPxnI5r6mmrE+RPMJP6UK5777HcY+mzgKP+y23z5OEfG+Iq0EPxJbwz4FXfC+Uh1UPhW2Sb6PIQa/9ZofPqQ6k74DiQW/nTGnPWGDtr4iEwW/k5qHvF/o0b79uAS/ClAivs7j375ziAS/+mSovkir1L4OsgS/HIwEv9oqoT7dmu8+AMgEv/SHwz7BePA+h+/mPoBW0T5HWwq/mcfmPrqcsj5V7Am/KzESPoVHiT3yBgi/ocMGva5Qvr5U/gS/DJLivui2qb6KUQW/0Fzivs++vb5DBQW/bmoCv/EHm76IWOi+DIUCv9JUir6cuei+tdvGPozivj7wFQq/CAD8Kt5U1/8oKkQFAoBzgUGwjXsE"
+                                },
+                                "PivotOffset": [
+                                    0.03860855,
+                                    0.006409347,
+                                    -0.25301751,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "Size": [
+                                    1.0373497,
+                                    0.8745698,
+                                    1.0809106
+                                ],
+                                "UnscaledCofm": [
+                                    0.023547003,
+                                    0.17801319,
+                                    -0.02625226
+                                ],
+                                "UnscaledVolInertiaDiags": [
+                                    0.0061682193,
+                                    0.008193305,
+                                    0.0056027602
+                                ],
+                                "UnscaledVolInertiaOffDiags": [
+                                    -0.0011971452,
+                                    0.00062569114,
+                                    -0.0017274318
+                                ],
+                                "UnscaledVolume": 0.03800642,
+                                "VertexCount": 41
+                            },
+                            "attributes": {
+                                "Rojo_Id": "35b8f30908f0786ecae98edf000012c1"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Humanoid",
+                    "name": "Humanoid",
+                    "children": [
+                        {
+                            "className": "Animator",
+                            "name": "Animator"
+                        },
+                        {
+                            "className": "HumanoidDescription",
+                            "name": "HumanoidDescription",
+                            "properties": {
+                                "BodyTypeScale": 0,
+                                "ProportionScale": 0
+                            },
+                            "children": [
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "LeftArm",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "Torso",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "RightLeg",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "LeftLeg",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                },
+                                {
+                                    "className": "BodyPartDescription",
+                                    "name": "BodyPartDescription",
+                                    "properties": {
+                                        "BodyPart": "RightArm",
+                                        "Color": [
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "className": "BodyColors",
+                    "name": "Body Colors",
+                    "properties": {
+                        "HeadColor3": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ],
+                        "LeftArmColor3": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ],
+                        "LeftLegColor3": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ],
+                        "RightArmColor3": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ],
+                        "RightLegColor3": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ],
+                        "TorsoColor3": [
+                            0.5,
+                            0.5,
+                            0.5
+                        ]
+                    }
+                },
+                {
+                    "className": "Part",
+                    "name": "Torso",
+                    "properties": {
+                        "AudioCanCollide": false,
+                        "CFrame": [
+                            -85.09404,
+                            3.5,
+                            91.06868,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "LeftParamA": 0,
+                        "LeftParamB": 0,
+                        "LeftSurface": "Weld",
+                        "RightParamA": 0,
+                        "RightParamB": 0,
+                        "RightSurface": "Weld",
+                        "Size": [
+                            2,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "4c7666158a5b62accae98edf00001288"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "BodyBackAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "LeftCollarAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    -1,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "WaistBackAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Decal",
+                            "name": "roblox",
+                            "properties": {
+                                "ResampleMode": {
+                                    "Enum": 0
+                                }
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "BodyFrontAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0,
+                                    -0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "WaistCenterAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "RightCollarAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    1,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Neck",
+                            "properties": {
+                                "C0": [
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "C1": [
+                                    0,
+                                    -0.5,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "4c7666158a5b62accae98edf00001288",
+                                "Rojo_Target_Part1": "2c7b3512121a99f2cae98edf000035cf"
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "WaistFrontAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    -0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "NeckAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Right Shoulder",
+                            "properties": {
+                                "C0": [
+                                    1,
+                                    0.5,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ],
+                                "C1": [
+                                    -0.5,
+                                    0.5,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "4c7666158a5b62accae98edf00001288",
+                                "Rojo_Target_Part1": "3a0ce8f2599ab87ecae98edf0000262a"
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Left Shoulder",
+                            "properties": {
+                                "C0": [
+                                    -1,
+                                    0.5,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0
+                                ],
+                                "C1": [
+                                    0.5,
+                                    0.5,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "4c7666158a5b62accae98edf00001288",
+                                "Rojo_Target_Part1": "7f3dbe543fcb874ccae98edf000006f3"
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Left Hip",
+                            "properties": {
+                                "C0": [
+                                    -1,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0
+                                ],
+                                "C1": [
+                                    -0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "4c7666158a5b62accae98edf00001288",
+                                "Rojo_Target_Part1": "683486c467a8e1bfcae98edf00002af6"
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "Torso Skirt",
+                            "properties": {
+                                "C0": [
+                                    0.0016784668,
+                                    -0.8491678,
+                                    -0.028015137,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "4c7666158a5b62accae98edf00001288",
+                                "Rojo_Target_Part1": "42d8192dccc22a22cae98edf00000a95"
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "Torso",
+                            "properties": {
+                                "C0": [
+                                    0.0016784668,
+                                    0.19368553,
+                                    0.020767212,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "4c7666158a5b62accae98edf00001288",
+                                "Rojo_Target_Part1": "12140bcc8f6de80bcae98edf0000160f"
+                            }
+                        },
+                        {
+                            "className": "Motor6D",
+                            "name": "Right Hip",
+                            "properties": {
+                                "C0": [
+                                    1,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ],
+                                "C1": [
+                                    0.5,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    -1,
+                                    0,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "4c7666158a5b62accae98edf00001288",
+                                "Rojo_Target_Part1": "6545b30f855e937bcae98edf00003463"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "HumanoidRootPart",
+                    "properties": {
+                        "Anchored": true,
+                        "AudioCanCollide": false,
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            -85.09404,
+                            3.5,
+                            91.06868,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "FormFactor": "Symmetric",
+                        "LeftParamA": 0,
+                        "LeftParamB": 0,
+                        "RightParamA": 0,
+                        "RightParamB": 0,
+                        "Size": [
+                            2,
+                            2,
+                            1
+                        ],
+                        "TopSurface": "Smooth",
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "61ab4978f7ccf2aacae98edf000037b7"
+                    },
+                    "children": [
+                        {
+                            "className": "Motor6D",
+                            "name": "RootJoint",
+                            "properties": {
+                                "C0": [
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "C1": [
+                                    0,
+                                    0,
+                                    0,
+                                    -1,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "MaxVelocity": 0.1
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "61ab4978f7ccf2aacae98edf000037b7",
+                                "Rojo_Target_Part1": "4c7666158a5b62accae98edf00001288"
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "RootAttachment"
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Head",
+                    "properties": {
+                        "AudioCanCollide": false,
+                        "CFrame": [
+                            -85.09404,
+                            5,
+                            91.06868,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "PivotOffset": [
+                            0,
+                            -4.5,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "Size": [
+                            2,
+                            1,
+                            1
+                        ],
+                        "TopSurface": "Smooth",
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "2c7b3512121a99f2cae98edf000035cf"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "FaceFrontAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0,
+                                    -0.6,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "HairAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0.6,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "HatAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    0.6,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "FaceCenterAttachment"
+                        },
+                        {
+                            "className": "SpecialMesh",
+                            "name": "Mesh",
+                            "properties": {
+                                "Scale": [
+                                    1.25,
+                                    1.25,
+                                    1.25
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "Head",
+                            "properties": {
+                                "C0": [
+                                    -0.007843018,
+                                    1.1692381,
+                                    0.32110596,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "2c7b3512121a99f2cae98edf000035cf",
+                                "Rojo_Target_Part1": "578f19a2c6858023cae98edf00000de6"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Right Arm",
+                    "properties": {
+                        "AudioCanCollide": false,
+                        "CFrame": [
+                            -83.59404,
+                            3.5,
+                            91.06868,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Size": [
+                            1,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "3a0ce8f2599ab87ecae98edf0000262a"
+                    },
+                    "children": [
+                        {
+                            "className": "Model",
+                            "name": "Cutom Hollow Knight Sword",
+                            "properties": {
+                                "ModelMeshCFrame": [
+                                    -60.71796,
+                                    58.32378,
+                                    84.912926,
+                                    0,
+                                    0,
+                                    0.99991906,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0
+                                ],
+                                "Scale": 1.346542,
+                                "WorldPivotData": {
+                                    "OptionalCFrame": {
+                                        "position": [
+                                            -83.60241,
+                                            2.6462176,
+                                            88.838806
+                                        ],
+                                        "orientation": [
+                                            [
+                                                0,
+                                                1,
+                                                0
+                                            ],
+                                            [
+                                                1,
+                                                0,
+                                                0
+                                            ],
+                                            [
+                                                0,
+                                                0,
+                                                -1
+                                            ]
+                                        ]
+                                    }
+                                }
+                            },
+                            "attributes": {
+                                "Rojo_Target_PrimaryPart": "2f67932e675d23a7cae98edf00000cdc"
+                            },
+                            "children": [
+                                {
+                                    "className": "Model",
+                                    "name": "Main",
+                                    "properties": {
+                                        "WorldPivotData": {
+                                            "OptionalCFrame": {
+                                                "position": [
+                                                    -83.601616,
+                                                    2.6829042,
+                                                    88.133125
+                                                ],
+                                                "orientation": [
+                                                    [
+                                                        0,
+                                                        0,
+                                                        1
+                                                    ],
+                                                    [
+                                                        1,
+                                                        0,
+                                                        0
+                                                    ],
+                                                    [
+                                                        0,
+                                                        1,
+                                                        0
+                                                    ]
+                                                ]
+                                            }
+                                        }
+                                    },
+                                    "children": [
+                                        {
+                                            "className": "MeshPart",
+                                            "name": "Cube",
+                                            "properties": {
+                                                "AudioCanCollide": false,
+                                                "CFrame": [
+                                                    -83.601616,
+                                                    2.656526,
+                                                    88.077324,
+                                                    0,
+                                                    0,
+                                                    1,
+                                                    1,
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    1,
+                                                    0
+                                                ],
+                                                "CanCollide": false,
+                                                "CanQuery": false,
+                                                "CanTouch": false,
+                                                "InertiaMigrated": false,
+                                                "InitialSize": [
+                                                    2.1421373,
+                                                    5.7714434,
+                                                    0.22725351
+                                                ],
+                                                "Material": "Fabric",
+                                                "MeshContent": "rbxassetid://79867811031706",
+                                                "PhysicalConfigData": {
+                                                    "SharedString": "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"
+                                                },
+                                                "PivotOffset": [
+                                                    -0.03666926,
+                                                    0.70577186,
+                                                    -0.0007945878,
+                                                    1,
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    -1,
+                                                    0,
+                                                    1,
+                                                    0
+                                                ],
+                                                "Size": [
+                                                    2.8844779,
+                                                    7.771491,
+                                                    0.3060064
+                                                ],
+                                                "Tags": [
+                                                    "COSMETIC_MODEL"
+                                                ],
+                                                "TextureContent": "rbxassetid://134748584191619",
+                                                "UnscaledCofm": [
+                                                    0.009051275,
+                                                    0.42470133,
+                                                    -0.0007868066
+                                                ],
+                                                "UnscaledVolInertiaDiags": [
+                                                    0.23830025,
+                                                    0.007951222,
+                                                    0.24581861
+                                                ],
+                                                "UnscaledVolInertiaOffDiags": [
+                                                    -0.0034134812,
+                                                    3.456689e-6,
+                                                    -0.00004898121
+                                                ],
+                                                "UnscaledVolume": 0.2111782
+                                            },
+                                            "attributes": {
+                                                "Rojo_Id": "2f67932e675d23a7cae98edf00000cdc"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "className": "Part",
+                                    "name": "Handle",
+                                    "properties": {
+                                        "AudioCanCollide": false,
+                                        "BottomSurface": "Smooth",
+                                        "CFrame": [
+                                            -83.60683,
+                                            2.7028816,
+                                            91.12733,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            1
+                                        ],
+                                        "CanCollide": false,
+                                        "CanQuery": false,
+                                        "CanTouch": false,
+                                        "Size": [
+                                            0.28017795,
+                                            0.39962906,
+                                            1.0847589
+                                        ],
+                                        "TopSurface": "Smooth",
+                                        "Transparency": 1
+                                    },
+                                    "attributes": {
+                                        "Rojo_Id": "65c914635a34579acae98edf00001b96"
+                                    },
+                                    "children": [
+                                        {
+                                            "className": "Motor6D",
+                                            "name": "Cube",
+                                            "properties": {
+                                                "C0": [
+                                                    0.0052108765,
+                                                    -0.046355486,
+                                                    -3.050003,
+                                                    0,
+                                                    0,
+                                                    1,
+                                                    1,
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    1,
+                                                    0
+                                                ]
+                                            },
+                                            "attributes": {
+                                                "Rojo_Target_Part0": "65c914635a34579acae98edf00001b96",
+                                                "Rojo_Target_Part1": "2f67932e675d23a7cae98edf00000cdc"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "RightGripAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "RightShoulderAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "ArmRight",
+                            "properties": {
+                                "C0": [
+                                    0.09442139,
+                                    0.3373201,
+                                    -0.006378174,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "3a0ce8f2599ab87ecae98edf0000262a",
+                                "Rojo_Target_Part1": "5a5b4acf97c962d0cae98edf00003198"
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "ArmRight Accessory",
+                            "properties": {
+                                "C0": [
+                                    -0.007827759,
+                                    -0.2314496,
+                                    -0.013458252,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "3a0ce8f2599ab87ecae98edf0000262a",
+                                "Rojo_Target_Part1": "64d8563c232fa42acae98edf00001e9f"
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "Handle",
+                            "properties": {
+                                "C0": [
+                                    -0.012786865,
+                                    -0.7971184,
+                                    0.058647156,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "3a0ce8f2599ab87ecae98edf0000262a",
+                                "Rojo_Target_Part1": "65c914635a34579acae98edf00001b96"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Left Arm",
+                    "properties": {
+                        "AudioCanCollide": false,
+                        "CFrame": [
+                            -86.59404,
+                            3.5,
+                            91.06868,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Size": [
+                            1,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "7f3dbe543fcb874ccae98edf000006f3"
+                    },
+                    "children": [
+                        {
+                            "className": "Weld",
+                            "name": "ArmLeft",
+                            "properties": {
+                                "C0": [
+                                    -0.107040405,
+                                    0.33806205,
+                                    -0.021255493,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "7f3dbe543fcb874ccae98edf000006f3",
+                                "Rojo_Target_Part1": "4fa2712fc6d21a21cae98edf00000a65"
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "LeftGripAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Attachment",
+                            "name": "LeftShoulderAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "ArmLeft Accessory",
+                            "properties": {
+                                "C0": [
+                                    -0.007827759,
+                                    -0.2314496,
+                                    -0.013458252,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "7f3dbe543fcb874ccae98edf000006f3",
+                                "Rojo_Target_Part1": "1ec379c6976b161acae98edf00003831"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Left Leg",
+                    "properties": {
+                        "AudioCanCollide": false,
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            -85.59404,
+                            1.5,
+                            91.06868,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Size": [
+                            1,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "683486c467a8e1bfcae98edf00002af6"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "LeftFootAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "LegLeft",
+                            "properties": {
+                                "C0": [
+                                    0.014099121,
+                                    -0.006077528,
+                                    0.014526367,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "683486c467a8e1bfcae98edf00002af6",
+                                "Rojo_Target_Part1": "68fc5ab82a4219d5cae98edf00001311"
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "LegLeft Accessory",
+                            "properties": {
+                                "C0": [
+                                    -0.0037078857,
+                                    0.0067584515,
+                                    0.014877319,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "683486c467a8e1bfcae98edf00002af6",
+                                "Rojo_Target_Part1": "5bdd215eb51ca7d5cae98edf000003ee"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Part",
+                    "name": "Right Leg",
+                    "properties": {
+                        "AudioCanCollide": false,
+                        "BottomSurface": "Smooth",
+                        "CFrame": [
+                            -84.59404,
+                            1.5,
+                            91.06868,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "CanCollide": false,
+                        "CanQuery": false,
+                        "CanTouch": false,
+                        "Color": {
+                            "Color3uint8": [
+                                127,
+                                127,
+                                127
+                            ]
+                        },
+                        "FormFactor": "Symmetric",
+                        "Size": [
+                            1,
+                            2,
+                            1
+                        ],
+                        "Transparency": 1
+                    },
+                    "attributes": {
+                        "Rojo_Id": "6545b30f855e937bcae98edf00003463"
+                    },
+                    "children": [
+                        {
+                            "className": "Attachment",
+                            "name": "RightFootAttachment",
+                            "properties": {
+                                "CFrame": [
+                                    0,
+                                    -1,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "LegRight",
+                            "properties": {
+                                "C0": [
+                                    -0.029769897,
+                                    -0.006077528,
+                                    0.014526367,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "6545b30f855e937bcae98edf00003463",
+                                "Rojo_Target_Part1": "4b1ebc61a62d8b53cae98edf00000487"
+                            }
+                        },
+                        {
+                            "className": "Weld",
+                            "name": "LegRight Accessory",
+                            "properties": {
+                                "C0": [
+                                    -0.011962891,
+                                    0.0067584515,
+                                    0.014877319,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    0,
+                                    0,
+                                    0,
+                                    1
+                                ]
+                            },
+                            "attributes": {
+                                "Rojo_Target_Part0": "6545b30f855e937bcae98edf00003463",
+                                "Rojo_Target_Part1": "35b8f30908f0786ecae98edf000012c1"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

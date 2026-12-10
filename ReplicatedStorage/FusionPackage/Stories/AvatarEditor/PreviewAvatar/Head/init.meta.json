@@ -1,0 +1,122 @@
+{
+    "className": "Part",
+    "properties": {
+        "CFrame": [
+            0,
+            19.5,
+            22.5,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1
+        ],
+        "Color": {
+            "Color3uint8": [
+                234,
+                184,
+                146
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "Locked": true,
+        "Size": [
+            2,
+            1,
+            1
+        ],
+        "TopSurface": "Smooth"
+    },
+    "attributes": {
+        "Rojo_Id": "70cb0a75424549b6cae98edf00003d59"
+    },
+    "children": [
+        {
+            "className": "Decal",
+            "name": "face",
+            "properties": {
+                "ResampleMode": {
+                    "Enum": 0
+                },
+                "TextureContent": "rbxasset://textures/face.png"
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "HairAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0.6,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "HatAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0.6,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "FaceFrontAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0,
+                    -0.6,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "FaceCenterAttachment"
+        },
+        {
+            "className": "SpecialMesh",
+            "name": "Mesh",
+            "properties": {
+                "MeshContent": "http://www.roblox.com/asset/?id=134079402",
+                "MeshType": "FileMesh",
+                "TextureContent": "http://www.roblox.com/asset/?id=133940918 "
+            }
+        }
+    ]
+}

@@ -1,0 +1,134 @@
+{
+    "className": "Model",
+    "name": "LargeSword",
+    "properties": {
+        "ModelMeshCFrame": [
+            1081.9214,
+            -133.41136,
+            126.3131,
+            -0.7208938,
+            -0.25183067,
+            -0.64396673,
+            0.2636248,
+            -0.9614646,
+            0.08038554,
+            -0.64106405,
+            -0.11213616,
+            0.7572603
+        ],
+        "Scale": 1.5320772,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    44.013977,
+                    550.5732,
+                    -535.18805
+                ],
+                "orientation": [
+                    [
+                        -0.6499009,
+                        -0.23870872,
+                        -0.7215587
+                    ],
+                    [
+                        0.26359227,
+                        -0.96126163,
+                        0.080593094
+                    ],
+                    [
+                        -0.71284497,
+                        -0.1378198,
+                        0.6876466
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "MeshPart",
+            "name": "BigSword.001",
+            "properties": {
+                "Anchored": true,
+                "AudioCanCollide": false,
+                "CFrame": [
+                    44.013977,
+                    550.5731,
+                    -535.18805,
+                    -0.6498908,
+                    -0.23870921,
+                    -0.72156805,
+                    0.26359284,
+                    -0.9612616,
+                    0.08059572,
+                    -0.7128545,
+                    -0.13782187,
+                    0.68763703
+                ],
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false,
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    219.9986,
+                    1204.9578,
+                    93.003494
+                ],
+                "MeshContent": "rbxassetid://110108018077018",
+                "PivotOffset": [
+                    0.041509032,
+                    -4.5430765,
+                    -0.056960918,
+                    1,
+                    1.12852e-6,
+                    0,
+                    1.12852e-6,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    -1
+                ],
+                "Size": [
+                    4.039197,
+                    22.123148,
+                    1.7075534
+                ],
+                "UnscaledCofm": [
+                    0.042650692,
+                    34.279602,
+                    -2.1349754
+                ],
+                "UnscaledVolInertiaDiags": [
+                    427872680000,
+                    12363044000,
+                    438977530000
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    30445486,
+                    4777364.5,
+                    335651040
+                ],
+                "UnscaledVolume": 5640420.5
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "SurfaceAppearance",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://104629820011099",
+                        "EmissiveMaskContent": "rbxassetid://104629820011099",
+                        "EmissiveStrength": 0.3,
+                        "MetalnessMapContent": "rbxassetid://137109388593537",
+                        "NormalMapContent": "rbxassetid://125390864753708",
+                        "RoughnessMapContent": "rbxassetid://100557604311045",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://72856798596587"
+                    }
+                }
+            ]
+        }
+    ]
+}

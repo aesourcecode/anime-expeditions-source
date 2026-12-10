@@ -1,0 +1,3147 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            0,
+            -2,
+            6,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    0,
+                    3,
+                    0
+                ],
+                "orientation": [
+                    [
+                        1,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        1
+                    ]
+                ]
+            }
+        }
+    },
+    "attributes": {
+        "Rojo_Target_PrimaryPart": "26528fd983a72934cae98edf00000303"
+    },
+    "children": [
+        {
+            "className": "Humanoid",
+            "name": "Humanoid",
+            "properties": {
+                "DisplayDistanceType": "None",
+                "HealthDisplayDistance": 0,
+                "HealthDisplayType": "AlwaysOff",
+                "NameDisplayDistance": 0
+            },
+            "children": [
+                {
+                    "className": "HumanoidDescription",
+                    "name": "HumanoidDescription",
+                    "properties": {
+                        "BodyTypeScale": 0,
+                        "Pants": 8231088943,
+                        "ProportionScale": 0,
+                        "Shirt": 8231083610
+                    },
+                    "children": [
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "LeftArm",
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "LeftLeg",
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "RightArm",
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "RightLeg",
+                                "Color": [
+                                    0.6392157,
+                                    0.63529414,
+                                    0.64705884
+                                ]
+                            }
+                        },
+                        {
+                            "className": "BodyPartDescription",
+                            "name": "BodyPartDescription",
+                            "properties": {
+                                "BodyPart": "Torso",
+                                "Color": [
+                                    0.3882353,
+                                    0.37254903,
+                                    0.38431373
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Animator",
+                    "name": "Animator"
+                }
+            ]
+        },
+        {
+            "className": "Shirt",
+            "name": "Shirt",
+            "properties": {
+                "ShirtTemplateContent": "http://www.roblox.com/asset/?id=8231083597"
+            }
+        },
+        {
+            "className": "Pants",
+            "name": "Pants",
+            "properties": {
+                "PantsTemplateContent": "http://www.roblox.com/asset/?id=8231088930"
+            }
+        },
+        {
+            "className": "Animation",
+            "name": "Animation",
+            "properties": {
+                "AnimationContent": "rbxassetid://125230521191521"
+            }
+        },
+        {
+            "className": "Part",
+            "name": "Head",
+            "properties": {
+                "CFrame": [
+                    0,
+                    4.5,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    2,
+                    1,
+                    1
+                ],
+                "TopSurface": "Smooth"
+            },
+            "attributes": {
+                "Rojo_Id": "4d8cad5bc9e637e2cae98edf00002271"
+            },
+            "children": [
+                {
+                    "className": "SpecialMesh",
+                    "name": "Mesh",
+                    "properties": {
+                        "Scale": [
+                            1.25,
+                            1.25,
+                            1.25
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "HairAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0.6,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "HatAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0.6,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "FaceFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            -0.6,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "FaceCenterAttachment"
+                },
+                {
+                    "className": "Decal",
+                    "name": "face",
+                    "properties": {
+                        "ResampleMode": {
+                            "Enum": 0
+                        },
+                        "TextureContent": "rbxasset://textures/face.png"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Torso",
+            "properties": {
+                "CFrame": [
+                    0,
+                    3,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "LeftParamA": 0,
+                "LeftParamB": 0,
+                "LeftSurface": "Weld",
+                "RightParamA": 0,
+                "RightParamB": 0,
+                "RightSurface": "Weld",
+                "Size": [
+                    2,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "555b49cef99b4bb6cae98edf00002f81"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "NeckAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "BodyFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "BodyBackAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            0,
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "LeftCollarAttachment",
+                    "properties": {
+                        "CFrame": [
+                            -1,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "RightCollarAttachment",
+                    "properties": {
+                        "CFrame": [
+                            1,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistFrontAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistCenterAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "WaistBackAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Right Shoulder",
+                    "properties": {
+                        "C0": [
+                            1,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "555b49cef99b4bb6cae98edf00002f81",
+                        "Rojo_Target_Part1": "2f6d80591a0144fbcae98edf0000284b"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Left Shoulder",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            0.5,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "555b49cef99b4bb6cae98edf00002f81",
+                        "Rojo_Target_Part1": "0bd39aa44dafa22fcae98edf0000055b"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Right Hip",
+                    "properties": {
+                        "C0": [
+                            1,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "555b49cef99b4bb6cae98edf00002f81",
+                        "Rojo_Target_Part1": "740e502354fd401ecae98edf00002e70"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Left Hip",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            1,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "555b49cef99b4bb6cae98edf00002f81",
+                        "Rojo_Target_Part1": "0e7024d850083c4fcae98edf00003d50"
+                    }
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "Neck",
+                    "properties": {
+                        "C0": [
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0,
+                            -0.5,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "555b49cef99b4bb6cae98edf00002f81",
+                        "Rojo_Target_Part1": "4d8cad5bc9e637e2cae98edf00002271"
+                    }
+                },
+                {
+                    "className": "Weld",
+                    "name": "Weld",
+                    "properties": {
+                        "C0": [
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            -0.30000114,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "555b49cef99b4bb6cae98edf00002f81"
+                    }
+                },
+                {
+                    "className": "Weld",
+                    "name": "Weld",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            -0.30000114,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "555b49cef99b4bb6cae98edf00002f81"
+                    }
+                },
+                {
+                    "className": "Weld",
+                    "name": "Weld",
+                    "properties": {
+                        "C0": [
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            0.8500004,
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "555b49cef99b4bb6cae98edf00002f81"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Left Arm",
+            "properties": {
+                "CFrame": [
+                    -1.5,
+                    3,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "0bd39aa44dafa22fcae98edf0000055b"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "LeftShoulderAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "LeftGripAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Charge",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1.0360832,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Simple Vignette Lens Circle",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.25,
+                                        0.25
+                                    ]
+                                },
+                                "Orientation": "VelocityPerpendicular",
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 15,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 15,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://122583135220918",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5010977,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": -4
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "light ray",
+                            "properties": {
+                                "Brightness": 5,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.039215688,
+                                                    0.13333334,
+                                                    0.02745098
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.039215688,
+                                                    0.13333334,
+                                                    0.02745098
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        16,
+                                        16
+                                    ]
+                                },
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 4,
+                                "FlipbookSizeY": 4,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.5,
+                                        0.5
+                                    ]
+                                },
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 10,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "Squash": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "TextureContent": "rbxassetid://87617291266023",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.51874995,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "Size_Curve": {
+                                    "BinaryString": "AAAAAAAAgD8AAIA+AABAPwAAQD8AAIA+AACAPwAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                                },
+                                "Size_End": 0,
+                                "Size_Start": 10,
+                                "Squash_Curve": {
+                                    "BinaryString": "AAAAAAAAgD8AAIA+AABAPwAAQD8AAIA+AACAPwAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                                },
+                                "Squash_End": 1,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Flare134New",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.1,
+                                        0.1
+                                    ]
+                                },
+                                "Rate": 3,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 5,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 5,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://90246218106752",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5010977,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "bezier custom",
+                            "properties": {
+                                "Brightness": 0,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    1,
+                                                    0.18431373,
+                                                    0.18431373
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    1,
+                                                    0.18431373,
+                                                    0.18431373
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        16,
+                                        16
+                                    ]
+                                },
+                                "FlipbookLayout": "Custom",
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 4,
+                                "FlipbookSizeY": 4,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.25,
+                                        0.25
+                                    ]
+                                },
+                                "Orientation": "VelocityPerpendicular",
+                                "Rate": 10,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 3,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 3,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    360,
+                                    360
+                                ],
+                                "TextureContent": "rbxassetid://114708028412167"
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Star12",
+                            "properties": {
+                                "Brightness": 2,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    1,
+                                                    0.63529414,
+                                                    0.63529414
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    1,
+                                                    0.63529414,
+                                                    0.63529414
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.25,
+                                        0.25
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1.5,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1.5,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://17062452122",
+                                "ZOffset": 4
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Simple Vignette Lens Circle",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.35686275,
+                                                    1,
+                                                    0.32156864
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.35686275,
+                                                    1,
+                                                    0.32156864
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.25,
+                                        0.25
+                                    ]
+                                },
+                                "LightEmission": 0.5,
+                                "LockedToPart": true,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 3,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 3,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://122583135220918",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5010977,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 4
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Lightning37",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.10980392,
+                                                    1,
+                                                    0.10980392
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.10980392,
+                                                    1,
+                                                    0.10980392
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        16,
+                                        16
+                                    ]
+                                },
+                                "FlipbookLayout": "Custom",
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 4,
+                                "FlipbookSizeY": 4,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.2,
+                                        0.2
+                                    ]
+                                },
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 3,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    360,
+                                    360
+                                ],
+                                "TextureContent": "rbxassetid://17005919820",
+                                "ZOffset": 1
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "Size_Curve": {
+                                    "BinaryString": "AAAAAAAAgD8AAIA+AABAPwAAQD8AAIA+AACAPwAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                                },
+                                "Size_End": 3,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "OffCentered Spec 17",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.9411765,
+                                                    1,
+                                                    0.2784314
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.9411765,
+                                                    1,
+                                                    0.2784314
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.5,
+                                        1
+                                    ]
+                                },
+                                "RotSpeed": {
+                                    "NumberRange": [
+                                        -300,
+                                        300
+                                    ]
+                                },
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.21130626,
+                                                "value": 0.3125,
+                                                "envelope": 0.3125
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        50
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    360,
+                                    360
+                                ],
+                                "TextureContent": "rbxassetid://13887114225"
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "stylized pixelated wind beziers",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.21568628,
+                                                    1,
+                                                    0.16078432
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.21568628,
+                                                    1,
+                                                    0.16078432
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        16,
+                                        16
+                                    ]
+                                },
+                                "FlipbookLayout": "Custom",
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 4,
+                                "FlipbookSizeY": 4,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.5,
+                                        0.5
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "Orientation": "VelocityPerpendicular",
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 3,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 3,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://77139827725341",
+                                "ZOffset": -3
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Lightning31",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        16,
+                                        16
+                                    ]
+                                },
+                                "FlipbookLayout": "Custom",
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 4,
+                                "FlipbookSizeY": 4,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.2,
+                                        0.2
+                                    ]
+                                },
+                                "Rate": 2,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 4,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    360,
+                                    360
+                                ],
+                                "TextureContent": "rbxassetid://17005871351",
+                                "ZOffset": 1
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Cursed Energy Smoke",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.078431375,
+                                                    0.50980395,
+                                                    0.078431375
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.078431375,
+                                                    0.50980395,
+                                                    0.078431375
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        64,
+                                        64
+                                    ]
+                                },
+                                "FlipbookLayout": "Custom",
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 8,
+                                "FlipbookSizeY": 8,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.5,
+                                        1
+                                    ]
+                                },
+                                "Orientation": "VelocityParallel",
+                                "Rate": 50,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        -90,
+                                        -90
+                                    ]
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0,
+                                        20
+                                    ]
+                                },
+                                "SpreadAngle": [
+                                    360,
+                                    360
+                                ],
+                                "TextureContent": "rbxassetid://17510992903",
+                                "ZOffset": -2
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "circle with fading inside",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.5,
+                                        0.5
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "Rate": 10,
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.07072152,
+                                                "value": 0.024355173,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.1407552,
+                                                "value": 0.080433846,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.20922568,
+                                                "value": 0.17465568,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.27481955,
+                                                "value": 0.31295347,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.33587947,
+                                                "value": 0.49848938,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.39087126,
+                                                "value": 0.72922254,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.43905824,
+                                                "value": 0.9976473,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.48083603,
+                                                "value": 1.2934968,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5175215,
+                                                "value": 1.6069689,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.61596185,
+                                                "value": 2.581346,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.6519715,
+                                                "value": 2.8969069,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.693336,
+                                                "value": 3.1942663,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.7419724,
+                                                "value": 3.4603777,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.79857904,
+                                                "value": 3.6801567,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.86200887,
+                                                "value": 3.8427007,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.9298998,
+                                                "value": 3.9469213,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 4,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://14191271598",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 1,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.5010977,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "Size_Curve": {
+                                    "BinaryString": "AAAAAAAAgD/HyTA/AXZ5P2Zm5j6PwnU9AACAPwAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                                },
+                                "Size_End": 4,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Flare179New",
+                            "properties": {
+                                "Brightness": 0,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.25,
+                                        0.25
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://135149314975230",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.5,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.5,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 1
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Bezier 1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.3764706,
+                                                    1,
+                                                    0.20392157
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.3764706,
+                                                    1,
+                                                    0.20392157
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        16,
+                                        16
+                                    ]
+                                },
+                                "FlipbookLayout": "Custom",
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 4,
+                                "FlipbookSizeY": 4,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.5,
+                                        0.5
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "Orientation": "VelocityPerpendicular",
+                                "Rate": 10,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://120078029174414",
+                                "ZOffset": 3
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Bezier 1",
+                            "properties": {
+                                "Brightness": 10,
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.3764706,
+                                                    1,
+                                                    0.20392157
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.3764706,
+                                                    1,
+                                                    0.20392157
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        16,
+                                        16
+                                    ]
+                                },
+                                "FlipbookLayout": "Custom",
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 4,
+                                "FlipbookSizeY": 4,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.5,
+                                        0.5
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "Orientation": "VelocityPerpendicular",
+                                "Rate": 10,
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 2,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 2,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://120078029174414",
+                                "ZOffset": 3
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Swirls18",
+                            "properties": {
+                                "Color": {
+                                    "ColorSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "color": [
+                                                    0.6862745,
+                                                    1,
+                                                    0.7058824
+                                                ]
+                                            },
+                                            {
+                                                "time": 1,
+                                                "color": [
+                                                    0.6862745,
+                                                    1,
+                                                    0.7058824
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.25,
+                                        0.25
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "Rate": 10,
+                                "RotSpeed": {
+                                    "NumberRange": [
+                                        -200,
+                                        -200
+                                    ]
+                                },
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 5,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.003437783,
+                                                "value": 4.5259724,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.014311594,
+                                                "value": 4.0567026,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.033314228,
+                                                "value": 3.59841,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.060788892,
+                                                "value": 3.1584466,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.0965792,
+                                                "value": 2.744196,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.1400157,
+                                                "value": 2.361652,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.19005817,
+                                                "value": 2.0143704,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.24552055,
+                                                "value": 1.7032745,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.30526778,
+                                                "value": 1.427194,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.3683233,
+                                                "value": 1.1836774,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.43390086,
+                                                "value": 0.9697035,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.50139266,
+                                                "value": 0.7821632,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.57033795,
+                                                "value": 0.6181184,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.6403893,
+                                                "value": 0.47491783,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.7112843,
+                                                "value": 0.3502289,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.78282666,
+                                                "value": 0.24202526,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.85486513,
+                                                "value": 0.14855717,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.92728573,
+                                                "value": 0.068317086,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://109861185498326",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 1,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 3
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "Size_Curve": {
+                                    "BinaryString": "AAAAAAAAgD8AAAAAAACAPwAAAABiazA+AACAPwAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                                },
+                                "Size_End": 0,
+                                "Size_Envelope": 0,
+                                "Size_Start": 5,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "thin swirl",
+                            "properties": {
+                                "Enabled": false,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.25,
+                                        0.25
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "RotSpeed": {
+                                    "NumberRange": [
+                                        -200,
+                                        -200
+                                    ]
+                                },
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 5,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.003437783,
+                                                "value": 4.5259724,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.014311594,
+                                                "value": 4.0567026,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.033314228,
+                                                "value": 3.59841,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.060788892,
+                                                "value": 3.1584466,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.0965792,
+                                                "value": 2.744196,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.1400157,
+                                                "value": 2.361652,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.19005817,
+                                                "value": 2.0143704,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.24552055,
+                                                "value": 1.7032745,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.30526778,
+                                                "value": 1.427194,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.3683233,
+                                                "value": 1.1836774,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.43390086,
+                                                "value": 0.9697035,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.50139266,
+                                                "value": 0.7821632,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.57033795,
+                                                "value": 0.6181184,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.6403893,
+                                                "value": 0.47491783,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.7112843,
+                                                "value": 0.3502289,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.78282666,
+                                                "value": 0.24202526,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.85486513,
+                                                "value": 0.14855717,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.92728573,
+                                                "value": 0.068317086,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://128107875215162",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.5,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.5,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 3
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "Size_Curve": {
+                                    "BinaryString": "AAAAAAAAgD8AAAAAAACAPwAAAABiazA+AACAPwAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                                },
+                                "Size_End": 0,
+                                "Size_Envelope": 0,
+                                "Size_Start": 5,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        },
+                        {
+                            "className": "ParticleEmitter",
+                            "name": "Noise",
+                            "properties": {
+                                "Enabled": false,
+                                "FlipbookFramerate": {
+                                    "NumberRange": [
+                                        4,
+                                        4
+                                    ]
+                                },
+                                "FlipbookLayout": "Custom",
+                                "FlipbookMode": "OneShot",
+                                "FlipbookSizeX": 2,
+                                "FlipbookSizeY": 2,
+                                "Lifetime": {
+                                    "NumberRange": [
+                                        0.25,
+                                        0.25
+                                    ]
+                                },
+                                "LockedToPart": true,
+                                "RotSpeed": {
+                                    "NumberRange": [
+                                        -50,
+                                        50
+                                    ]
+                                },
+                                "Rotation": {
+                                    "NumberRange": [
+                                        0,
+                                        360
+                                    ]
+                                },
+                                "Size": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 3,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.003437783,
+                                                "value": 2.7155833,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.014311594,
+                                                "value": 2.4340217,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.033314228,
+                                                "value": 2.159046,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.060788892,
+                                                "value": 1.8950679,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.0965792,
+                                                "value": 1.6465176,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.1400157,
+                                                "value": 1.4169912,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.19005817,
+                                                "value": 1.2086222,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.24552055,
+                                                "value": 1.0219648,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.30526778,
+                                                "value": 0.85631645,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.3683233,
+                                                "value": 0.71020645,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.43390086,
+                                                "value": 0.5818221,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.50139266,
+                                                "value": 0.46929795,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.57033795,
+                                                "value": 0.37087104,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.6403893,
+                                                "value": 0.28495067,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.7112843,
+                                                "value": 0.21013735,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.78282666,
+                                                "value": 0.14521515,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.85486513,
+                                                "value": 0.089134306,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 0.92728573,
+                                                "value": 0.04099025,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "Speed": {
+                                    "NumberRange": [
+                                        0.01,
+                                        0.01
+                                    ]
+                                },
+                                "TextureContent": "rbxassetid://114442167259766",
+                                "Transparency": {
+                                    "NumberSequence": {
+                                        "keypoints": [
+                                            {
+                                                "time": 0,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            },
+                                            {
+                                                "time": 1,
+                                                "value": 0.8,
+                                                "envelope": 0
+                                            }
+                                        ]
+                                    }
+                                },
+                                "ZOffset": 3
+                            },
+                            "attributes": {
+                                "EmitCount": 1,
+                                "EmitDelay": 0,
+                                "EmitDuration": 6,
+                                "Size_Curve": {
+                                    "BinaryString": "AAAAAAAAgD8AAAAAAACAPwAAAABiazA+AACAPwAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                                },
+                                "Size_End": 0,
+                                "Size_Envelope": 0,
+                                "Size_Start": 3,
+                                "TimeScale_Duration": 0.1,
+                                "TimeScale_End": 1,
+                                "TimeScale_Start": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Right Arm",
+            "properties": {
+                "CFrame": [
+                    1.5,
+                    3,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "2f6d80591a0144fbcae98edf0000284b"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "RightShoulderAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Attachment",
+                    "name": "RightGripAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Left Leg",
+            "properties": {
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    -0.5,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "0e7024d850083c4fcae98edf00003d50"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "LeftFootAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Snap",
+                    "name": "Snap",
+                    "properties": {
+                        "C0": [
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            -0.5,
+                            -1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "0e7024d850083c4fcae98edf00003d50"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "Right Leg",
+            "properties": {
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    0.5,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "Size": [
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "740e502354fd401ecae98edf00002e70"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "RightFootAttachment",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                {
+                    "className": "Snap",
+                    "name": "Snap",
+                    "properties": {
+                        "C0": [
+                            0,
+                            1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0.5,
+                            -1,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ]
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "740e502354fd401ecae98edf00002e70"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "Part",
+            "name": "HumanoidRootPart",
+            "properties": {
+                "Anchored": true,
+                "BottomSurface": "Smooth",
+                "CFrame": [
+                    0,
+                    3,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "CanCollide": false,
+                "EnableFluidForces": false,
+                "FormFactor": "Symmetric",
+                "LeftParamA": 0,
+                "LeftParamB": 0,
+                "RightParamA": 0,
+                "RightParamB": 0,
+                "Size": [
+                    2,
+                    2,
+                    1
+                ],
+                "TopSurface": "Smooth",
+                "Transparency": 1
+            },
+            "attributes": {
+                "Rojo_Id": "26528fd983a72934cae98edf00000303"
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "RootAttachment"
+                },
+                {
+                    "className": "Motor6D",
+                    "name": "RootJoint",
+                    "properties": {
+                        "C0": [
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "C1": [
+                            0,
+                            0,
+                            0,
+                            -1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            1,
+                            0
+                        ],
+                        "MaxVelocity": 0.1
+                    },
+                    "attributes": {
+                        "Rojo_Target_Part0": "26528fd983a72934cae98edf00000303",
+                        "Rojo_Target_Part1": "555b49cef99b4bb6cae98edf00002f81"
+                    }
+                }
+            ]
+        }
+    ]
+}

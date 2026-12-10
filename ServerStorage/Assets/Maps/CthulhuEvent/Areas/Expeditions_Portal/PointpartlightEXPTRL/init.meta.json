@@ -1,0 +1,50 @@
+{
+    "className": "Part",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            37.17212,
+            -11.025513,
+            121.845795,
+            1.0000011,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1.0000011
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Size": [
+            3,
+            3,
+            3
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "PointLight",
+            "name": "PointLight",
+            "properties": {
+                "Color": [
+                    0.20392159,
+                    0.81568635,
+                    1
+                ],
+                "Enabled": false,
+                "Range": 30,
+                "Tags": [
+                    "HQMLobby"
+                ]
+            }
+        }
+    ]
+}

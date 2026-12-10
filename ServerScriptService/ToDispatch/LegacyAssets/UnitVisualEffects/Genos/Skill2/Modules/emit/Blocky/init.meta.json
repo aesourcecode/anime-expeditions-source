@@ -1,0 +1,368 @@
+{
+    "className": "Part",
+    "properties": {
+        "Anchored": true,
+        "BottomSurface": "Smooth",
+        "CFrame": [
+            -101.870865,
+            0.27301148,
+            -421.61194,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "CanCollide": false,
+        "CanQuery": false,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Color": {
+            "Color3uint8": [
+                118,
+                0,
+                177
+            ]
+        },
+        "Material": "Neon",
+        "Size": [
+            0.54615265,
+            0.54615265,
+            0.54615265
+        ],
+        "TopSurface": "Smooth",
+        "Transparency": 1
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "Attachment",
+            "properties": {
+                "CFrame": [
+                    -2.1,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "632ccede2b4175d8cae98edf00002c8c"
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "Attachment1",
+            "properties": {
+                "CFrame": [
+                    2.100006,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "2737fd653d3fde5ecae98edf000012b1"
+            }
+        },
+        {
+            "className": "Trail",
+            "name": "OuterTrail",
+            "properties": {
+                "Brightness": 15,
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.33333334,
+                                    0.33333334,
+                                    1
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.33333334,
+                                    0.33333334,
+                                    1
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "FaceCamera": true,
+                "Lifetime": 0.15,
+                "LightInfluence": 0.45,
+                "MinLength": 0,
+                "TextureLength": 0.1,
+                "Transparency": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.14142857,
+                                "value": 0.6625,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.22285715,
+                                "value": 0.25,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.7014286,
+                                "value": 0.16249996,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.77,
+                                "value": 0.7625,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.87285715,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 1,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "WidthScale": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 0.1875,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 0,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                }
+            },
+            "attributes": {
+                "Rojo_Target_Attachment0": "632ccede2b4175d8cae98edf00002c8c",
+                "Rojo_Target_Attachment1": "2737fd653d3fde5ecae98edf000012b1"
+            }
+        },
+        {
+            "className": "Trail",
+            "name": "InnerTrail",
+            "properties": {
+                "Brightness": 15,
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.33333334,
+                                    0.33333334,
+                                    1
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.33333334,
+                                    0.33333334,
+                                    1
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "FaceCamera": true,
+                "Lifetime": 0.25,
+                "LightInfluence": 0.5,
+                "MinLength": 0,
+                "TextureLength": 0.1,
+                "Transparency": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.14142857,
+                                "value": 0.6625,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.22285715,
+                                "value": 0.25,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.73142856,
+                                "value": 0.125,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.87285715,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 1,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "WidthScale": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 0.07499999,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 0,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                }
+            },
+            "attributes": {
+                "Rojo_Target_Attachment0": "632ccede2b4175d8cae98edf00002c8c",
+                "Rojo_Target_Attachment1": "2737fd653d3fde5ecae98edf000012b1"
+            }
+        },
+        {
+            "className": "Trail",
+            "name": "InnerTrail2",
+            "properties": {
+                "Brightness": 15,
+                "Color": {
+                    "ColorSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "color": [
+                                    0.33333334,
+                                    0.33333334,
+                                    1
+                                ]
+                            },
+                            {
+                                "time": 1,
+                                "color": [
+                                    0.33333334,
+                                    0.33333334,
+                                    1
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "FaceCamera": true,
+                "Lifetime": 0.15,
+                "LightInfluence": 0.45,
+                "MinLength": 0,
+                "TextureLength": 0.1,
+                "Transparency": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.14142857,
+                                "value": 0.6625,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.22285715,
+                                "value": 0.25,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.7014286,
+                                "value": 0.16249996,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.77,
+                                "value": 0.7625,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 0.87285715,
+                                "value": 1,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 1,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                },
+                "WidthScale": {
+                    "NumberSequence": {
+                        "keypoints": [
+                            {
+                                "time": 0,
+                                "value": 0.10624999,
+                                "envelope": 0
+                            },
+                            {
+                                "time": 1,
+                                "value": 0,
+                                "envelope": 0
+                            }
+                        ]
+                    }
+                }
+            },
+            "attributes": {
+                "Rojo_Target_Attachment0": "632ccede2b4175d8cae98edf00002c8c",
+                "Rojo_Target_Attachment1": "2737fd653d3fde5ecae98edf000012b1"
+            }
+        }
+    ]
+}

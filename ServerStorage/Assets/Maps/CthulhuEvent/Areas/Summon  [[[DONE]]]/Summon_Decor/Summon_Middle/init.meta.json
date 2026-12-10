@@ -1,0 +1,766 @@
+{
+    "className": "Model",
+    "properties": {
+        "ModelMeshCFrame": [
+            3005.4631,
+            -458.30884,
+            -287.38287,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Scale": 1.3790977,
+        "SourceAssetId": 113997164628906,
+        "WorldPivotData": {
+            "OptionalCFrame": {
+                "position": [
+                    0.048583984,
+                    -62.999878,
+                    -695.11755
+                ],
+                "orientation": [
+                    [
+                        1.0000011,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        1.0000011
+                    ]
+                ]
+            }
+        }
+    },
+    "children": [
+        {
+            "className": "Attachment",
+            "name": "1",
+            "properties": {
+                "CFrame": [
+                    0,
+                    124.9296,
+                    0.87438965,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "107498d333463b8ecae98edf00001e7e"
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "1",
+            "properties": {
+                "CFrame": [
+                    0,
+                    33.767754,
+                    0.87438965,
+                    0,
+                    -1,
+                    0,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1
+                ]
+            },
+            "attributes": {
+                "Rojo_Id": "3893a43afdbf01c2cae98edf00001f6d"
+            },
+            "children": [
+                {
+                    "className": "Beam",
+                    "name": "Beam",
+                    "properties": {
+                        "Brightness": 0.1,
+                        "Color": {
+                            "ColorSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "color": [
+                                            1,
+                                            0.7137255,
+                                            0.21960784
+                                        ]
+                                    },
+                                    {
+                                        "time": 1,
+                                        "color": [
+                                            1,
+                                            0.7137255,
+                                            0.21960784
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "Enabled": false,
+                        "FaceCamera": true,
+                        "LightEmission": 1,
+                        "Tags": [
+                            "HQMLobby"
+                        ],
+                        "TextureContent": "rbxassetid://1075864321",
+                        "TextureSpeed": 0,
+                        "Transparency": {
+                            "NumberSequence": {
+                                "keypoints": [
+                                    {
+                                        "time": 0,
+                                        "value": 0,
+                                        "envelope": 0
+                                    },
+                                    {
+                                        "time": 1,
+                                        "value": 0,
+                                        "envelope": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "Width0": 112,
+                        "Width1": 200
+                    },
+                    "attributes": {
+                        "Rojo_Target_Attachment0": "3893a43afdbf01c2cae98edf00001f6d",
+                        "Rojo_Target_Attachment1": "107498d333463b8ecae98edf00001e7e"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "neon",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    0.05102539,
+                    -9.711426,
+                    -695.1198,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "Color": {
+                    "Color3uint8": [
+                        186,
+                        169,
+                        108
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    60.939735,
+                    18.867065,
+                    60.93973
+                ],
+                "Material": "Neon",
+                "MeshContent": "rbxassetid://135928719094603",
+                "PivotOffset": [
+                    0,
+                    16.50153,
+                    -5.26084e-6,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0
+                ],
+                "Size": [
+                    84.04185,
+                    26.019527,
+                    84.04185
+                ],
+                "UnscaledCofm": [
+                    -2.63445e-6,
+                    -5.394121,
+                    -3.0852225e-6
+                ],
+                "UnscaledVolInertiaDiags": [
+                    215690.2,
+                    452950.13,
+                    215690.19
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    0.035348356,
+                    0.0051929853,
+                    0.3180224
+                ],
+                "UnscaledVolume": 5116.1924,
+                "VertexCount": 608
+            },
+            "children": [
+                {
+                    "className": "Attachment",
+                    "name": "Attachmentlight",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            -14.5,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "PointLight",
+                            "name": "PointLight",
+                            "properties": {
+                                "Brightness": 12.36,
+                                "Color": [
+                                    1,
+                                    0.8509804,
+                                    0.4
+                                ],
+                                "Range": 60
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Attachment",
+                    "name": "Attachmentlight",
+                    "properties": {
+                        "CFrame": [
+                            0,
+                            24.5,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "children": [
+                        {
+                            "className": "PointLight",
+                            "name": "PointLight",
+                            "properties": {
+                                "Brightness": 2,
+                                "Color": [
+                                    1,
+                                    0.83921576,
+                                    0.25882354
+                                ],
+                                "Range": 60
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Plano.026",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    -28.54004,
+                    -62.999878,
+                    -666.24945,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    44.61696,
+                    109.257385,
+                    44.211693
+                ],
+                "MeshContent": "rbxassetid://121505475625800",
+                "PivotOffset": [
+                    28.588848,
+                    -37.944798,
+                    -85.12729,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0
+                ],
+                "Size": [
+                    61.531143,
+                    150.6766,
+                    60.972244
+                ],
+                "UnscaledCofm": [
+                    -4.1271467,
+                    0.6807711,
+                    3.51124
+                ],
+                "UnscaledVolInertiaDiags": [
+                    10237619,
+                    3439827.8,
+                    10187778
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -503954.97,
+                    -1539964.4,
+                    564062.3
+                ],
+                "UnscaledVolume": 16861.113,
+                "VertexCount": 13578
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Smnmn1",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://121758768494108",
+                        "MetalnessMapContent": "rbxassetid://76255092266622",
+                        "NormalMapContent": "rbxassetid://140529502434499",
+                        "RoughnessMapContent": "rbxassetid://76135690921285",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://109142262257833"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "plaa",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    0.048583984,
+                    -69.09808,
+                    -695.11755,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "Color": {
+                    "Color3uint8": [
+                        113,
+                        113,
+                        113
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    81.76727,
+                    100.413635,
+                    81.76727
+                ],
+                "Material": "Brick",
+                "MaterialVariant": "StoneBricks",
+                "MeshContent": "rbxassetid://131221639213962",
+                "PivotOffset": [
+                    2.63042e-6,
+                    -31.846643,
+                    -56.258995,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0
+                ],
+                "Size": [
+                    112.76506,
+                    138.48021,
+                    112.76506
+                ],
+                "UnscaledCofm": [
+                    0.0005714441,
+                    -7.164748,
+                    -0.0013710429
+                ],
+                "UnscaledVolInertiaDiags": [
+                    98560250,
+                    90677430,
+                    98555736
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    137.23463,
+                    2249.6167,
+                    -299.33865
+                ],
+                "UnscaledVolume": 111476.54,
+                "VertexCount": 3352
+            }
+        },
+        {
+            "className": "MeshPart",
+            "name": "Plano.025",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    28.91919,
+                    -62.999878,
+                    -666.531,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    44.2082,
+                    109.257385,
+                    44.62044
+                ],
+                "MeshContent": "rbxassetid://129746500981242",
+                "PivotOffset": [
+                    -28.870705,
+                    -37.944798,
+                    -84.84544,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0
+                ],
+                "Size": [
+                    60.967426,
+                    150.6766,
+                    61.53595
+                ],
+                "UnscaledCofm": [
+                    3.5315998,
+                    0.6633426,
+                    4.1101756
+                ],
+                "UnscaledVolInertiaDiags": [
+                    10180578,
+                    3441601.5,
+                    10219377
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    545264.5,
+                    1541899.6,
+                    516831.9
+                ],
+                "UnscaledVolume": 16868.41,
+                "VertexCount": 13722
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Smnmn1",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://121758768494108",
+                        "MetalnessMapContent": "rbxassetid://76255092266622",
+                        "NormalMapContent": "rbxassetid://140529502434499",
+                        "RoughnessMapContent": "rbxassetid://76135690921285",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://109142262257833"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Plano.021",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    -28.817139,
+                    -62.999878,
+                    -723.70886,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    44.215195,
+                    109.257355,
+                    44.613464
+                ],
+                "MeshContent": "rbxassetid://95800374150829",
+                "PivotOffset": [
+                    28.865883,
+                    -37.944798,
+                    -27.667742,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0
+                ],
+                "Size": [
+                    60.977074,
+                    150.67656,
+                    61.526325
+                ],
+                "UnscaledCofm": [
+                    -3.5288405,
+                    0.5656184,
+                    -4.154914
+                ],
+                "UnscaledVolInertiaDiags": [
+                    10099017,
+                    3416294,
+                    10149714
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    -550187.8,
+                    1533314,
+                    -490423.66
+                ],
+                "UnscaledVolume": 16799.855,
+                "VertexCount": 13546
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Smnmn1",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://121758768494108",
+                        "MetalnessMapContent": "rbxassetid://76255092266622",
+                        "NormalMapContent": "rbxassetid://140529502434499",
+                        "RoughnessMapContent": "rbxassetid://76135690921285",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://109142262257833"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "MeshPart",
+            "name": "Círculo",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    0.05102539,
+                    -3.7884521,
+                    -695.1198,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "Color": {
+                    "Color3uint8": [
+                        76,
+                        76,
+                        75
+                    ]
+                },
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    63.524208,
+                    10.753723,
+                    63.524208
+                ],
+                "Material": "Concrete",
+                "MaterialVariant": "concrete",
+                "MeshContent": "rbxassetid://114618922101611",
+                "PivotOffset": [
+                    0,
+                    10.578624,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0
+                ],
+                "Size": [
+                    87.60609,
+                    14.830435,
+                    87.60609
+                ],
+                "UnscaledCofm": [
+                    0,
+                    0.9014959,
+                    1.8632828e-6
+                ],
+                "UnscaledVolInertiaDiags": [
+                    1288394.8,
+                    2487465,
+                    1288394.9
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    0.004993148,
+                    -0.0026162278,
+                    0.027012866
+                ],
+                "UnscaledVolume": 8275.197,
+                "VertexCount": 768
+            }
+        },
+        {
+            "className": "MeshPart",
+            "name": "Plano.024",
+            "properties": {
+                "Anchored": true,
+                "CFrame": [
+                    28.642578,
+                    -62.999878,
+                    -723.9907,
+                    1.0000011,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1.0000011
+                ],
+                "InertiaMigrated": false,
+                "InitialSize": [
+                    44.609966,
+                    109.257355,
+                    44.204716
+                ],
+                "MeshContent": "rbxassetid://128331041741558",
+                "PivotOffset": [
+                    -28.593664,
+                    -37.944798,
+                    -27.385891,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    -1,
+                    0,
+                    1,
+                    0
+                ],
+                "Size": [
+                    61.521503,
+                    150.67656,
+                    60.962624
+                ],
+                "UnscaledCofm": [
+                    4.1067934,
+                    0.44436714,
+                    -3.62227
+                ],
+                "UnscaledVolInertiaDiags": [
+                    10042100,
+                    3387707.3,
+                    10025017
+                ],
+                "UnscaledVolInertiaOffDiags": [
+                    521498.3,
+                    -1524435.9,
+                    -491276
+                ],
+                "UnscaledVolume": 16728.275,
+                "VertexCount": 13448
+            },
+            "children": [
+                {
+                    "className": "SurfaceAppearance",
+                    "name": "Smnmn1",
+                    "properties": {
+                        "ColorMapContent": "rbxassetid://121758768494108",
+                        "MetalnessMapContent": "rbxassetid://76255092266622",
+                        "NormalMapContent": "rbxassetid://140529502434499",
+                        "RoughnessMapContent": "rbxassetid://76135690921285",
+                        "SurfaceSlot": {
+                            "Int32": -1
+                        },
+                        "TexturePackContent": "rbxassetid://109142262257833"
+                    }
+                }
+            ]
+        }
+    ]
+}

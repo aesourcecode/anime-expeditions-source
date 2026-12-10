@@ -1,0 +1,137 @@
+{
+    "className": "Part",
+    "properties": {
+        "CFrame": [
+            2976.6296,
+            304.94406,
+            324.26932,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Color": {
+            "Color3uint8": [
+                127,
+                127,
+                127
+            ]
+        },
+        "FormFactor": "Symmetric",
+        "PivotOffset": [
+            0,
+            -4.5,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "Size": [
+            2,
+            1,
+            1
+        ],
+        "TopSurface": "Smooth"
+    },
+    "attributes": {
+        "Rojo_Id": "0f714b3c89e722cacae98edf000008f4"
+    },
+    "children": [
+        {
+            "className": "SpecialMesh",
+            "name": "Mesh",
+            "properties": {
+                "Scale": [
+                    1.25,
+                    1.25,
+                    1.25
+                ]
+            }
+        },
+        {
+            "className": "Decal",
+            "name": "face",
+            "properties": {
+                "ResampleMode": {
+                    "Enum": 0
+                },
+                "TextureContent": "rbxasset://textures/face.png"
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "HairAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0.6,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "HatAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0.6,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "FaceFrontAttachment",
+            "properties": {
+                "CFrame": [
+                    0,
+                    0,
+                    -0.6,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "className": "Attachment",
+            "name": "FaceCenterAttachment"
+        }
+    ]
+}

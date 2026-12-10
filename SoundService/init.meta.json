@@ -1,0 +1,818 @@
+{
+    "className": "SoundService",
+    "properties": {
+        "DefaultListenerLocation": "Camera",
+        "RespectFilteringEnabled": true
+    },
+    "children": [
+        {
+            "className": "Folder",
+            "name": "SFX",
+            "properties": {
+                "ExplorerIconContent": {
+                    "Content": "None"
+                }
+            },
+            "children": [
+                {
+                    "className": "Folder",
+                    "name": "Mechanics",
+                    "properties": {
+                        "ExplorerIconContent": {
+                            "Content": "None"
+                        }
+                    },
+                    "children": [
+                        {
+                            "className": "Sound",
+                            "name": "Dash",
+                            "properties": {
+                                "AudioContent": "rbxassetid://87981085544660",
+                                "LoopRegion": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "PlayOnRemove": true,
+                                "PlaybackRegion": {
+                                    "NumberRange": [
+                                        1.35,
+                                        2.5
+                                    ]
+                                },
+                                "PlaybackRegionsEnabled": true,
+                                "PlaybackSpeed": 1.5,
+                                "RollOffMaxDistance": 225,
+                                "RollOffMinDistance": 8,
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 2.5
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "DoubleJump",
+                            "properties": {
+                                "AudioContent": "rbxassetid://18533240275",
+                                "RollOffMaxDistance": 225,
+                                "RollOffMinDistance": 8,
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.15
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "SellUnit",
+                            "properties": {
+                                "AudioContent": "rbxassetid://79045938197410",
+                                "SourceAssetId": 79045938197410
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "PlaceUnit",
+                            "properties": {
+                                "AudioContent": "rbxassetid://119503451533331",
+                                "SourceAssetId": 119503451533331
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "UpgradeUnit",
+                            "properties": {
+                                "AudioContent": "rbxassetid://132508675623321",
+                                "SourceAssetId": 119503451533331,
+                                "Volume": 1.5
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "OldDash",
+                            "properties": {
+                                "AudioContent": "rbxassetid://72014632956520",
+                                "RollOffMaxDistance": 200,
+                                "RollOffMinDistance": 5,
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.3
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "CollectOrb",
+                            "properties": {
+                                "AudioContent": "rbxassetid://138120534084055",
+                                "RollOffMaxDistance": 300,
+                                "RollOffMinDistance": 25,
+                                "RollOffMode": "Linear",
+                                "SourceAssetId": 119503451533331,
+                                "Volume": 0.2
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "CollectOrb2",
+                            "properties": {
+                                "AudioContent": "rbxassetid://120132646851916",
+                                "RollOffMaxDistance": 300,
+                                "RollOffMinDistance": 25,
+                                "RollOffMode": "Linear",
+                                "SourceAssetId": 119503451533331,
+                                "Volume": 0.2
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "CollectOrb3",
+                            "properties": {
+                                "AudioContent": "rbxassetid://135808262126294",
+                                "RollOffMaxDistance": 300,
+                                "RollOffMinDistance": 25,
+                                "RollOffMode": "Linear",
+                                "SourceAssetId": 119503451533331,
+                                "Volume": 0.2
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "CollectOrb4",
+                            "properties": {
+                                "AudioContent": "rbxassetid://134690356448397",
+                                "RollOffMaxDistance": 300,
+                                "RollOffMinDistance": 25,
+                                "RollOffMode": "Linear",
+                                "SourceAssetId": 119503451533331,
+                                "Volume": 0.2
+                            }
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "HalloweenDoors",
+                            "properties": {
+                                "ExplorerIconContent": {
+                                    "Content": "None"
+                                }
+                            },
+                            "children": [
+                                {
+                                    "className": "Sound",
+                                    "name": "TrickDoorOpening",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://114457695253228",
+                                        "RollOffMaxDistance": 300,
+                                        "RollOffMinDistance": 25,
+                                        "RollOffMode": "Linear",
+                                        "SourceAssetId": 119503451533331,
+                                        "Volume": 0.955
+                                    }
+                                },
+                                {
+                                    "className": "Sound",
+                                    "name": "TreatReward",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://97030116732292",
+                                        "RollOffMaxDistance": 300,
+                                        "RollOffMinDistance": 25,
+                                        "RollOffMode": "Linear",
+                                        "SourceAssetId": 119503451533331,
+                                        "Volume": 0.61
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "Items",
+                    "properties": {
+                        "ExplorerIconContent": {
+                            "Content": "None"
+                        }
+                    },
+                    "children": [
+                        {
+                            "className": "Sound",
+                            "name": "Quack",
+                            "properties": {
+                                "AudioContent": "rbxassetid://103870040190568",
+                                "RollOffMaxDistance": 300,
+                                "RollOffMinDistance": 25,
+                                "RollOffMode": "Linear",
+                                "SourceAssetId": 119503451533331,
+                                "Volume": 0.2
+                            }
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "BaseFishingRod",
+                            "properties": {
+                                "ExplorerIconContent": {
+                                    "Content": "None"
+                                }
+                            },
+                            "children": [
+                                {
+                                    "className": "Sound",
+                                    "name": "FishingRodUse",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://135939412132909",
+                                        "PlaybackRegion": {
+                                            "NumberRange": [
+                                                0,
+                                                0.85
+                                            ]
+                                        },
+                                        "PlaybackRegionsEnabled": true,
+                                        "RollOffMaxDistance": 300,
+                                        "RollOffMinDistance": 25,
+                                        "RollOffMode": "Linear",
+                                        "SourceAssetId": 119503451533331,
+                                        "Volume": 2
+                                    }
+                                },
+                                {
+                                    "className": "Sound",
+                                    "name": "FishingRodUseLoop",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://76612665021514",
+                                        "Looped": true,
+                                        "RollOffMaxDistance": 300,
+                                        "RollOffMinDistance": 25,
+                                        "RollOffMode": "Linear",
+                                        "SourceAssetId": 119503451533331,
+                                        "Volume": 2
+                                    }
+                                },
+                                {
+                                    "className": "Sound",
+                                    "name": "FishingRodSuccess",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://103946973689350",
+                                        "PlaybackRegion": {
+                                            "NumberRange": [
+                                                0,
+                                                4
+                                            ]
+                                        },
+                                        "PlaybackRegionsEnabled": true,
+                                        "RollOffMaxDistance": 300,
+                                        "RollOffMinDistance": 25,
+                                        "RollOffMode": "Linear",
+                                        "SourceAssetId": 119503451533331,
+                                        "Volume": 4
+                                    }
+                                },
+                                {
+                                    "className": "Sound",
+                                    "name": "FishingRodLand",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://135939412132909",
+                                        "PlaybackRegion": {
+                                            "NumberRange": [
+                                                0.91,
+                                                2
+                                            ]
+                                        },
+                                        "PlaybackRegionsEnabled": true,
+                                        "RollOffMaxDistance": 300,
+                                        "RollOffMinDistance": 25,
+                                        "RollOffMode": "Linear",
+                                        "SourceAssetId": 119503451533331,
+                                        "Volume": 4
+                                    }
+                                },
+                                {
+                                    "className": "Sound",
+                                    "name": "FishingRodBounce",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://79499563608702",
+                                        "PlaybackRegion": {
+                                            "NumberRange": [
+                                                0,
+                                                0.875
+                                            ]
+                                        },
+                                        "RollOffMaxDistance": 300,
+                                        "RollOffMinDistance": 25,
+                                        "RollOffMode": "Linear",
+                                        "SourceAssetId": 119503451533331
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "Visuals",
+                    "properties": {
+                        "ExplorerIconContent": {
+                            "Content": "None"
+                        }
+                    },
+                    "children": [
+                        {
+                            "className": "Sound",
+                            "name": "Foliage_1",
+                            "properties": {
+                                "AudioContent": "rbxassetid://9114518386",
+                                "RollOffMaxDistance": 200,
+                                "RollOffMinDistance": 5,
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.1
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "Foliage_2",
+                            "properties": {
+                                "AudioContent": "rbxassetid://9114518389",
+                                "RollOffMaxDistance": 200,
+                                "RollOffMinDistance": 5,
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.1
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "Butterfly_1",
+                            "properties": {
+                                "AudioContent": "rbxassetid://9125738421",
+                                "PlaybackSpeed": 1.5,
+                                "RollOffMaxDistance": 200,
+                                "RollOffMinDistance": 5,
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.1
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "Butterfly_2",
+                            "properties": {
+                                "AudioContent": "rbxassetid://9125738764",
+                                "PlaybackSpeed": 1.5,
+                                "RollOffMaxDistance": 200,
+                                "RollOffMinDistance": 5,
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "UI",
+                    "properties": {
+                        "ExplorerIconContent": {
+                            "Content": "None"
+                        }
+                    },
+                    "children": [
+                        {
+                            "className": "Sound",
+                            "name": "Hover",
+                            "properties": {
+                                "AudioContent": "rbxassetid://10066931761",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.25
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "Click",
+                            "properties": {
+                                "AudioContent": "rbxassetid://121348992695732",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "ClickExit",
+                            "properties": {
+                                "AudioContent": "rbxassetid://87437544236708",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "Ambience",
+                    "properties": {
+                        "ExplorerIconContent": {
+                            "Content": "None"
+                        }
+                    },
+                    "children": [
+                        {
+                            "className": "Folder",
+                            "name": "Default",
+                            "properties": {
+                                "ExplorerIconContent": {
+                                    "Content": "None"
+                                }
+                            },
+                            "children": [
+                                {
+                                    "className": "Sound",
+                                    "name": "Default",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://92014862932250",
+                                        "RollOffMode": "InverseTapered"
+                                    }
+                                },
+                                {
+                                    "className": "Sound",
+                                    "name": "Night",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://106618289078621",
+                                        "RollOffMode": "InverseTapered"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "className": "Folder",
+                            "name": "Spirit City",
+                            "properties": {
+                                "ExplorerIconContent": {
+                                    "Content": "None"
+                                }
+                            },
+                            "children": [
+                                {
+                                    "className": "Sound",
+                                    "name": "Default",
+                                    "properties": {
+                                        "AudioContent": "rbxassetid://80884549027512",
+                                        "RollOffMode": "InverseTapered"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "className": "Folder",
+                    "name": "Music",
+                    "properties": {
+                        "ExplorerIconContent": {
+                            "Content": "None"
+                        }
+                    },
+                    "children": [
+                        {
+                            "className": "Sound",
+                            "name": "FlowerForestMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://88892955873704",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "UpgradeMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://119857936750829",
+                                "SourceAssetId": 116253559345901
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "DressrosaMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://103445924734232",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "KingsTombMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://101746797305276",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "TraitReroll_Default",
+                            "properties": {
+                                "AudioContent": "rbxassetid://93300050316680",
+                                "SourceAssetId": 137675191638937
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "CraftingMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://114857783232950",
+                                "SourceAssetId": 137675191638937,
+                                "Volume": 1
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "TraitReroll_Unbound",
+                            "properties": {
+                                "AudioContent": "rbxassetid://123015550313162",
+                                "SourceAssetId": 71904779628237
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "TraitReroll_Draconic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://115755031671917",
+                                "SourceAssetId": 117038209342368
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "TraitReroll_Forsaken",
+                            "properties": {
+                                "AudioContent": "rbxassetid://73815995931451",
+                                "SourceAssetId": 119157351785012
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "TraitReroll_Primordial",
+                            "properties": {
+                                "AudioContent": "rbxassetid://114436373685506",
+                                "SourceAssetId": 109758755634783
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "EventsMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://76841876238867",
+                                "SourceAssetId": 76841876238867
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "KingsTombMusic2",
+                            "properties": {
+                                "AudioContent": "rbxassetid://96350977553705",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "EvolveMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://114005195847357"
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "SummonMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://129373021625271",
+                                "SourceAssetId": 116253559345901
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "SchoolGroundsMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://109688691576477",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "FairyKingForestMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://123765643226222",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "SpiritCityMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://103083537581704",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "StoreMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://88803604465588",
+                                "SourceAssetId": 88803604465588
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "VillainInvasionMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://73510902044804",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "GuildMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://117854026534865",
+                                "SourceAssetId": 88803604465588
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "LeaderboardMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://83882677250688",
+                                "SourceAssetId": 137675191638937
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "LobbyNightMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://117729518941739",
+                                "RollOffMode": "InverseTapered"
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "LobbyMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://108327465566118",
+                                "RollOffMode": "InverseTapered"
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "ExpeditionLobbyNightMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://105833641578265",
+                                "RollOffMode": "InverseTapered"
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "ExpeditionLobbyMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://117844818042041",
+                                "RollOffMode": "InverseTapered"
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "VillainLobbyMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://95792720595087",
+                                "RollOffMode": "InverseTapered"
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "WestCityMusic2",
+                            "properties": {
+                                "AudioContent": "rbxassetid://133471490619709",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "WestCityMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://115189281954469",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "Summer2026EventMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://134012207914778",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "SummerLobbyMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://96068270141846",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "EnelPortalMapMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://90118533120110",
+                                "RollOffMode": "InverseTapered",
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "FishingReelMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://76645347157427",
+                                "Looped": true,
+                                "PlaybackRegion": {
+                                    "NumberRange": [
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "RollOffMaxDistance": 300,
+                                "RollOffMinDistance": 25,
+                                "RollOffMode": "Linear",
+                                "SourceAssetId": 119503451533331,
+                                "Volume": 3
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "SparkleMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://104141605491632",
+                                "SourceAssetId": 137675191638937,
+                                "Volume": 0.35
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "RedLakeMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://87726831262135",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "FlamingMonasteryMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://96359890968919",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "BeniBossRushMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://89826875529332",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "KaijuEventMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://104020847036792",
+                                "SourceAssetId": 76841876238867
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "HuecoMundoMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://123854636907137",
+                                "RollOffMode": "InverseTapered"
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "StarrkRiftMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://132008857785045",
+                                "RollOffMode": "InverseTapered"
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "HalloweenLobbyMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://139418443657006",
+                                "SourceAssetId": 96350977553705
+                            }
+                        },
+                        {
+                            "className": "Sound",
+                            "name": "SoulFurnaceMusic",
+                            "properties": {
+                                "AudioContent": "rbxassetid://94112645202877",
+                                "SourceAssetId": 96350977553705
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1178 @@
+{
+    "className": "InputContext",
+    "properties": {
+        "Priority": 2000
+    },
+    "children": [
+        {
+            "className": "InputAction",
+            "name": "FishInput",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "TouchBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "TouchPosition"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonR1"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "MouseLeftButton"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "AutoUpgradeGameUnit",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "DPadUp"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleAreas",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleQuests",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "TogglePlay",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleStageInfo",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "C"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleAutoUpgradeOnPlacement",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "DPadLeft"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleMountWheel",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "B"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleEmoteWheel",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "G"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "PlaceGamePhantom",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonL1"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "MouseMiddleButton"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleShiftLock",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "LeftControl"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "InteractPrompt",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonX"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "E"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleItemInventory",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "J"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleUnitInventory",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "H"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleUnitManager",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "DPadRight"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "F"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ClickInstance",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonR1"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "TouchBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "TouchPosition"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "MouseLeftButton"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "DisplayUnitRotateLeft",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Q"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "DisplayUnitRotateRight",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "E"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "UpgradeGameUnit",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonY"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "T"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ChangeGameUnitPriority",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "R"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "SellGameUnit",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonB"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "X"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "SelectInstance",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "TouchBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "TouchPosition"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonR1"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "MouseLeftButton"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "RotateUnit",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonY"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "R"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "CancelUnitPlacement",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonB"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Z"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "PlaceGameUnit",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonR1"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "MouseLeftButton"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot6",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Six"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot5",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Five"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot4",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Four"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot3",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Three"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot2",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Two"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot1",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "One"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "Dash",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonL2"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Q"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "Sprint",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "TouchBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonL3"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "LeftShift"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot10",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Zero"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot9",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Nine"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot8",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Eight"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "HotbarSlot7",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Seven"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "DisplayUnitSettings",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "F"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "ToggleAutoSkipWaves",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed",
+                    "ClearAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "DPadDown"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "TogglePlayerList",
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "Tab"
+                    }
+                }
+            ]
+        },
+        {
+            "className": "InputAction",
+            "name": "QuickPlacement",
+            "properties": {
+                "Tags": [
+                    "ChangeAllowed"
+                ]
+            },
+            "children": [
+                {
+                    "className": "InputBinding",
+                    "name": "GamepadBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "ButtonL2"
+                    }
+                },
+                {
+                    "className": "InputBinding",
+                    "name": "KeyboardBinding",
+                    "properties": {
+                        "Deadzone": {
+                            "NumberRange": [
+                                0.1,
+                                1
+                            ]
+                        },
+                        "KeyCode": "LeftShift"
+                    }
+                }
+            ]
+        }
+    ]
+}
